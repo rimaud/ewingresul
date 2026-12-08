@@ -9,9 +9,14 @@ import { SurfaceTargetsView } from './components/SurfaceTargetsView';
 import { ProgenyView } from './components/ProgenyView';
 import { SpatialVisiumView } from './components/SpatialVisiumView';
 import { ImmunoBioTipView } from './components/ImmunoBioTipView';
+import { Wave1InventoryView } from './components/Wave1InventoryView';
+import { Wave3View } from './components/Wave3View';
+import { PlotsGalleryView } from './components/PlotsGalleryView';
 import { FOLIO_THEMES, FolioThemeDrawer } from './components/FolioThemeDrawer';
+import type { ExtendedAtlasPayload } from './types/extended';
 
 const OFFICIAL_JSON_URL = '/assets/aistudio/ewing_inventory_dashboard_data_a834c389.json';
+const EXTENDED_JSON_URL = '/assets/aistudio/ewing_extended_inventory_v3.json';
 const THEME_STORAGE_KEY = 'folio.theme.v1';
 
 interface SpreadMeta {
@@ -43,6 +48,24 @@ const SPREADS: SpreadMeta[] = [
     shortLabel: 'Imuno/BioTIP',
     runningTitle: '06 · Imunologia T, Comunicação L-R & BioTIP Onda 3',
   },
+  {
+    id: 's07',
+    num: '07',
+    shortLabel: 'Onda 1/Audit',
+    runningTitle: '07 · Auditorias Onda 1 (Numbat, SLFN11, edgeR & MPs)',
+  },
+  {
+    id: 's08',
+    num: '08',
+    shortLabel: 'Onda 3',
+    runningTitle: '08 · Onda 3 (Booleana CTMC, Potência/Markov & MSC)',
+  },
+  {
+    id: 's09',
+    num: '09',
+    shortLabel: 'Plots (50)',
+    runningTitle: '09 · Galeria Completa de Plots do Pipeline (Ondas 1–3)',
+  },
 ];
 
 const MATRIX_COLORS = [
@@ -67,6 +90,7 @@ function getInitialTheme(): string {
 
 export function App() {
   const [dataset, setDataset] = useState<AtlasDataset>(() => createEmptyAtlasDataset());
+  const [extendedData, setExtendedData] = useState<ExtendedAtlasPayload | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
@@ -81,7 +105,10 @@ export function App() {
     setLoading(true);
     setLoadError(null);
     try {
-      const res = await fetch(OFFICIAL_JSON_URL, { cache: 'no-store' });
+      const [res, extRes] = await Promise.all([
+        fetch(OFFICIAL_JSON_URL, { cache: 'no-store' }),
+        fetch(EXTENDED_JSON_URL, { cache: 'no-store' }).catch(() => null),
+      ]);
       if (!res.ok) {
         throw new Error(`HTTP ${res.status}`);
       }
@@ -92,6 +119,10 @@ export function App() {
         'ewing_inventory_dashboard_data.json'
       );
       setDataset(hydrated);
+      if (extRes && extRes.ok) {
+        const extJson = (await extRes.json()) as ExtendedAtlasPayload;
+        setExtendedData(extJson);
+      }
     } catch (err) {
       const msg = err instanceof Error ? err.message : 'Erro desconhecido';
       setLoadError(`Não foi possível carregar o JSON oficial do atlas (${msg}).`);
@@ -538,9 +569,11 @@ export function App() {
                   <span className="kpi-delta">8 alvos single · 28 pares bivalentes</span>
                 </div>
                 <div className="kpi-cell">
-                  <span className="kpi-num">{formatNumberPt(dataset.kpis.wave2Artifacts)}</span>
-                  <span className="kpi-cap">Artefatos concluídos na Onda 2</span>
-                  <span className="kpi-delta">PROGENy · Visium HD · T-cells · L-R · BioTIP</span>
+                  <span className="kpi-num">
+                    {formatNumberPt(dataset.kpis.wave2Artifacts + (extendedData?.meta.wave3_artifacts ?? 31))}
+                  </span>
+                  <span className="kpi-cap">Artefatos Ondas 2 + 3 + {extendedData?.meta.total_plots ?? 50} plots HD</span>
+                  <span className="kpi-delta">PROGENy · Visium HD · BioTIP · Booleana · CytoTRACE · MSC</span>
                 </div>
               </div>
             </div>
@@ -579,6 +612,19 @@ export function App() {
           biotipAnchors={dataset.biotip_anchors}
           onExportCsv={exportRowsToCsv}
         />
+
+        {/* SPREAD 07 — Onda 1 & Auditorias (Numbat, SLFN11, edgeR sc/sn & MPs) */}
+        {extendedData && (
+          <Wave1InventoryView wave1={extendedData.wave1} onExportCsv={exportRowsToCsv} />
+        )}
+
+        {/* SPREAD 08 — Onda 3 (Rede Booleana CTMC, Potência/Markov & MSC Congelada) */}
+        {extendedData && (
+          <Wave3View wave3={extendedData.wave3} onExportCsv={exportRowsToCsv} />
+        )}
+
+        {/* SPREAD 09 — Galeria Completa de Plots do Pipeline (50 figuras HD) */}
+        {extendedData && <PlotsGalleryView plots={extendedData.plots_catalog} />}
       </main>
 
       {/* Quiet Folio Colophon Footer */}
@@ -591,8 +637,8 @@ export function App() {
               <span className="logotype-title">Human Single-Cell &amp; Spatial Atlas</span>
             </div>
             <div className="mono-meta mt-1">
-              Dados exclusivos de <code>ewing_inventory_dashboard_data.json</code> · Ondas 1 e 2
-              concluídas · 100% tecidos humanos · 7 temas WCAG 2.2 AA
+              Dados exclusivos do pipeline unificado <code>Singlecell</code> · Ondas 1, 2 e 3
+              concluídas · 50 figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
             </div>
           </div>
 
