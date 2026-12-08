@@ -18,6 +18,13 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
   const [mpCohort, setMpCohort] = useState<string>('ALL');
   const [mpSearch, setMpSearch] = useState<string>('');
   const [numbatSample, setNumbatSample] = useState<string>('GSM8148860');
+  const [ewsCohort, setEwsCohort] = useState<string>('GSE243347');
+
+  const ewsV1Filtered = useMemo(() => {
+    return (wave1.ews_v1_clusters ?? [])
+      .filter((r) => r.cohort === ewsCohort)
+      .sort((a, b) => (b.mean_EWS_activity ?? 0) - (a.mean_EWS_activity ?? 0));
+  }, [wave1.ews_v1_clusters, ewsCohort]);
 
   const numbatFiltered = useMemo(() => {
     return wave1.numbat_pcnv
@@ -76,14 +83,58 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
               </button>
             </div>
             <p className="body-single max-w-4xl">
-              Consolidação completa das auditorias anti-artefato da Onda 1 e do controle de
-              modalidade da Onda 2: prova genética por haplótipo de que{' '}
-              <code>Tumor_CAF_like</code> é tumoral (<code>p_cnv = 0,9998–1,0000</code> vs controle
-              negativo diploide <code>CAF_true</code>), meta-análise limpa <code>SLFN11 ~ Set A</code>{' '}
-              (<code>k = 21</code>), ausência de viés <code>scRNA vs snRNA</code> nos alvos centrais
-              de Ewing e catálogo de Meta-Programas <code>starCAT</code> livres de estresse de
-              dissociação.
+              Consolidação completa das auditorias anti-artefato da Onda 1, do papel exato da
+              integração <code>integrated</code> e da metodologia de construção dos eixos tumorais e
+              espaciais (marcadores, fórmulas e métricas).
             </p>
+
+            {/* Box metodologico: Papel de integrated + Construcao dos Eixos (08, 10a, 09) */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div
+                className="p-4 space-y-2"
+                style={{ background: 'var(--paper-raised)', border: '1px solid var(--rule)' }}
+              >
+                <div className="kicker">PAPEL DA INTEGRAÇÃO (ÚNICA ATIVA: integrated)</div>
+                <p className="text-xs leading-relaxed" style={{ color: 'var(--ink)' }}>
+                  Cada estudo humano roda <strong>separadamente</strong> em <code>result/seurat/&lt;G&gt;/</code>.
+                  A única integração ativa (<code>enabled: true</code>) é <strong><code>integrated</code> (Nível 1, mesma modalidade)</strong>:
+                  junta <strong>apenas</strong> <code>PRJNA1054289</code> (10x 3&prime;) + <code>PRJNA1088440</code> (10x 5&prime;) ={' '}
+                  <strong>16.163 células</strong> via <strong>RPCA por estudo</strong> (sem genes Ig/TCR nos HVGs).
+                </p>
+                <ul className="text-xs space-y-1 list-disc pl-4" style={{ color: 'var(--ink-2)' }}>
+                  <li><strong>(a)</strong> Aumentar poder estatístico em 10x scRNA (L-R, PROGENy, células T).</li>
+                  <li><strong>(b)</strong> Fornecer a <strong>referência unificada de 14 tipos celulares</strong> (classe única <code>Tumor</code>, 0 células vazadas de <code>GSM7980899</code>) usada no <code>RCTD</code> espacial do <code>GSE322640</code>.</li>
+                  <li><code>GSE243347</code>, <code>SCPCP000015</code> e <code>GSE322640</code> <strong>não</strong> são integrados em matriz conjunta (separação validada pelo <code>edgeR</code> abaixo).</li>
+                </ul>
+              </div>
+
+              <div
+                className="p-4 space-y-2"
+                style={{ background: 'var(--paper-raised)', border: '1px solid var(--rule)' }}
+              >
+                <div className="kicker">COMO OS EIXOS FORAM CONSTRUÍDOS (MARCADORES &amp; MÉTRICAS)</div>
+                <div className="text-xs space-y-1.5 leading-relaxed" style={{ color: 'var(--ink-2)' }}>
+                  <div>
+                    <strong style={{ color: 'var(--ink)' }}>Eixo EWS v1 (<code>08_ews_axis</code>):</strong>{' '}
+                    <code>AddModuleScore</code> somente dentro de células malignas com <strong>17 alvos UP diretos sem ciclo</strong>{' '}
+                    (<code>NR0B1, NKX2-2, PRKCB, CAV1, GSTM4, IL1RAP, STEAP1, EZH2, DKK2, IGF1, CCND1, LEF1, SOX2, NGFR, FCGRT, KDSR, JARID2</code>) vs{' '}
+                    <strong>6 DOWN diretos</strong> (<code>TGFBR2, IGFBP3, LOX, DKK1, IGFBP5, CD59</code>). Métrica <strong>intra-amostra</strong>:{' '}
+                    <code>EWS_activity = z(UP) − z(DOWN)</code> + tercis (High/Int/Low) + <code>CAF_like = CAF ≥ q67 &amp; EWS-low</code>.
+                  </div>
+                  <div>
+                    <strong style={{ color: 'var(--ink)' }}>Painel Ewing v2 (<code>10a</code>):</strong>{' '}
+                    Split ortogonal <code>SetA</code> (50g) vs <code>SetB</code> (50g) vs <code>EWS_Repressed</code> (21g);{' '}
+                    <code>EWS_Core_Mean = 0,5·(SetA+SetB)</code>; <code>CAFlikeness_noAmbient</code> = média de <strong>7 genes limpos</strong>{' '}
+                    (<code>NT5E, CD44, LMO7, LOX, TGFBI, VIM, ZEB2</code>, excluindo 9 genes ECM ambiente); <code>Tumor_CAF_like ≥ P80</code> intra-tumor.
+                  </div>
+                  <div>
+                    <strong style={{ color: 'var(--ink)' }}>Espacial 8 µm (<code>09_spatial</code> + <code>11b</code>):</strong>{' '}
+                    <code>237.198</code> bins <code>8 µm</code> com coordenadas <code>(x,y)</code>, <code>RCTD</code> mascarado (21g removidos; <code>r = 0,92–0,95</code>),{' '}
+                    <code>BANKSY (λ=0,20)</code>, <code>w_Tumor &gt; 0,7</code> + WLS puro, borda CAF com permutação <code>3×3 (B=200)</code>, nichos GMM e <code>mistyR ≤24 µm</code>.
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Left Page: Numbat p_cnv + SLFN11 clean meta-analysis */}
@@ -210,6 +261,79 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
                 </table>
               </div>
             </div>
+
+            {/* Eixo EWS v1 (08_ews_axis) por coorte (todos os 5 scRNA/snRNA) */}
+            {ewsV1Filtered.length > 0 && (
+              <div className="space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h3 className="text-base font-bold" style={{ color: 'var(--ink)' }}>
+                      Eixo EWS v1 (08_ews_axis) por Cluster Maligno — Todos os 5 sc/snRNA
+                    </h3>
+                    <p className="mono-meta">
+                      EWS_activity = z(UP_17g) − z(DN_6g) intra-amostra · inclui novos runs de GSE243347 &amp; SCPCP000015
+                    </p>
+                  </div>
+                  <select
+                    value={ewsCohort}
+                    onChange={(e) => setEwsCohort(e.target.value)}
+                    className="folio-select"
+                    aria-label="Coorte 08_ews_axis"
+                  >
+                    {['GSE243347', 'SCPCP000015', 'PRJNA1054289', 'PRJNA1088440', 'integrated'].map(
+                      (c) => (
+                        <option key={c} value={c}>
+                          {c}
+                        </option>
+                      )
+                    )}
+                  </select>
+                </div>
+                <div className="overflow-x-auto max-h-[260px] overflow-y-auto">
+                  <table className="folio-table">
+                    <thead>
+                      <tr>
+                        <th>Cluster / Tipo Celular</th>
+                        <th className="num">n</th>
+                        <th className="num">EWS_act</th>
+                        <th className="num">% High</th>
+                        <th className="num">% CAF-like</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {ewsV1Filtered.map((r) => (
+                        <tr key={`${r.cohort}-${r.cluster}`}>
+                          <td className="font-mono text-[11px]">
+                            <strong>cl{r.cluster}</strong> · {r['Cell.Type']}
+                          </td>
+                          <td className="num">{r.n}</td>
+                          <td
+                            className="num font-bold"
+                            style={{
+                              color:
+                                (r.mean_EWS_activity ?? 0) >= 0
+                                  ? 'var(--violet-ink)'
+                                  : 'var(--vermilion-ink)',
+                            }}
+                          >
+                            {(r.mean_EWS_activity ?? 0) >= 0 ? '+' : ''}
+                            {r.mean_EWS_activity !== null
+                              ? formatNumberPt(r.mean_EWS_activity, 3)
+                              : '—'}
+                          </td>
+                          <td className="num">
+                            {r.pct_high !== null ? `${formatNumberPt(r.pct_high, 1)}%` : '—'}
+                          </td>
+                          <td className="num">
+                            {r.pct_CAF_like !== null ? `${formatNumberPt(r.pct_CAF_like, 1)}%` : '—'}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Right Page: edgeR scRNA vs snRNA + Meta-Programs starCAT */}

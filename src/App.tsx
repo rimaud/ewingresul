@@ -63,7 +63,7 @@ const SPREADS: SpreadMeta[] = [
   {
     id: 's09',
     num: '09',
-    shortLabel: 'Plots (50)',
+    shortLabel: 'Plots (60)',
     runningTitle: '09 · Galeria Completa de Plots do Pipeline (Ondas 1–3)',
   },
 ];
@@ -638,7 +638,7 @@ export function App() {
             </div>
             <div className="mono-meta mt-1">
               Dados exclusivos do pipeline unificado <code>Singlecell</code> · Ondas 1, 2 e 3
-              concluídas · 50 figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
+              concluídas · {extendedData?.meta.total_plots ?? 60} figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
             </div>
           </div>
 

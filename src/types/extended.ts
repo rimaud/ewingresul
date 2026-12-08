@@ -132,6 +132,20 @@ export interface PlotCatalogItem {
   path: string;
 }
 
+export interface EwsV1ClusterRecord {
+  cohort: string;
+  cluster: string;
+  'Cell.Type': string;
+  n: number | null;
+  mean_EWS_activity: number | null;
+  mean_EWS_up: number | null;
+  mean_EWS_dn: number | null;
+  mean_CAF: number | null;
+  pct_high: number | null;
+  pct_low: number | null;
+  pct_CAF_like: number | null;
+}
+
 export interface ExtendedAtlasPayload {
   meta: {
     updated: string;
@@ -144,6 +158,7 @@ export interface ExtendedAtlasPayload {
     numbat_pcnv: NumbatPcnvRecord[];
     slfn11_meta: Slfn11MetaRecord[];
     metaprograms: MetaProgramRecord[];
+    ews_v1_clusters?: EwsV1ClusterRecord[];
     gse243347_pairs: Gse24PairRecord[];
     edger_sc_vs_sn_key: EdgerKeyRecord[];
   };
