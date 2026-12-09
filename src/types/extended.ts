@@ -146,6 +146,16 @@ export interface EwsV1ClusterRecord {
   pct_CAF_like: number | null;
 }
 
+export interface InfercnvClusterRecord {
+  cohort: string;
+  cluster: string;
+  rank: number | null;
+  cnv_score: number | null;
+  scevan_pct_tumor: number | null;
+  n_cells: number | null;
+  'Cell.Type': string;
+}
+
 export interface ExtendedAtlasPayload {
   meta: {
     updated: string;
@@ -159,6 +169,7 @@ export interface ExtendedAtlasPayload {
     slfn11_meta: Slfn11MetaRecord[];
     metaprograms: MetaProgramRecord[];
     ews_v1_clusters?: EwsV1ClusterRecord[];
+    infercnv_clusters?: InfercnvClusterRecord[];
     gse243347_pairs: Gse24PairRecord[];
     edger_sc_vs_sn_key: EdgerKeyRecord[];
   };

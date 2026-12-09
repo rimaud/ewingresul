@@ -19,12 +19,19 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
   const [mpSearch, setMpSearch] = useState<string>('');
   const [numbatSample, setNumbatSample] = useState<string>('GSM8148860');
   const [ewsCohort, setEwsCohort] = useState<string>('GSE243347');
+  const [cnvCohort, setCnvCohort] = useState<string>('GSE243347');
 
   const ewsV1Filtered = useMemo(() => {
     return (wave1.ews_v1_clusters ?? [])
       .filter((r) => r.cohort === ewsCohort)
       .sort((a, b) => (b.mean_EWS_activity ?? 0) - (a.mean_EWS_activity ?? 0));
   }, [wave1.ews_v1_clusters, ewsCohort]);
+
+  const infercnvFiltered = useMemo(() => {
+    return (wave1.infercnv_clusters ?? [])
+      .filter((r) => r.cohort === cnvCohort)
+      .sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
+  }, [wave1.infercnv_clusters, cnvCohort]);
 
   const numbatFiltered = useMemo(() => {
     return wave1.numbat_pcnv
@@ -467,6 +474,74 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
                 </table>
               </div>
             </div>
+
+            {/* inferCNV vs SCEVAN vs M4 (todos os 5 scRNA/snRNA) */}
+            {infercnvFiltered.length > 0 && (
+              <div className="space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h3 className="text-base font-bold" style={{ color: 'var(--ink)' }}>
+                      CNV por Cluster: inferCNV vs SCEVAN vs M4 (5 Coortes sc/snRNA)
+                    </h3>
+                    <p className="mono-meta">
+                      inferCNV coloca 100% dos top 8 clusters em Ewing (resgata falsos-negativos do SCEVAN em GSE243347 e SCPCP000015)
+                    </p>
+                  </div>
+                  <select
+                    value={cnvCohort}
+                    onChange={(e) => setCnvCohort(e.target.value)}
+                    className="folio-select"
+                    aria-label="Coorte inferCNV"
+                  >
+                    {['GSE243347', 'SCPCP000015', 'PRJNA1054289', 'PRJNA1088440', 'integrated'].map(
+                      (c) => (
+                        <option key={c} value={c}>
+                          {c}
+                        </option>
+                      )
+                    )}
+                  </select>
+                </div>
+                <div className="overflow-x-auto max-h-[260px] overflow-y-auto">
+                  <table className="folio-table">
+                    <thead>
+                      <tr>
+                        <th className="num">Rank</th>
+                        <th>Cluster / Tipo Celular (M4)</th>
+                        <th className="num">n</th>
+                        <th className="num">inferCNV</th>
+                        <th className="num">SCEVAN %</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {infercnvFiltered.map((r) => {
+                        const isEwing = r['Cell.Type'].toLowerCase().includes('ewing');
+                        return (
+                          <tr key={`${r.cohort}-${r.cluster}`}>
+                            <td className="num font-mono text-[11px]">{r.rank}</td>
+                            <td className="font-mono text-[11px]">
+                              <strong>cl{r.cluster}</strong> · {r['Cell.Type']}
+                            </td>
+                            <td className="num">{r.n_cells}</td>
+                            <td
+                              className="num font-bold font-mono text-[11px]"
+                              style={{ color: isEwing ? 'var(--violet-ink)' : 'var(--sem-green-ink)' }}
+                            >
+                              {r.cnv_score !== null ? formatNumberPt(r.cnv_score, 5) : '—'}
+                            </td>
+                            <td className="num font-mono text-[11px]">
+                              {r.scevan_pct_tumor !== null
+                                ? `${formatNumberPt(r.scevan_pct_tumor, 1)}%`
+                                : '—'}
+                            </td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </div>

@@ -63,7 +63,7 @@ const SPREADS: SpreadMeta[] = [
   {
     id: 's09',
     num: '09',
-    shortLabel: 'Plots (60)',
+    shortLabel: 'Plots (70)',
     runningTitle: '09 · Galeria Completa de Plots do Pipeline (Ondas 1–3)',
   },
 ];

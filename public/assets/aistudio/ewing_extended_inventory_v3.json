@@ -6,7 +6,7 @@
       "Onda 2",
       "Onda 3"
     ],
-    "total_plots": 60,
+    "total_plots": 70,
     "wave3_artifacts": 31,
     "msc_reference": "GSE130020 (96 MSCs humanas medula ossea, 2 doadores MSC-7BJ/MSC-15FL, Smart-seq2)"
   },
@@ -1779,6 +1779,1394 @@
         "pct_high": 14.8,
         "pct_low": 57.0,
         "pct_CAF_like": 32.2
+      }
+    ],
+    "infercnv_clusters": [
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "6",
+        "rank": 1.0,
+        "cnv_score": 0.0011,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 386.0,
+        "Cell.Type": "Stroma / Fibroblast (low-UMI)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "24",
+        "rank": 2.0,
+        "cnv_score": 0.00094,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 123.0,
+        "Cell.Type": "Macrophage / cDC"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "19",
+        "rank": 3.0,
+        "cnv_score": 0.00083,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 189.0,
+        "Cell.Type": "Pericyte (RGS5+/NOTCH3+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "1",
+        "rank": 4.0,
+        "cnv_score": 0.00079,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 588.0,
+        "Cell.Type": "CD8 T / cytotoxic"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "21",
+        "rank": 5.0,
+        "cnv_score": 0.00078,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 152.0,
+        "Cell.Type": "Schwann cell"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "22",
+        "rank": 6.0,
+        "cnv_score": 0.00073,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 145.0,
+        "Cell.Type": "NK cell"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "5",
+        "rank": 7.0,
+        "cnv_score": 0.00072,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 428.0,
+        "Cell.Type": "CD4 T cell (IL7R+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "15",
+        "rank": 8.0,
+        "cnv_score": 0.00068,
+        "scevan_pct_tumor": 48.6,
+        "n_cells": 278.0,
+        "Cell.Type": "Ewing sarcoma - epithelial-like (ES-Epi, high-MT)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "28",
+        "rank": 9.0,
+        "cnv_score": 0.00066,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 40.0,
+        "Cell.Type": "Cycling stromal / T cells (mixed)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "23",
+        "rank": 10.0,
+        "cnv_score": 0.00064,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 136.0,
+        "Cell.Type": "Fibroblast (subepithelial, SGCZ+/PDGFRA+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "25",
+        "rank": 11.0,
+        "cnv_score": 0.00063,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 85.0,
+        "Cell.Type": "Endothelial (capillary, CD36+/BTNL9+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "3",
+        "rank": 12.0,
+        "cnv_score": 0.00063,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 502.0,
+        "Cell.Type": "Pericyte / vSMC (STEAP4+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "20",
+        "rank": 13.0,
+        "cnv_score": 0.00062,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 176.0,
+        "Cell.Type": "Neutrophil"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "0",
+        "rank": 14.0,
+        "cnv_score": 0.00058,
+        "scevan_pct_tumor": 88.1,
+        "n_cells": 756.0,
+        "Cell.Type": "Ewing sarcoma - epithelial-like (ES-Epi)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "12",
+        "rank": 15.0,
+        "cnv_score": 0.00058,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 308.0,
+        "Cell.Type": "Fibroblast (adventitial, ADH1B+/DCN+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "2",
+        "rank": 16.0,
+        "cnv_score": 0.00057,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 513.0,
+        "Cell.Type": "Fibroblast (PDGFRA+/ITGA8+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "9",
+        "rank": 17.0,
+        "cnv_score": 0.00053,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 351.0,
+        "Cell.Type": "Mast cell"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "26",
+        "rank": 18.0,
+        "cnv_score": 0.00052,
+        "scevan_pct_tumor": 1.2,
+        "n_cells": 80.0,
+        "Cell.Type": "Urothelium (luminal/umbrella)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "14",
+        "rank": 19.0,
+        "cnv_score": 0.00051,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 291.0,
+        "Cell.Type": "Endothelial (tumor-enriched, VWF+/PLVAP+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "7",
+        "rank": 20.0,
+        "cnv_score": 0.00051,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 375.0,
+        "Cell.Type": "Vascular smooth muscle (MCAM+/MYH11+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "11",
+        "rank": 21.0,
+        "cnv_score": 0.00049,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 335.0,
+        "Cell.Type": "Endothelial (venous, ACKR1+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "27",
+        "rank": 22.0,
+        "cnv_score": 0.00048,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 54.0,
+        "Cell.Type": "Schwann / neural-crest-like (GSM7980897 candidate)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "13",
+        "rank": 23.0,
+        "cnv_score": 0.00047,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 295.0,
+        "Cell.Type": "Endothelial (capillary, EMCN+/FLT1+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "4",
+        "rank": 24.0,
+        "cnv_score": 0.00045,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 449.0,
+        "Cell.Type": "Myofibroblast / CAF (THY1+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "18",
+        "rank": 25.0,
+        "cnv_score": 0.00042,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 191.0,
+        "Cell.Type": "CAF (POSTN+/PDPN+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "17",
+        "rank": 26.0,
+        "cnv_score": 0.00041,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 239.0,
+        "Cell.Type": "Endothelial (arterial, SEMA3G+/VEGFC+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "8",
+        "rank": 27.0,
+        "cnv_score": 0.00035,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 357.0,
+        "Cell.Type": "Smooth muscle (detrusor, MYH11+/DES+)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "16",
+        "rank": 28.0,
+        "cnv_score": 0.00034,
+        "scevan_pct_tumor": 83.1,
+        "n_cells": 261.0,
+        "Cell.Type": "Ewing sarcoma - epithelial-like (ES-Epi, luminal)"
+      },
+      {
+        "cohort": "PRJNA1054289",
+        "cluster": "10",
+        "rank": 29.0,
+        "cnv_score": 9e-05,
+        "scevan_pct_tumor": 2.0,
+        "n_cells": 343.0,
+        "Cell.Type": "Urothelium (basal/intermediate)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "15",
+        "rank": 1.0,
+        "cnv_score": 0.00195,
+        "scevan_pct_tumor": 0.5,
+        "n_cells": 215.0,
+        "Cell.Type": "Ewing sarcoma - neural/high-MT"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "10",
+        "rank": 2.0,
+        "cnv_score": 0.00086,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 286.0,
+        "Cell.Type": "T cell (GSM9079331-enriched)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "23",
+        "rank": 3.0,
+        "cnv_score": 0.00079,
+        "scevan_pct_tumor": 100.0,
+        "n_cells": 104.0,
+        "Cell.Type": "Ewing sarcoma - EWS-FLI1-high (GSM9079331)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "14",
+        "rank": 4.0,
+        "cnv_score": 0.00071,
+        "scevan_pct_tumor": 30.2,
+        "n_cells": 225.0,
+        "Cell.Type": "Ewing sarcoma - low-UMI / ribosomal"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "21",
+        "rank": 5.0,
+        "cnv_score": 0.00064,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 117.0,
+        "Cell.Type": "Pericyte / vSMC"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "28",
+        "rank": 6.0,
+        "cnv_score": 0.00064,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 33.0,
+        "Cell.Type": "Bone marrow fibroblast / MSC (POSTN+)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "0",
+        "rank": 7.0,
+        "cnv_score": 0.00061,
+        "scevan_pct_tumor": 81.8,
+        "n_cells": 702.0,
+        "Cell.Type": "Ewing sarcoma - neural/neuroendocrine-like"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "8",
+        "rank": 8.0,
+        "cnv_score": 0.00061,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 294.0,
+        "Cell.Type": "Endothelial (capillary, PLVAP+/FLT1+)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "2",
+        "rank": 9.0,
+        "cnv_score": 0.00058,
+        "scevan_pct_tumor": 81.5,
+        "n_cells": 658.0,
+        "Cell.Type": "Ewing sarcoma - mesenchymal/ECM-like"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "22",
+        "rank": 10.0,
+        "cnv_score": 0.00058,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 111.0,
+        "Cell.Type": "B cell (naive/immature)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "1",
+        "rank": 11.0,
+        "cnv_score": 0.00054,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 680.0,
+        "Cell.Type": "Monocyte (classical, S100A8+/CD14+)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "19",
+        "rank": 12.0,
+        "cnv_score": 0.00054,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 151.0,
+        "Cell.Type": "B-cell precursor (DNTT+/VPREB1+ hematogone)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "9",
+        "rank": 13.0,
+        "cnv_score": 0.00052,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 290.0,
+        "Cell.Type": "CD8 T / cytotoxic"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "20",
+        "rank": 14.0,
+        "cnv_score": 0.00051,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 124.0,
+        "Cell.Type": "pDC"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "3",
+        "rank": 15.0,
+        "cnv_score": 0.00048,
+        "scevan_pct_tumor": 86.2,
+        "n_cells": 542.0,
+        "Cell.Type": "Ewing sarcoma - NKX2-2+ neural-like"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "7",
+        "rank": 16.0,
+        "cnv_score": 0.00048,
+        "scevan_pct_tumor": 0.3,
+        "n_cells": 325.0,
+        "Cell.Type": "Cycling myeloid progenitor (MPO+/AZU1+)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "4",
+        "rank": 17.0,
+        "cnv_score": 0.00046,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 531.0,
+        "Cell.Type": "T cell (IL7R+/CD3E+)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "13",
+        "rank": 18.0,
+        "cnv_score": 0.00044,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 232.0,
+        "Cell.Type": "NK / cytotoxic T cell"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "26",
+        "rank": 19.0,
+        "cnv_score": 0.00044,
+        "scevan_pct_tumor": 2.3,
+        "n_cells": 44.0,
+        "Cell.Type": "Cycling CD8 T / NK cell"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "6",
+        "rank": 20.0,
+        "cnv_score": 0.00043,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 327.0,
+        "Cell.Type": "Macrophage (C1Q+/TAM)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "5",
+        "rank": 21.0,
+        "cnv_score": 0.00041,
+        "scevan_pct_tumor": 90.6,
+        "n_cells": 456.0,
+        "Cell.Type": "Ewing sarcoma - translational/EWS-FLI1-high"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "24",
+        "rank": 22.0,
+        "cnv_score": 0.00038,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 99.0,
+        "Cell.Type": "CAF / Myofibroblast"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "17",
+        "rank": 23.0,
+        "cnv_score": 0.00037,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 205.0,
+        "Cell.Type": "Endothelial (venular, ACKR1+/VWF+)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "11",
+        "rank": 24.0,
+        "cnv_score": 0.00028,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 260.0,
+        "Cell.Type": "Monocyte (FCN1+/CD14+/CD83+)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "18",
+        "rank": 25.0,
+        "cnv_score": 0.00027,
+        "scevan_pct_tumor": 0.6,
+        "n_cells": 166.0,
+        "Cell.Type": "B-cell precursor (cycling hematogone)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "16",
+        "rank": 26.0,
+        "cnv_score": 0.00024,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 212.0,
+        "Cell.Type": "cDC (HLA-II high)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "27",
+        "rank": 27.0,
+        "cnv_score": 0.00022,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 36.0,
+        "Cell.Type": "Plasma cell"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "12",
+        "rank": 28.0,
+        "cnv_score": 7e-05,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 260.0,
+        "Cell.Type": "Erythroid precursor (cycling)"
+      },
+      {
+        "cohort": "PRJNA1088440",
+        "cluster": "25",
+        "rank": 29.0,
+        "cnv_score": 6e-05,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 52.0,
+        "Cell.Type": "Osteoclast"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "2",
+        "rank": 1.0,
+        "cnv_score": 0.00066,
+        "scevan_pct_tumor": 52.9,
+        "n_cells": 980.0,
+        "Cell.Type": "Ewing sarcoma - mesenchymal/high-MT"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "14",
+        "rank": 2.0,
+        "cnv_score": 0.00058,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 441.0,
+        "Cell.Type": "Cycling myeloid progenitor (MPO+/AZU1+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "1",
+        "rank": 3.0,
+        "cnv_score": 0.00057,
+        "scevan_pct_tumor": 93.0,
+        "n_cells": 1019.0,
+        "Cell.Type": "Ewing sarcoma - neural/neuroendocrine-like"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "11",
+        "rank": 4.0,
+        "cnv_score": 0.00056,
+        "scevan_pct_tumor": 22.4,
+        "n_cells": 558.0,
+        "Cell.Type": "Low-UMI / ribosomal (mixed tumor & stroma)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "0",
+        "rank": 5.0,
+        "cnv_score": 0.00055,
+        "scevan_pct_tumor": 0.2,
+        "n_cells": 1163.0,
+        "Cell.Type": "T cell (IL7R+/CD3E+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "4",
+        "rank": 6.0,
+        "cnv_score": 0.00055,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 739.0,
+        "Cell.Type": "CD8 T / NK cytotoxic"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "10",
+        "rank": 7.0,
+        "cnv_score": 0.00054,
+        "scevan_pct_tumor": 96.8,
+        "n_cells": 561.0,
+        "Cell.Type": "Ewing sarcoma - translational/EWS-FLI1-high"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "31",
+        "rank": 8.0,
+        "cnv_score": 0.00051,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 134.0,
+        "Cell.Type": "CAF / Myofibroblast (COL6A2+/FN1+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "28",
+        "rank": 9.0,
+        "cnv_score": 0.0005,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 207.0,
+        "Cell.Type": "Neutrophil"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "34",
+        "rank": 10.0,
+        "cnv_score": 0.00049,
+        "scevan_pct_tumor": 5.5,
+        "n_cells": 55.0,
+        "Cell.Type": "Cycling CD8 T / NK cell"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "17",
+        "rank": 11.0,
+        "cnv_score": 0.00048,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 418.0,
+        "Cell.Type": "Endothelial (tumor-enriched, PLVAP+/ENG+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "29",
+        "rank": 12.0,
+        "cnv_score": 0.00047,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 200.0,
+        "Cell.Type": "pDC / Plasma cell"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "3",
+        "rank": 13.0,
+        "cnv_score": 0.00047,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 852.0,
+        "Cell.Type": "Monocyte (S100A8+/CD14+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "30",
+        "rank": 14.0,
+        "cnv_score": 0.00045,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 151.0,
+        "Cell.Type": "Schwann cell"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "16",
+        "rank": 15.0,
+        "cnv_score": 0.00041,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 426.0,
+        "Cell.Type": "B cell / hematogone (VPREB1+/CD79A+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "21",
+        "rank": 16.0,
+        "cnv_score": 0.00041,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 365.0,
+        "Cell.Type": "Endothelial (arterial, CDH5+/CLDN5+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "8",
+        "rank": 17.0,
+        "cnv_score": 0.00041,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 607.0,
+        "Cell.Type": "T cell (GSM9079331 / bladder)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "20",
+        "rank": 18.0,
+        "cnv_score": 0.0004,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 378.0,
+        "Cell.Type": "Macrophage (C1Q+/TAM)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "9",
+        "rank": 19.0,
+        "cnv_score": 0.00036,
+        "scevan_pct_tumor": 0.2,
+        "n_cells": 605.0,
+        "Cell.Type": "Endothelial (venous, ACKR1+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "25",
+        "rank": 20.0,
+        "cnv_score": 0.00033,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 316.0,
+        "Cell.Type": "Fibroblast (adventitial, FBLN1+/DCN+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "32",
+        "rank": 21.0,
+        "cnv_score": 0.00032,
+        "scevan_pct_tumor": 94.5,
+        "n_cells": 110.0,
+        "Cell.Type": "Ewing sarcoma - EWS-FLI1-high (GSM9079331)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "5",
+        "rank": 22.0,
+        "cnv_score": 0.00032,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 686.0,
+        "Cell.Type": "Pericyte / CAF (PDGFRB+/NOTCH3+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "33",
+        "rank": 23.0,
+        "cnv_score": 0.00031,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 67.0,
+        "Cell.Type": "Schwann / neural-crest-like (tumor-enriched)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "13",
+        "rank": 24.0,
+        "cnv_score": 0.0003,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 508.0,
+        "Cell.Type": "Pericyte / vSMC (STEAP4+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "24",
+        "rank": 25.0,
+        "cnv_score": 0.00029,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 319.0,
+        "Cell.Type": "Fibroblast / CAF (PDGFRA+/DCN+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "12",
+        "rank": 26.0,
+        "cnv_score": 0.00027,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 522.0,
+        "Cell.Type": "Fibroblast (PDGFRA+/ITGA8+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "19",
+        "rank": 27.0,
+        "cnv_score": 0.00026,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 380.0,
+        "Cell.Type": "Endothelial (capillary, EMCN+/FLT1+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "22",
+        "rank": 28.0,
+        "cnv_score": 0.00026,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 360.0,
+        "Cell.Type": "Mast cell"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "27",
+        "rank": 29.0,
+        "cnv_score": 0.00026,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 225.0,
+        "Cell.Type": "cDC (HLA-II high)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "15",
+        "rank": 30.0,
+        "cnv_score": 0.00022,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 429.0,
+        "Cell.Type": "Vascular smooth muscle (MCAM+/MYH11+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "7",
+        "rank": 31.0,
+        "cnv_score": 0.00018,
+        "scevan_pct_tumor": 80.8,
+        "n_cells": 635.0,
+        "Cell.Type": "Ewing sarcoma - epithelial-like (ES-Epi)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "6",
+        "rank": 32.0,
+        "cnv_score": 0.00017,
+        "scevan_pct_tumor": 78.5,
+        "n_cells": 669.0,
+        "Cell.Type": "Ewing sarcoma - epithelial-like (ES-Epi, luminal)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "23",
+        "rank": 33.0,
+        "cnv_score": 0.00015,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 357.0,
+        "Cell.Type": "Smooth muscle (detrusor, MYH11+/DES+)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "35",
+        "rank": 34.0,
+        "cnv_score": 0.00013,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 54.0,
+        "Cell.Type": "Osteoclast"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "26",
+        "rank": 35.0,
+        "cnv_score": 8e-05,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 254.0,
+        "Cell.Type": "Erythroid precursor (cycling)"
+      },
+      {
+        "cohort": "integrated",
+        "cluster": "18",
+        "rank": 36.0,
+        "cnv_score": 4e-05,
+        "scevan_pct_tumor": 7.3,
+        "n_cells": 413.0,
+        "Cell.Type": "Urothelium"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "19",
+        "rank": 1.0,
+        "cnv_score": 0.00151,
+        "scevan_pct_tumor": 99.0,
+        "n_cells": 99.0,
+        "Cell.Type": "Ewing sarcoma - EWS-low/ribosomal (ES-046)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "16",
+        "rank": 2.0,
+        "cnv_score": 0.00126,
+        "scevan_pct_tumor": 96.5,
+        "n_cells": 115.0,
+        "Cell.Type": "Ewing sarcoma (ES-025, STEAP1+/CLDN1+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "20",
+        "rank": 3.0,
+        "cnv_score": 0.00121,
+        "scevan_pct_tumor": 67.4,
+        "n_cells": 95.0,
+        "Cell.Type": "Ewing sarcoma - hypoxic/neuroectodermal (BNIP3+/CAV1+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "2",
+        "rank": 4.0,
+        "cnv_score": 0.00092,
+        "scevan_pct_tumor": 98.3,
+        "n_cells": 413.0,
+        "Cell.Type": "Ewing sarcoma - neuroectodermal (SYNPR+/DKK2+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "8",
+        "rank": 5.0,
+        "cnv_score": 0.00086,
+        "scevan_pct_tumor": 92.8,
+        "n_cells": 195.0,
+        "Cell.Type": "Ewing sarcoma (ES-027, EWS-high)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "7",
+        "rank": 6.0,
+        "cnv_score": 0.00081,
+        "scevan_pct_tumor": 7.3,
+        "n_cells": 205.0,
+        "Cell.Type": "Ewing sarcoma - high-MT/stressed"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "10",
+        "rank": 7.0,
+        "cnv_score": 0.00079,
+        "scevan_pct_tumor": 5.1,
+        "n_cells": 156.0,
+        "Cell.Type": "Ewing sarcoma - p53/senescence-like (ES-030, CDKN1A+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "27",
+        "rank": 8.0,
+        "cnv_score": 0.00074,
+        "scevan_pct_tumor": 72.7,
+        "n_cells": 22.0,
+        "Cell.Type": "Ewing sarcoma - neural-like (ES-030, FEV+/CRMP1+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "11",
+        "rank": 9.0,
+        "cnv_score": 0.00073,
+        "scevan_pct_tumor": 59.3,
+        "n_cells": 145.0,
+        "Cell.Type": "Endothelial cell (VWF+/AQP1+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "14",
+        "rank": 10.0,
+        "cnv_score": 0.00072,
+        "scevan_pct_tumor": 2.3,
+        "n_cells": 131.0,
+        "Cell.Type": "NK / cytotoxic T cell (NKG7+/GNLY+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "18",
+        "rank": 11.0,
+        "cnv_score": 0.00072,
+        "scevan_pct_tumor": 71.0,
+        "n_cells": 100.0,
+        "Cell.Type": "Ewing sarcoma - proliferating (MKI67+/TOP2A+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "1",
+        "rank": 12.0,
+        "cnv_score": 0.00069,
+        "scevan_pct_tumor": 91.1,
+        "n_cells": 473.0,
+        "Cell.Type": "Ewing sarcoma (ES-030, EWS-high)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "24",
+        "rank": 13.0,
+        "cnv_score": 0.00068,
+        "scevan_pct_tumor": 95.7,
+        "n_cells": 47.0,
+        "Cell.Type": "Ewing sarcoma (ES-016-biopsy, NKX2-2+/PRAME+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "0",
+        "rank": 14.0,
+        "cnv_score": 0.00067,
+        "scevan_pct_tumor": 0.5,
+        "n_cells": 642.0,
+        "Cell.Type": "T cell (CD3E+/IL7R+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "4",
+        "rank": 15.0,
+        "cnv_score": 0.00065,
+        "scevan_pct_tumor": 89.8,
+        "n_cells": 353.0,
+        "Cell.Type": "Ewing sarcoma (ES-042, HOXD13+/ENPP1+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "15",
+        "rank": 16.0,
+        "cnv_score": 0.00059,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 117.0,
+        "Cell.Type": "Monocyte (FCN1+/S100A9+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "13",
+        "rank": 17.0,
+        "cnv_score": 0.00058,
+        "scevan_pct_tumor": 5.2,
+        "n_cells": 135.0,
+        "Cell.Type": "B cell (MS4A1+/CD79A+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "9",
+        "rank": 18.0,
+        "cnv_score": 0.00056,
+        "scevan_pct_tumor": 61.6,
+        "n_cells": 159.0,
+        "Cell.Type": "Ewing sarcoma (ES-034, EWS-high)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "3",
+        "rank": 19.0,
+        "cnv_score": 0.00055,
+        "scevan_pct_tumor": 3.1,
+        "n_cells": 354.0,
+        "Cell.Type": "Endothelial cell (PECAM1+/CDH5+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "26",
+        "rank": 20.0,
+        "cnv_score": 0.00054,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 29.0,
+        "Cell.Type": "Skeletal muscle / myoblast (CHRNA1+/H19+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "23",
+        "rank": 21.0,
+        "cnv_score": 0.00053,
+        "scevan_pct_tumor": 98.4,
+        "n_cells": 61.0,
+        "Cell.Type": "Ewing sarcoma (ES-039, EWS-high)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "28",
+        "rank": 22.0,
+        "cnv_score": 0.00053,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 19.0,
+        "Cell.Type": "Mast cell (TPSAB1+/KIT+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "5",
+        "rank": 23.0,
+        "cnv_score": 0.00049,
+        "scevan_pct_tumor": 0.4,
+        "n_cells": 236.0,
+        "Cell.Type": "Macrophage / TAM (C1QA+/CD68+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "21",
+        "rank": 24.0,
+        "cnv_score": 0.00048,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 74.0,
+        "Cell.Type": "Endothelial cell (VWF+/FLT1+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "6",
+        "rank": 25.0,
+        "cnv_score": 0.00047,
+        "scevan_pct_tumor": 4.3,
+        "n_cells": 232.0,
+        "Cell.Type": "Pericyte / vSMC (RGS5+/PDGFRB+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "25",
+        "rank": 26.0,
+        "cnv_score": 0.00046,
+        "scevan_pct_tumor": 97.2,
+        "n_cells": 36.0,
+        "Cell.Type": "Ewing sarcoma (ES-049)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "12",
+        "rank": 27.0,
+        "cnv_score": 0.00027,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 138.0,
+        "Cell.Type": "Dendritic cell / APC (HLA-DRA+/CST3+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "17",
+        "rank": 28.0,
+        "cnv_score": 0.00023,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 110.0,
+        "Cell.Type": "Fibroblast / CAF (COL1A1+/DCN+/LUM+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "22",
+        "rank": 29.0,
+        "cnv_score": 0.00015,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 69.0,
+        "Cell.Type": "Schwann / neural crest-like cell (SOX10+/NGFR+)"
+      },
+      {
+        "cohort": "GSE243347",
+        "cluster": "29",
+        "rank": 30.0,
+        "cnv_score": 0.00013,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 16.0,
+        "Cell.Type": "Macrophage / TAM (MARCO+/MRC1+/C1QA+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "20",
+        "rank": 1.0,
+        "cnv_score": 0.00224,
+        "scevan_pct_tumor": 1.4,
+        "n_cells": 213.0,
+        "Cell.Type": "Ewing sarcoma - ribosomal-high (SCPCS000492)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "4",
+        "rank": 2.0,
+        "cnv_score": 0.00187,
+        "scevan_pct_tumor": 24.2,
+        "n_cells": 2107.0,
+        "Cell.Type": "Ewing sarcoma - EWS-low/ribosomal (SCPCS000493)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "18",
+        "rank": 3.0,
+        "cnv_score": 0.00179,
+        "scevan_pct_tumor": 71.9,
+        "n_cells": 342.0,
+        "Cell.Type": "Ewing sarcoma - EWS-moderate (SCPCS000493)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "0",
+        "rank": 4.0,
+        "cnv_score": 0.00178,
+        "scevan_pct_tumor": 67.3,
+        "n_cells": 2631.0,
+        "Cell.Type": "Ewing sarcoma (SCPCS000493, ERBB4+/NELL2+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "10",
+        "rank": 5.0,
+        "cnv_score": 0.00143,
+        "scevan_pct_tumor": 1.9,
+        "n_cells": 786.0,
+        "Cell.Type": "Ewing sarcoma - ribosomal/OXPHOS (SCPCS000492)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "15",
+        "rank": 6.0,
+        "cnv_score": 0.00133,
+        "scevan_pct_tumor": 1.9,
+        "n_cells": 415.0,
+        "Cell.Type": "Ewing sarcoma - proliferating (SCPCS000495/496, TOP2A+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "2",
+        "rank": 7.0,
+        "cnv_score": 0.0013,
+        "scevan_pct_tumor": 2.6,
+        "n_cells": 2389.0,
+        "Cell.Type": "Ewing sarcoma (SCPCS000495/496, SOX6+/PAPPA+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "5",
+        "rank": 8.0,
+        "cnv_score": 0.00128,
+        "scevan_pct_tumor": 0.9,
+        "n_cells": 2065.0,
+        "Cell.Type": "Ewing sarcoma - MT/SOX6+ (SCPCS000495/496)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "9",
+        "rank": 9.0,
+        "cnv_score": 0.00124,
+        "scevan_pct_tumor": 13.5,
+        "n_cells": 799.0,
+        "Cell.Type": "Ewing sarcoma - OXPHOS (SCPCS000496)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "25",
+        "rank": 10.0,
+        "cnv_score": 0.00122,
+        "scevan_pct_tumor": 68.5,
+        "n_cells": 149.0,
+        "Cell.Type": "Ewing sarcoma (SCPCS000490, FGF14+/DLG2+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "13",
+        "rank": 11.0,
+        "cnv_score": 0.00121,
+        "scevan_pct_tumor": 2.3,
+        "n_cells": 526.0,
+        "Cell.Type": "Ewing sarcoma - EWS-high (SCPCS000492)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "23",
+        "rank": 12.0,
+        "cnv_score": 0.0012,
+        "scevan_pct_tumor": 0.6,
+        "n_cells": 162.0,
+        "Cell.Type": "Ewing sarcoma - EWS-high neural (SCPCS000492)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "26",
+        "rank": 13.0,
+        "cnv_score": 0.00118,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 74.0,
+        "Cell.Type": "Ewing sarcoma - cycling (SCPCS000494, DIAPH3+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "6",
+        "rank": 14.0,
+        "cnv_score": 0.00118,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 1841.0,
+        "Cell.Type": "Ewing sarcoma (SCPCS000494, LOXHD1+/CDH11+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "7",
+        "rank": 15.0,
+        "cnv_score": 0.00118,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 1321.0,
+        "Cell.Type": "Ewing sarcoma - neural-like (SCPCS000494)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "8",
+        "rank": 16.0,
+        "cnv_score": 0.00116,
+        "scevan_pct_tumor": 57.1,
+        "n_cells": 889.0,
+        "Cell.Type": "Ewing sarcoma - proliferating G2M (SCPCS000492)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "12",
+        "rank": 17.0,
+        "cnv_score": 0.00111,
+        "scevan_pct_tumor": 76.7,
+        "n_cells": 574.0,
+        "Cell.Type": "Ewing sarcoma - stress/CACNB2+ (SCPCS000492)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "1",
+        "rank": 18.0,
+        "cnv_score": 0.00106,
+        "scevan_pct_tumor": 53.9,
+        "n_cells": 2465.0,
+        "Cell.Type": "Ewing sarcoma (SCPCS000492, SDK1+/FGF13+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "17",
+        "rank": 19.0,
+        "cnv_score": 0.00083,
+        "scevan_pct_tumor": 10.1,
+        "n_cells": 367.0,
+        "Cell.Type": "Macrophage / TAM (MSR1+/DOCK8+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "22",
+        "rank": 20.0,
+        "cnv_score": 0.00069,
+        "scevan_pct_tumor": 4.8,
+        "n_cells": 165.0,
+        "Cell.Type": "Endothelial cell (FLT1+/VWF+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "29",
+        "rank": 21.0,
+        "cnv_score": 0.00062,
+        "scevan_pct_tumor": 3.7,
+        "n_cells": 27.0,
+        "Cell.Type": "Ciliated airway epithelium (normal)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "3",
+        "rank": 22.0,
+        "cnv_score": 0.0006,
+        "scevan_pct_tumor": 99.9,
+        "n_cells": 2259.0,
+        "Cell.Type": "Ewing sarcoma (SCPCS000490, EWS-high)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "24",
+        "rank": 23.0,
+        "cnv_score": 0.00056,
+        "scevan_pct_tumor": 0.7,
+        "n_cells": 150.0,
+        "Cell.Type": "Fibroblast / myofibroblast CAF (FN1+/POSTN+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "27",
+        "rank": 24.0,
+        "cnv_score": 0.00056,
+        "scevan_pct_tumor": 100.0,
+        "n_cells": 49.0,
+        "Cell.Type": "Ewing sarcoma - cycling (SCPCS000490, ATAD2+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "11",
+        "rank": 25.0,
+        "cnv_score": 0.00055,
+        "scevan_pct_tumor": 7.2,
+        "n_cells": 651.0,
+        "Cell.Type": "Fibroblast / CAF (COL1A1+/POSTN+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "16",
+        "rank": 26.0,
+        "cnv_score": 0.00053,
+        "scevan_pct_tumor": 0.3,
+        "n_cells": 395.0,
+        "Cell.Type": "Lung alveolar epithelium (normal AT1/AT2)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "19",
+        "rank": 27.0,
+        "cnv_score": 0.00042,
+        "scevan_pct_tumor": 8.3,
+        "n_cells": 288.0,
+        "Cell.Type": "Pericyte / vSMC (PDGFRB+/CALD1+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "21",
+        "rank": 28.0,
+        "cnv_score": 0.00036,
+        "scevan_pct_tumor": 39.5,
+        "n_cells": 200.0,
+        "Cell.Type": "Macrophage / TAM (MRC1+/STAB1+/F13A1+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "28",
+        "rank": 29.0,
+        "cnv_score": 0.00032,
+        "scevan_pct_tumor": 0.0,
+        "n_cells": 29.0,
+        "Cell.Type": "Vascular smooth muscle / Pericyte (CARMN+/GUCY1A2+)"
+      },
+      {
+        "cohort": "SCPCP000015",
+        "cluster": "14",
+        "rank": 30.0,
+        "cnv_score": 0.00019,
+        "scevan_pct_tumor": 10.8,
+        "n_cells": 498.0,
+        "Cell.Type": "Endothelial cell (PECAM1+/ERG+)"
       }
     ],
     "gse243347_pairs": [
@@ -4879,6 +6267,24 @@
       "path": "/assets/plots/PRJNA1054289_w1_08_umap_ews.png"
     },
     {
+      "id": "PRJNA1054289_w1_infercnv_bar",
+      "title": "PRJNA1054289 — inferCNV Score por Cluster (06_cnv/infercnv)",
+      "cohort": "PRJNA1054289",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Ranking de carga CNV por cluster em PRJNA1054289, validando clusters Ewing vs controles não malignos.",
+      "path": "/assets/plots/PRJNA1054289_w1_infercnv_cluster.png"
+    },
+    {
+      "id": "PRJNA1054289_w1_infercnv_hm",
+      "title": "PRJNA1054289 — inferCNV Heatmap Cromossômico (06_cnv/infercnv)",
+      "cohort": "PRJNA1054289",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Perfil cromossômico inferCNV (ganhos/perdas) separando Ewing sarcoma dos controles diploides em PRJNA1054289.",
+      "path": "/assets/plots/PRJNA1054289_w1_infercnv_heatmap.png"
+    },
+    {
       "id": "PRJNA1054289_w2_11d",
       "title": "PRJNA1054289 — Células T Intratumorais & Pontos Críticos BioTIP (11d)",
       "cohort": "PRJNA1054289",
@@ -4958,6 +6364,24 @@
       "module": "08_ews_axis",
       "caption": "Distribuição espacial no UMAP de EWS-FLI1-high / intermediate / low e CAF-like em PRJNA1088440.",
       "path": "/assets/plots/PRJNA1088440_w1_08_umap_ews.png"
+    },
+    {
+      "id": "PRJNA1088440_w1_infercnv_bar",
+      "title": "PRJNA1088440 — inferCNV Score por Cluster (06_cnv/infercnv)",
+      "cohort": "PRJNA1088440",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Ranking de carga CNV por cluster em PRJNA1088440, validando clusters Ewing vs controles não malignos.",
+      "path": "/assets/plots/PRJNA1088440_w1_infercnv_cluster.png"
+    },
+    {
+      "id": "PRJNA1088440_w1_infercnv_hm",
+      "title": "PRJNA1088440 — inferCNV Heatmap Cromossômico (06_cnv/infercnv)",
+      "cohort": "PRJNA1088440",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Perfil cromossômico inferCNV (ganhos/perdas) separando Ewing sarcoma dos controles diploides em PRJNA1088440.",
+      "path": "/assets/plots/PRJNA1088440_w1_infercnv_heatmap.png"
     },
     {
       "id": "PRJNA1088440_w2_11d",
@@ -5041,6 +6465,24 @@
       "path": "/assets/plots/integrated_w1_08_umap_ews.png"
     },
     {
+      "id": "integrated_w1_infercnv_bar",
+      "title": "integrated — inferCNV Score por Cluster (06_cnv/infercnv)",
+      "cohort": "integrated",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Ranking de carga CNV por cluster em integrated, validando clusters Ewing vs controles não malignos.",
+      "path": "/assets/plots/integrated_w1_infercnv_cluster.png"
+    },
+    {
+      "id": "integrated_w1_infercnv_hm",
+      "title": "integrated — inferCNV Heatmap Cromossômico (06_cnv/infercnv)",
+      "cohort": "integrated",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Perfil cromossômico inferCNV (ganhos/perdas) separando Ewing sarcoma dos controles diploides em integrated.",
+      "path": "/assets/plots/integrated_w1_infercnv_heatmap.png"
+    },
+    {
       "id": "integrated_w2_11d",
       "title": "integrated — Células T Intratumorais & Pontos Críticos BioTIP (11d)",
       "cohort": "integrated",
@@ -5122,6 +6564,24 @@
       "path": "/assets/plots/GSE243347_w1_08_umap_ews.png"
     },
     {
+      "id": "GSE243347_w1_infercnv_bar",
+      "title": "GSE243347 — inferCNV Score por Cluster (06_cnv/infercnv)",
+      "cohort": "GSE243347",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Ranking de carga CNV por cluster em GSE243347, validando clusters Ewing vs controles não malignos.",
+      "path": "/assets/plots/GSE243347_w1_infercnv_cluster.png"
+    },
+    {
+      "id": "GSE243347_w1_infercnv_hm",
+      "title": "GSE243347 — inferCNV Heatmap Cromossômico (06_cnv/infercnv)",
+      "cohort": "GSE243347",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Perfil cromossômico inferCNV (ganhos/perdas) separando Ewing sarcoma dos controles diploides em GSE243347.",
+      "path": "/assets/plots/GSE243347_w1_infercnv_heatmap.png"
+    },
+    {
       "id": "GSE243347_w2_11d",
       "title": "GSE243347 — Células T Intratumorais & Pontos Críticos BioTIP (11d)",
       "cohort": "GSE243347",
@@ -5201,6 +6661,24 @@
       "module": "08_ews_axis",
       "caption": "Distribuição espacial no UMAP de EWS-FLI1-high / intermediate / low e CAF-like em SCPCP000015.",
       "path": "/assets/plots/SCPCP000015_w1_08_umap_ews.png"
+    },
+    {
+      "id": "SCPCP000015_w1_infercnv_bar",
+      "title": "SCPCP000015 — inferCNV Score por Cluster (06_cnv/infercnv)",
+      "cohort": "SCPCP000015",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Ranking de carga CNV por cluster em SCPCP000015, validando clusters Ewing vs controles não malignos.",
+      "path": "/assets/plots/SCPCP000015_w1_infercnv_cluster.png"
+    },
+    {
+      "id": "SCPCP000015_w1_infercnv_hm",
+      "title": "SCPCP000015 — inferCNV Heatmap Cromossômico (06_cnv/infercnv)",
+      "cohort": "SCPCP000015",
+      "wave": "Onda 1",
+      "module": "06_cnv_infercnv",
+      "caption": "Perfil cromossômico inferCNV (ganhos/perdas) separando Ewing sarcoma dos controles diploides em SCPCP000015.",
+      "path": "/assets/plots/SCPCP000015_w1_infercnv_heatmap.png"
     },
     {
       "id": "SCPCP000015_w2_11d",
