@@ -1,18 +1,19 @@
 # Ewing Sarcoma Human Single-Cell & Spatial Atlas (`ewingresul`)
 
-Painel editorial interativo (React + TypeScript + Tailwind v4 + Vite, 7 temas WCAG 2.2 AA) consolidando **100% dos resultados das Ondas 1, 2 e 3** e a **galeria completa de figuras em alta resolução** do pipeline unificado Snakemake (`Singlecell`), cobrindo exclusivamente tecidos tumorais humanos (zero PDX, zero linhagem, zero organoide).
+Painel editorial interativo (React + TypeScript + Tailwind v4 + Vite, 7 temas WCAG 2.2 AA) consolidando **100% dos resultados das Ondas 1, 2, 3 e 4** e a **galeria completa de 87 figuras em alta resolução** do pipeline unificado Snakemake (`Singlecell`), cobrindo exclusivamente tecidos tumorais humanos (zero PDX, zero linhagem, zero organoide).
 
-## Seções do Dashboard (9 Spreads)
+## Seções do Dashboard (10 Spreads)
 
-1. **01 · Capa & Inventário Geral** — KPIs consolidados (`6` grupos humanos / `5` coortes independentes, `283.163` células/bins únicos, `32` tumores para alvos de superfície, `89` artefatos Ondas 2+3 e galeria HD).
+1. **01 · Capa & Inventário Geral** — KPIs consolidados (`6` grupos humanos / `5` coortes independentes, `283.163` células/bins únicos, `32` tumores para alvos de superfície, `147` artefatos Ondas 2–4 e `87` plots HD).
 2. **02 · Coortes Humanas** — Inventário filtrável por modalidade (`scRNA 10x 3'/5'`, `integrated RPCA`, `CEL-seq2`, `snRNA congelado`, `Visium HD 8 µm`).
 3. **03 · Alvos de Superfície & Janela Terapêutica (`11c`)** — Comparativo `Tumor vs MaxOff` (`LINGO1 5,73×`, `STEAP1 4,08×`, `IL1RAP 1,91×`; alertas off-tumor em `CD276`, `FGFR1`, `CD44`, `NT5E`) e cobertura single/bivalente por coorte.
 4. **04 · Vias PROGENy 14 Vias (`11c`)** — Heatmap interativo cross-cohort e por coorte individual.
 5. **05 · Espacial Visium HD · SARC037 (`09_spatial` + `11b`)** — 6 nichos multi-lâmina Pré → Pós-Trabectedin, colocalização `≤50 µm` por paciente e ganho juxtácrino `mistyR`.
 6. **06 · Imunologia T, Comunicação L-R & BioTIP (`11a` + `11d`)** — Estados T intratumorais, eixos L-R `5/5` (`C1QA/B/C → LRP1`) e âncoras CTS `BioTIP` para a Onda 3.
-7. **07 · Auditorias Onda 1, Metodologia dos Eixos & Integração** — Validação genética `Numbat` (`p_cnv`), meta-análise limpa `SLFN11`, `edgeR` `scRNA vs snRNA`, Meta-Programas `starCAT` (`10b`), papel da integração `integrated`, e marcadores/fórmulas exatas de `08_ews_axis`, `10a` e `09_spatial`.
+7. **07 · Auditorias Onda 1, Metodologia dos Eixos & Integração** — Validação genética `Numbat` (`p_cnv`), `inferCNV` em 5/5 coortes sc/snRNA, meta-análise limpa `SLFN11`, `edgeR` `scRNA vs snRNA`, Meta-Programas `starCAT` (`10b`), papel da integração `integrated`, e marcadores/fórmulas exatas de `08_ews_axis`, `10a` e `09_spatial`.
 8. **08 · Onda 3 — Booleana CTMC (`12a`), Potência/Markov (`12b`) & MSC Congelada (`12c`)** — Trajetórias Gillespie em 4 nichos, triagem de 19 perturbações (`DBL_CAF_TAM_Blockade Δ = −0,866`), validação `GSE322640` (`4/5`), matrizes de Markov por coorte e projeção mascarada em `GSE130020` (`6/6` grupos).
-9. **09 · Galeria Completa de Plots do Pipeline** — Figuras reais em PNG (UMAPs M4, DotPlots Ewing v2, `08_ews_axis`, Meta-Programas, `Numbat`, painéis H&E Visium HD `P013` Pré/Pós, L-R, Nichos/MISTy, Alvos, Células T/`BioTIP`, Booleana, Potência e MSC) com filtros por dataset/onda e zoom Lightbox.
+9. **09 · Onda 4 — Sobrevida BULK (`13c`), Células Híbridas Wrenn 2026 (`13b`), Mieloides (`13a`) & Benchmark (`13d`)** — Forest plot interativo em 3 coortes humanas BULK (`n = 174` OS / `142` EFS, `I² = 0%`: `TAM_C1Q_LRP1 HR = 1,279 p = 0,0485` vs `BioTIP 0,714`, `SLFN11 0,721`, `LINGO1 0,774`), células `Fusion_Hybrid` (`24,9%–34,0%`, prova `Numbat p_cnv = 0,9994–1,0000`, `TGFBR2` 6/6), subtipos `TAM_C1Q_High` + `TAM_SPP1_Profibrotic`, e benchmark `Slingshot` (`ρ = 0,653–0,657`) + `ssGSEA` (`EMT` 5/5).
+10. **10 · Galeria Completa de Plots do Pipeline (`87` figuras HD)** — Figuras reais em PNG de todas as 4 Ondas com filtros por dataset/onda e zoom Lightbox.
 
 ---
 
@@ -48,8 +49,8 @@ bash run_pipeline.sh \
   result/seurat/GSE243347/11d_tcell_biotip/res_1.2/biotip_ic_index_by_state.csv \
   result/seurat/GSE243347/12b_potency_trajectories/res_1.2/potency_by_state_per_patient.csv
 
-# 5) Ou reproduzir as 3 Ondas inteiras em todos os 6 grupos de uma vez:
-bash run_pipeline.sh all_wave1 all_wave2 all_wave3 --rerun-triggers mtime
+# 5) Ou reproduzir as 4 Ondas inteiras em todos os 6 grupos + 3 coortes BULK de uma vez:
+bash run_pipeline.sh all_wave1 all_wave2 all_wave3 all_wave4 --rerun-triggers mtime
 ```
 
 ## Como Rodar Este Dashboard Web Localmente

@@ -126,7 +126,7 @@ export interface PlotCatalogItem {
   id: string;
   title: string;
   cohort: string;
-  wave: 'Onda 1' | 'Onda 2' | 'Onda 3';
+  wave: 'Onda 1' | 'Onda 2' | 'Onda 3' | 'Onda 4';
   module: string;
   caption: string;
   path: string;
@@ -156,13 +156,119 @@ export interface InfercnvClusterRecord {
   'Cell.Type': string;
 }
 
+export interface MyeloidSubtypeRecord {
+  cohort: string;
+  myeloid_subtype: string;
+  n_cells: number | null;
+  pct_of_myeloid: number | null;
+  pct_C1QA: number | null;
+  pct_SPP1: number | null;
+  pct_APOE: number | null;
+  mean_TREM2: number | null;
+  pct_CD163: number | null;
+  mean_IL1B: number | null;
+  mean_S100A8: number | null;
+  mean_HLA_DRA: number | null;
+}
+
+export interface HybridQuadrantRecord {
+  cohort: string;
+  mode: string;
+  quadrant: string;
+  n_cells: number | null;
+  pct_tumor: number | null;
+  med_nUMI: number | null;
+  nUMI_ratio_vs_EWSHigh: number | null;
+  pct_overlap_Tumor_CAF_like: number | null;
+  mean_TGFBR2: number | null;
+  mean_TGFB2: number | null;
+  pct_NT5E: number | null;
+  mean_SLFN11: number | null;
+  pct_LINGO1: number | null;
+  pct_STEAP1: number | null;
+  pct_IL1RAP: number | null;
+  mean_B2M: number | null;
+}
+
+export interface HybridConvergenceRecord {
+  cohort: string;
+  metric: string;
+  sample_id: string;
+  jaccard_Std_vs_noAmb: number | null;
+  jaccard_HybNoAmb_vs_TumCAF: number | null;
+  pct_TumCAF_inside_HybOrRep: number | null;
+  numbat_n_hybrid: number | null;
+  numbat_med_p_cnv_hybrid: number | null;
+  numbat_pct_p_cnv_gt05: number | null;
+}
+
+export interface HybridSpatialRecord {
+  unit_id: string;
+  n_tumor: number | null;
+  pct_Fusion_Hybrid_noAmb: number | null;
+  nUMI_ratio_Hyb_vs_High: number | null;
+  mean_TGFBR2_Hyb: number | null;
+  mean_TGFBR2_High: number | null;
+  pct_LINGO1_Hyb: number | null;
+  pct_IL1RAP_Hyb: number | null;
+}
+
+export interface BulkSurvivalMetaRecord {
+  endpoint: 'OS' | 'EFS' | string;
+  signature: string;
+  k_cohorts: number | null;
+  cohorts: string;
+  total_n: number | null;
+  total_events: number | null;
+  HR_RE: number | null;
+  CI95_lo: number | null;
+  CI95_hi: number | null;
+  p_RE: number | null;
+  I2_pct: number | null;
+  n_HR_gt1: number | null;
+}
+
+export interface BulkSurvivalCoxRecord {
+  cohort: string;
+  in_meta: boolean;
+  endpoint: string;
+  signature: string;
+  n_samples: number | null;
+  n_events: number | null;
+  HR: number | null;
+  CI95_lo: number | null;
+  CI95_hi: number | null;
+  p_cox: number | null;
+}
+
+export interface BenchmarkSlingshotRecord {
+  cohort: string;
+  patient_id: string;
+  n_cells: number | null;
+  mst_lineage: string;
+  root_state: string;
+  spearman_Slingshot_vs_12b: number | null;
+  spearman_Slingshot_vs_CAFlikeness: number | null;
+}
+
+export interface SsgseaHallmarkRecord {
+  cohort: string;
+  hallmark: string;
+  mean_EWS_High: number | null;
+  mean_EWS_Low: number | null;
+  mean_TumCAF: number | null;
+  delta_TumCAF_minus_High: number | null;
+}
+
 export interface ExtendedAtlasPayload {
   meta: {
     updated: string;
     waves_completed: string[];
     total_plots: number;
     wave3_artifacts: number;
+    wave4_artifacts?: number;
     msc_reference: string;
+    bulk_survival_cohorts?: string;
   };
   wave1: {
     numbat_pcnv: NumbatPcnvRecord[];
@@ -181,6 +287,16 @@ export interface ExtendedAtlasPayload {
     markov_transitions: MarkovTransitionRow[];
     msc_by_class: MscClassRow[];
     msc_spatial_pre_post: MscSpatialRow[];
+  };
+  wave4?: {
+    myeloid_subtypes: MyeloidSubtypeRecord[];
+    hybrid_quadrants: HybridQuadrantRecord[];
+    hybrid_convergence: HybridConvergenceRecord[];
+    hybrid_spatial_pre_post: HybridSpatialRecord[];
+    survival_meta: BulkSurvivalMetaRecord[];
+    survival_cox: BulkSurvivalCoxRecord[];
+    benchmark_slingshot: BenchmarkSlingshotRecord[];
+    ssgsea_hallmarks: SsgseaHallmarkRecord[];
   };
   plots_catalog: PlotCatalogItem[];
 }

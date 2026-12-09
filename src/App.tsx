@@ -11,6 +11,7 @@ import { SpatialVisiumView } from './components/SpatialVisiumView';
 import { ImmunoBioTipView } from './components/ImmunoBioTipView';
 import { Wave1InventoryView } from './components/Wave1InventoryView';
 import { Wave3View } from './components/Wave3View';
+import { Wave4View } from './components/Wave4View';
 import { PlotsGalleryView } from './components/PlotsGalleryView';
 import { FOLIO_THEMES, FolioThemeDrawer } from './components/FolioThemeDrawer';
 import type { ExtendedAtlasPayload } from './types/extended';
@@ -63,8 +64,14 @@ const SPREADS: SpreadMeta[] = [
   {
     id: 's09',
     num: '09',
-    shortLabel: 'Plots (70)',
-    runningTitle: '09 · Galeria Completa de Plots do Pipeline (Ondas 1–3)',
+    shortLabel: 'Onda 4',
+    runningTitle: '09 · Onda 4 (Sobrevida BULK, Híbridas Wrenn 2026, Mieloides & Benchmark)',
+  },
+  {
+    id: 's10',
+    num: '10',
+    shortLabel: 'Plots (87)',
+    runningTitle: '10 · Galeria Completa de Plots do Pipeline (Ondas 1–4)',
   },
 ];
 
@@ -288,8 +295,8 @@ export function App() {
       <header className="band" role="banner">
         <div className="band-inner">
           <div className="band-left">
-            <span className="band-folio" aria-label={`Seção ${currentSpread.num} de 06`}>
-              {currentSpread.num} / 06
+            <span className="band-folio" aria-label={`Seção ${currentSpread.num} de 10`}>
+              {currentSpread.num} / 10
             </span>
             <span className="logotype logotype--band">
               <span className="logotype-brand">Ewing Atlas</span>
@@ -570,10 +577,14 @@ export function App() {
                 </div>
                 <div className="kpi-cell">
                   <span className="kpi-num">
-                    {formatNumberPt(dataset.kpis.wave2Artifacts + (extendedData?.meta.wave3_artifacts ?? 31))}
+                    {formatNumberPt(
+                      dataset.kpis.wave2Artifacts +
+                        (extendedData?.meta.wave3_artifacts ?? 31) +
+                        (extendedData?.meta.wave4_artifacts ?? 58)
+                    )}
                   </span>
-                  <span className="kpi-cap">Artefatos Ondas 2 + 3 + {extendedData?.meta.total_plots ?? 50} plots HD</span>
-                  <span className="kpi-delta">PROGENy · Visium HD · BioTIP · Booleana · CytoTRACE · MSC</span>
+                  <span className="kpi-cap">Artefatos Ondas 2–4 + {extendedData?.meta.total_plots ?? 87} plots HD</span>
+                  <span className="kpi-delta">Visium HD · BioTIP · Booleana · MSC · BULK OS · Híbridas</span>
                 </div>
               </div>
             </div>
@@ -623,7 +634,12 @@ export function App() {
           <Wave3View wave3={extendedData.wave3} onExportCsv={exportRowsToCsv} />
         )}
 
-        {/* SPREAD 09 — Galeria Completa de Plots do Pipeline (50 figuras HD) */}
+        {/* SPREAD 09 — Onda 4 (Sobrevida BULK, Híbridas Wrenn 2026, Mieloides & Benchmark) */}
+        {extendedData?.wave4 && (
+          <Wave4View wave4={extendedData.wave4} onExportCsv={exportRowsToCsv} />
+        )}
+
+        {/* SPREAD 10 — Galeria Completa de Plots do Pipeline (87 figuras HD) */}
         {extendedData && <PlotsGalleryView plots={extendedData.plots_catalog} />}
       </main>
 
@@ -637,8 +653,8 @@ export function App() {
               <span className="logotype-title">Human Single-Cell &amp; Spatial Atlas</span>
             </div>
             <div className="mono-meta mt-1">
-              Dados exclusivos do pipeline unificado <code>Singlecell</code> · Ondas 1, 2 e 3
-              concluídas · {extendedData?.meta.total_plots ?? 60} figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
+              Dados exclusivos do pipeline unificado <code>Singlecell</code> · Ondas 1, 2, 3 e 4
+              concluídas · {extendedData?.meta.total_plots ?? 87} figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
             </div>
           </div>
 
