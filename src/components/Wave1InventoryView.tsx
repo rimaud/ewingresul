@@ -543,6 +543,69 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
               </div>
             )}
           </div>
+
+          {/* Full-width Cross-Cohort Directory Architecture Card */}
+          <div className="page-full pt-6 border-t border-[var(--rule)] space-y-3">
+            <div>
+              <h3 className="text-base font-bold" style={{ color: 'var(--ink)' }}>
+                Arquitetura das Pastas <code>wave*_cross_cohort/</code> (Ondas 2, 3, 4 e 5)
+              </h3>
+              <p className="text-xs mt-1" style={{ color: 'var(--ink-2)' }}>
+                <strong>Importante:</strong> <code>*_cross_cohort/</code> <strong>NÃO é integração de matrizes</strong>{' '}
+                (não mistura células de estudos/tecnologias diferentes num único Seurat). Cada script lê os datasets
+                separadamente em loop ou fontes externas (MSC <code>GSE130020</code>, coortes clínicas BULK e HPA/GTEx)
+                e consolida tabelas/gráficos comparativos entre coortes:
+              </p>
+            </div>
+            <div className="overflow-x-auto" style={{ border: '1px solid var(--rule)' }}>
+              <table className="folio-table w-full text-[11px]">
+                <thead>
+                  <tr>
+                    <th className="w-[18%]">Pasta</th>
+                    <th className="w-[22%]">Módulo</th>
+                    <th>O que faz exatamente (e por que fica em <code>cross_cohort</code>)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="font-mono font-semibold">wave2_cross_cohort/</td>
+                    <td className="font-mono">11c_pseudobulk_targets</td>
+                    <td>
+                      <strong>Alvos de superfície</strong> (<code>LINGO1, STEAP1, IL1RAP, CD276</code>…): cobertura single e 28 pares bivalentes em todos os tumores (32; 39 com <code>GSE277083</code>) + janela <code>Tumor vs TME</code>; <strong>edgeR scRNA vs snRNA</strong> (5.518 genes com viés técnico + pares <code>GSE243347</code>); e <strong>PROGENy 14 vias &amp; CollecTRI</strong> offline.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="font-mono font-semibold">wave3_cross_cohort/</td>
+                    <td className="font-mono">12a_boolean_plasticity</td>
+                    <td>
+                      <strong>Rede Booleana estocástica CTMC (23 nós):</strong> compara perfis binarizados das coortes, simula 19 perturbações KO/OE <em>in silico</em> (<code>DBL_CAF_TAM_Blockade Δ = −0,866</code>) e valida <em>out-of-sample</em> contra <code>GSE322640</code> Pré→Pós (4/5).
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="font-mono font-semibold">wave3_cross_cohort/</td>
+                    <td className="font-mono">12c_msc_projection</td>
+                    <td>
+                      <strong>Referência congelada de MSC humana (<code>GSE130020</code>, 96 células):</strong> cria a assinatura MSC uma única vez e projeta separadamente em cada coorte (com máscara anti-ambiente de 21 genes) + comparação Pré→Pós no <code>GSE322640</code>.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="font-mono font-semibold">wave4_cross_cohort/</td>
+                    <td className="font-mono">13c_bulk_survival</td>
+                    <td>
+                      <strong>Validação clínica em 3 coortes humanas BULK</strong> (<code>GSE17679</code> primário n=32, <code>GSE63157</code> n=85, <code>ICGC BOCA-FR</code> n=57; total n=174 OS / 142 EFS): Cox, Kaplan-Meier e Meta-Análise RE (<code>I²=0%</code>) testando as assinaturas das Ondas 1–4.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="font-mono font-semibold">wave5_cross_cohort/</td>
+                    <td className="font-mono">14b_bulk_multivar_deconv &amp; 14c_target_safety</td>
+                    <td>
+                      <strong>14b:</strong> Cox multivariado (idade, sexo, estágio metastático, pureza) + Deconvolução celular NNLS (8 estados) nas 3 coortes BULK. <strong>14c:</strong> Segurança <em>off-tumor</em> dos alvos single e bivalentes (lógica AND/OR) nos 50 tecidos humanos normais do HPA Consensus + 37 do GTEx.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </div>
     </section>

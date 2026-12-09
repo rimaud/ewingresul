@@ -24,6 +24,18 @@ Painel editorial interativo (React + TypeScript + Tailwind v4 + Vite, 7 temas WC
   - Junta **apenas** `PRJNA1054289` (10x 3' scRNA) + `PRJNA1088440` (10x 5' scRNA) = **16.163 células** via **RPCA por estudo** (sem genes Ig/TCR nos HVGs).
   - Serve para: **(a)** aumentar poder estatístico em 10x scRNA e **(b)** fornecer a referência unificada de **14 tipos celulares** usada no `RCTD` espacial do `GSE322640`.
 
+### O que são as pastas `wave*_cross_cohort/` (Ondas 2, 3, 4 e 5)
+
+`*_cross_cohort/` **NÃO é integração de matrizes** — cada script lê os datasets separadamente em loop (ou fontes externas como MSC `GSE130020`, coortes BULK e HPA/GTEx) e grava tabelas comparativas consolidadas:
+
+| Pasta | Módulo | O que faz exatamente (e por que fica em `cross_cohort`) |
+| :--- | :--- | :--- |
+| **`wave2_cross_cohort/`** | **`11c_pseudobulk_targets`** | • Alvos de superfície (`LINGO1`, `STEAP1`, `IL1RAP`, `CD276`...): cobertura single e dos 28 pares bivalentes em todos os tumores (32 hoje; 39 com `GSE277083`) + janela terapêutica `Tumor vs TME` comparando todas as coortes juntas.<br>• `edgeR` `scRNA vs snRNA`: compara pseudobulk de célula inteira contra núcleo congelado (`SCPCP000015`, viés técnico em 5.518 genes) + pares intra-paciente do `GSE243347`.<br>• `PROGENy` 14 vias & `CollecTRI` TFs offline consolidados em todas as classes e coortes. |
+| **`wave3_cross_cohort/`** | **`12a_boolean_plasticity`** | • Rede Booleana estocástica CTMC (23 nós): compara perfis binarizados das coortes, simula 19 perturbações KO/OE *in silico* (`DBL_CAF_TAM_Blockade Δ = −0,866`) e faz validação *out-of-sample* contra `GSE322640` Pré→Pós (`4/5`). |
+| **`wave3_cross_cohort/`** | **`12c_msc_projection`** | • Referência externa congelada de MSC humana (`GSE130020`, 96 células): cria a assinatura de MSC uma única vez e projeta separadamente em cada coorte (com máscara anti-ambiente de 21 genes) + comparação Pré→Pós no `GSE322640`. |
+| **`wave4_cross_cohort/`** | **`13c_bulk_survival`** | • Validação clínica em 3 coortes humanas BULK independentes (`GSE17679` primário `n=32`, `GSE63157` `n=85`, `ICGC BOCA-FR` `n=57`; total `n=174` OS / `142` EFS): Cox, Kaplan-Meier e Meta-Análise RE (`I²=0%`) testando as assinaturas das Ondas 1–4. |
+| **`wave5_cross_cohort/`** *(novo)* | **`14b_bulk_multivar_deconv`** & **`14c_target_safety`** | • `14b`: Cox multivariado (idade, sexo, estágio metastático, pureza) + Deconvolução celular NNLS (8 estados single-cell) nas 3 coortes BULK.<br>• `14c`: Segurança *off-tumor* dos alvos single e bivalentes (lógica AND/OR) nos 50 tecidos humanos normais do HPA Consensus + 37 do GTEx. |
+
 ---
 
 ## Como Reproduzir o Pipeline Snakemake (por Dataset Separado ou 3 Ondas Completas)
