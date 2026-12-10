@@ -18,7 +18,7 @@ export const CohortsView: React.FC<CohortsViewProps> = ({ cohorts, onExportCsv }
   const [modalityFilter, setModalityFilter] = useState<string>('ALL');
   const [waveFilter, setWaveFilter] = useState<'ALL' | 'NUMBAT' | 'SCEVAN' | 'SPATIAL'>('ALL');
   const [scaleMode, setScaleMode] = useState<'linear' | 'log'>('log');
-  const [selectedId, setSelectedId] = useState<string>('PRJNA1054289');
+  const [selectedId, setSelectedId] = useState<string>('PRJNA1088440');
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();

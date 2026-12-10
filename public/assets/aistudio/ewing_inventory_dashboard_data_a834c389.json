@@ -1,26 +1,14 @@
 {
   "meta": {
     "title": "Ewing Sarcoma Human Single-Cell & Spatial Inventory Dashboard",
-    "updated": "2026-12-07",
-    "total_cohorts": 6,
+    "updated": "2026-12-10",
+    "total_cohorts": 5,
     "total_independent_cohorts": 5,
-    "total_cells_bins_unique": 283163,
-    "total_tumors_surface": 32,
-    "wave2_artifacts": 58
+    "total_cells_bins_unique": 280700,
+    "total_tumors_surface": 38,
+    "wave2_artifacts": 50
   },
   "cohorts": [
-    {
-      "cohort_id": "PRJNA1054289",
-      "accession": "GSE250523 (Mao 2024)",
-      "modality": "scRNA_10x_3p",
-      "n_samples": 2,
-      "n_tumors": 1,
-      "n_cells_or_bins": 8426,
-      "platform": "10x Chromium 3' (FASTQ)",
-      "wave1_status": "Concluida (M4+10a/b/c+Numbat)",
-      "wave2_status": "Concluida (11a/11c/11d)",
-      "key_finding": "Tumor inflamado/mesenquimal rico em T (n=737, 21% Tpex); LINGO1=0% mas IL1RAP=40.2%; BioTIP TumCAF Ic*=0.969"
-    },
     {
       "cohort_id": "PRJNA1088440",
       "accession": "GSE261693",
@@ -30,20 +18,20 @@
       "n_cells_or_bins": 7737,
       "platform": "10x Chromium 5' (FASTQ)",
       "wave1_status": "Concluida (M4+10a/b/c+Numbat)",
-      "wave2_status": "Concluida (11a/11c/11d)",
-      "key_finding": "Numbat valida Tumor_CAF_like (p_cnv=0.9998); LINGO1+STEAP1=87.2%; GSM8148860 Cyto 40% vs GSM9079331 Tpex 25%"
+      "wave2_status": "Concluida (corrigida 09-10/12/2026)",
+      "key_finding": "78% do tumor com CNV confirmado (SCEVAN/inferCNV); Numbat valida Tumor_CAF_like; LINGO1+STEAP1 = 87.2%"
     },
     {
-      "cohort_id": "integrated",
-      "accession": "PRJNA1054289+1088440",
-      "modality": "scRNA_integrated",
-      "n_samples": 5,
-      "n_tumors": 3,
-      "n_cells_or_bins": 16163,
-      "platform": "10x 3'+5' RPCA",
-      "wave1_status": "Concluida (M4+10a/b/c)",
-      "wave2_status": "Concluida (11a/11c/11d)",
-      "key_finding": "Gradiente TGFb (-3.04->+0.60->+5.98) livre de estresse dissociativo (r=0.15); CXCL12->CXCR4 e CD274->PDCD1 em TumCAF"
+      "cohort_id": "GSE277083",
+      "accession": "Goodspeed 2025",
+      "modality": "scRNA_10x_3p",
+      "n_samples": 7,
+      "n_tumors": 7,
+      "n_cells_or_bins": 5965,
+      "platform": "10x Chromium 3' (matriz GEO)",
+      "wave1_status": "Concluida (M4 curada + SCEVAN/inferCNV + 10a/b/c)",
+      "wave2_status": "Concluida (corrigida 09-10/12/2026)",
+      "key_finding": "Coorte nova: 88% do tumor com CNV (SCEVAN igual aos autores); 001_Primary quase todo mesenquimal COL1A1-high (138/146); CAF de matriz STEAP1+ (68%); LINGO1+STEAP1 = 84.1%"
     },
     {
       "cohort_id": "GSE243347",
@@ -51,11 +39,11 @@
       "modality": "scRNA_CELseq2",
       "n_samples": 14,
       "n_tumors": 14,
-      "n_cells_or_bins": 4976,
+      "n_cells_or_bins": 4974,
       "platform": "CEL-seq2 placa (FACS)",
       "wave1_status": "Concluida (M4+10a/b/c+SCEVAN)",
-      "wave2_status": "Concluida (11a/11c/11d)",
-      "key_finding": "LINGO1+STEAP1=78.3%; ES-016 Prim->Met sobe B2M/PSMB8/TAP1/LINGO1(+1.37); ES-042 Long sobe C1QA/SLFN11/SPP1; Low Ic*=0.590"
+      "wave2_status": "Concluida (corrigida 09-10/12/2026)",
+      "key_finding": "81% do tumor com CNV confirmado; LINGO1+STEAP1 = 78.3%; ES-048 removida (2 celulas)"
     },
     {
       "cohort_id": "SCPCP000015",
@@ -66,8 +54,8 @@
       "n_cells_or_bins": 24826,
       "platform": "10x snRNA-seq congelado",
       "wave1_status": "Concluida (M4+10a/b/c+SCEVAN)",
-      "wave2_status": "Concluida (11a/11c/11d)",
-      "key_finding": "Controle sem dissociacao enzimatica: confirma C1Q->LRP1, TGFb(+6.64)/Hypoxia(+7.27) em CAF, IGF1->IGF1R em TumCAF; 6 pacs BioTIP"
+      "wave2_status": "Concluida (corrigida 09-10/12/2026)",
+      "key_finding": "Controle sem dissociacao enzimatica; 40% do tumor com CNV (SCPCS000495 sem CNV detectavel, sustentado pelo eixo EWS); LINGO1+STEAP1 = 19.0%"
     },
     {
       "cohort_id": "GSE322640",
@@ -77,142 +65,181 @@
       "n_tumors": 10,
       "n_cells_or_bins": 237198,
       "platform": "Visium HD FFPE 8um (5 pares)",
-      "wave1_status": "Concluida (M4+09_spatial v2.2)",
-      "wave2_status": "Concluida (11a/11b/11c)",
-      "key_finding": "Pos-Trabectedin (~24h): N4 Core frio colapsa 39.6%->6.2%; N5 TAM 4.7x, N3 Endo 3.1x, N2 CAF 2.2x; MISTy Mesenchymal juxtacrino 6x"
+      "wave1_status": "Concluida (M4+09_spatial com referencia RCTD limpa)",
+      "wave2_status": "Concluida (corrigida 09-10/12/2026)",
+      "key_finding": "Referencia RCTD limpa: bins >=70% tumor 27-91% por lamina; pos-Trabectedin (~24h) nicho TAM sobe 5/5 (1,9%->12,9%); nucleo tumoral puro cai 3/5 (38,9%->34,6%)"
     }
   ],
   "therapeutic_window": [
     {
       "gene": "LINGO1",
-      "Tumor": 42.4,
-      "CAF_true": 7.4,
-      "Myeloid": 5.3,
-      "Endothelial": 2.1,
-      "T_cell": 1.9,
-      "MaxOff": 7.4,
-      "Ratio_Tumor_MaxOff": 5.73
+      "Tumor": 46.7,
+      "CAF_true": 7.7,
+      "Myeloid": 5.0,
+      "Endothelial": 2.4,
+      "T_cell": 2.2,
+      "MaxOff": 7.7,
+      "Ratio_Tumor_MaxOff": 6.06
     },
     {
       "gene": "STEAP1",
-      "Tumor": 26.9,
-      "CAF_true": 6.6,
-      "Myeloid": 1.1,
-      "Endothelial": 0.4,
-      "T_cell": 0.4,
-      "MaxOff": 6.6,
-      "Ratio_Tumor_MaxOff": 4.08
+      "Tumor": 34.9,
+      "CAF_true": 17.9,
+      "Myeloid": 2.2,
+      "Endothelial": 0.7,
+      "T_cell": 1.8,
+      "MaxOff": 17.9,
+      "Ratio_Tumor_MaxOff": 1.95
     },
     {
       "gene": "IL1RAP",
-      "Tumor": 26.9,
-      "CAF_true": 9.9,
-      "Myeloid": 14.1,
-      "Endothelial": 13.3,
-      "T_cell": 10.1,
-      "MaxOff": 14.1,
-      "Ratio_Tumor_MaxOff": 1.91
+      "Tumor": 27.0,
+      "CAF_true": 7.7,
+      "Myeloid": 10.4,
+      "Endothelial": 9.5,
+      "T_cell": 5.3,
+      "MaxOff": 10.4,
+      "Ratio_Tumor_MaxOff": 2.6
     },
     {
       "gene": "ENPP1",
-      "Tumor": 15.5,
-      "CAF_true": 17.5,
-      "Myeloid": 1.2,
-      "Endothelial": 1.6,
-      "T_cell": 0.7,
-      "MaxOff": 17.5,
-      "Ratio_Tumor_MaxOff": 0.89
+      "Tumor": 24.7,
+      "CAF_true": 17.0,
+      "Myeloid": 1.5,
+      "Endothelial": 1.5,
+      "T_cell": 1.1,
+      "MaxOff": 17.0,
+      "Ratio_Tumor_MaxOff": 1.45
     },
     {
       "gene": "CD44",
-      "Tumor": 45.5,
-      "CAF_true": 37.3,
-      "Myeloid": 46.4,
-      "Endothelial": 1.6,
-      "T_cell": 80.5,
-      "MaxOff": 80.5,
-      "Ratio_Tumor_MaxOff": 0.57
+      "Tumor": 27.2,
+      "CAF_true": 44.0,
+      "Myeloid": 48.6,
+      "Endothelial": 1.8,
+      "T_cell": 79.1,
+      "MaxOff": 79.1,
+      "Ratio_Tumor_MaxOff": 0.34
     },
     {
       "gene": "NT5E",
-      "Tumor": 10.5,
-      "CAF_true": 14.1,
-      "Myeloid": 0.9,
-      "Endothelial": 17.2,
-      "T_cell": 4.0,
-      "MaxOff": 17.2,
-      "Ratio_Tumor_MaxOff": 0.61
+      "Tumor": 6.4,
+      "CAF_true": 22.1,
+      "Myeloid": 0.5,
+      "Endothelial": 18.2,
+      "T_cell": 1.3,
+      "MaxOff": 22.1,
+      "Ratio_Tumor_MaxOff": 0.29
     },
     {
       "gene": "FGFR1",
-      "Tumor": 23.1,
-      "CAF_true": 55.3,
-      "Myeloid": 4.0,
-      "Endothelial": 35.2,
-      "T_cell": 8.4,
-      "MaxOff": 55.3,
-      "Ratio_Tumor_MaxOff": 0.42
+      "Tumor": 27.6,
+      "CAF_true": 51.0,
+      "Myeloid": 4.1,
+      "Endothelial": 36.3,
+      "T_cell": 6.3,
+      "MaxOff": 51.0,
+      "Ratio_Tumor_MaxOff": 0.54
     },
     {
       "gene": "CD276",
-      "Tumor": 5.6,
-      "CAF_true": 25.7,
-      "Myeloid": 6.5,
-      "Endothelial": 14.1,
-      "T_cell": 0.1,
-      "MaxOff": 25.7,
+      "Tumor": 6.1,
+      "CAF_true": 27.4,
+      "Myeloid": 7.0,
+      "Endothelial": 21.1,
+      "T_cell": 0.2,
+      "MaxOff": 27.4,
       "Ratio_Tumor_MaxOff": 0.22
     }
   ],
   "surface_coverage": [
     {
       "target_type": "Bivalent",
-      "target_combo": "LINGO1 + IL1RAP",
-      "n_tumors": 32,
-      "med_gt0": 54.7,
-      "med_gt05": 49.0,
-      "min_gt0": 8.0,
-      "PRJNA1054289": 40.2,
-      "PRJNA1088440": 86.2,
-      "GSE243347": 73.4,
-      "SCPCP000015": 26.2,
-      "GSE322640": 27.3
-    },
-    {
-      "target_type": "Bivalent",
       "target_combo": "LINGO1 + STEAP1",
-      "n_tumors": 32,
-      "med_gt0": 49.7,
-      "med_gt05": 47.8,
+      "n_tumors": 38,
+      "med_gt0": 58.1,
+      "med_gt05": 53.8,
       "min_gt0": 5.8,
-      "PRJNA1054289": 4.1,
       "PRJNA1088440": 87.2,
+      "GSE277083": 84.1,
       "GSE243347": 78.3,
       "SCPCP000015": 19.0,
       "GSE322640": 28.4
     },
     {
       "target_type": "Bivalent",
+      "target_combo": "LINGO1 + ENPP1",
+      "n_tumors": 38,
+      "med_gt0": 54.7,
+      "med_gt05": 50.4,
+      "min_gt0": 0.0,
+      "PRJNA1088440": 85.6,
+      "GSE277083": 79.5,
+      "GSE243347": 75.3,
+      "SCPCP000015": 23.6,
+      "GSE322640": 27.7
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "LINGO1 + IL1RAP",
+      "n_tumors": 38,
+      "med_gt0": 50.0,
+      "med_gt05": 49.0,
+      "min_gt0": 8.0,
+      "PRJNA1088440": 86.2,
+      "GSE277083": 44.9,
+      "GSE243347": 73.4,
+      "SCPCP000015": 26.2,
+      "GSE322640": 27.3
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "STEAP1 + FGFR1",
+      "n_tumors": 38,
+      "med_gt0": 56.9,
+      "med_gt05": 48.0,
+      "min_gt0": 4.2,
+      "PRJNA1088440": 75.8,
+      "GSE277083": 79.5,
+      "GSE243347": 57.3,
+      "SCPCP000015": 22.1,
+      "GSE322640": 7.3
+    },
+    {
+      "target_type": "Bivalent",
       "target_combo": "LINGO1 + FGFR1",
-      "n_tumors": 32,
-      "med_gt0": 47.6,
+      "n_tumors": 38,
+      "med_gt0": 48.7,
       "med_gt05": 47.5,
-      "min_gt0": 10.6,
-      "PRJNA1054289": 8.8,
+      "min_gt0": 6.8,
       "PRJNA1088440": 83.3,
+      "GSE277083": 41.7,
       "GSE243347": 73.9,
       "SCPCP000015": 18.9,
       "GSE322640": 31.8
     },
     {
       "target_type": "Bivalent",
-      "target_combo": "LINGO1 + CD44",
-      "n_tumors": 32,
-      "med_gt0": 46.8,
-      "med_gt05": 46.8,
-      "min_gt0": 6.0,
-      "PRJNA1054289": 79.3,
+      "target_combo": "IL1RAP + STEAP1",
+      "n_tumors": 38,
+      "med_gt0": 49.4,
+      "med_gt05": 45.3,
+      "min_gt0": 1.4,
       "PRJNA1088440": 78.3,
+      "GSE277083": 66.2,
+      "GSE243347": 65.9,
+      "SCPCP000015": 24.8,
+      "GSE322640": 5.8
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "LINGO1 + CD44",
+      "n_tumors": 38,
+      "med_gt0": 46.8,
+      "med_gt05": 45.0,
+      "min_gt0": 6.0,
+      "PRJNA1088440": 78.3,
+      "GSE277083": 44.7,
       "GSE243347": 77.5,
       "SCPCP000015": 9.9,
       "GSE322640": 26.5
@@ -220,142 +247,25 @@
     {
       "target_type": "Bivalent",
       "target_combo": "LINGO1 + CD276",
-      "n_tumors": 32,
+      "n_tumors": 38,
       "med_gt0": 44.9,
       "med_gt05": 44.1,
       "min_gt0": 4.0,
-      "PRJNA1054289": 2.8,
       "PRJNA1088440": 73.3,
+      "GSE277083": 37.9,
       "GSE243347": 70.6,
       "SCPCP000015": 11.3,
       "GSE322640": 27.0
     },
     {
       "target_type": "Bivalent",
-      "target_combo": "LINGO1 + ENPP1",
-      "n_tumors": 32,
-      "med_gt0": 44.7,
-      "med_gt05": 43.0,
-      "min_gt0": 0.0,
-      "PRJNA1054289": 9.2,
-      "PRJNA1088440": 85.6,
-      "GSE243347": 75.3,
-      "SCPCP000015": 23.6,
-      "GSE322640": 27.7
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "LINGO1 + NT5E",
-      "n_tumors": 32,
-      "med_gt0": 41.6,
-      "med_gt05": 40.9,
-      "min_gt0": 0.0,
-      "PRJNA1054289": 7.0,
-      "PRJNA1088440": 74.2,
-      "GSE243347": 66.9,
-      "SCPCP000015": 8.5,
-      "GSE322640": 25.6
-    },
-    {
-      "target_type": "Single",
-      "target_combo": "LINGO1",
-      "n_tumors": 32,
-      "med_gt0": 41.3,
-      "med_gt05": 40.7,
-      "min_gt0": 0.0,
-      "PRJNA1054289": 0.0,
-      "PRJNA1088440": 72.0,
-      "GSE243347": 66.9,
-      "SCPCP000015": 8.5,
-      "GSE322640": 25.4
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "IL1RAP + STEAP1",
-      "n_tumors": 32,
-      "med_gt0": 42.2,
-      "med_gt05": 39.7,
-      "min_gt0": 1.4,
-      "PRJNA1054289": 43.0,
-      "PRJNA1088440": 78.3,
-      "GSE243347": 65.9,
-      "SCPCP000015": 24.8,
-      "GSE322640": 5.8
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "IL1RAP + FGFR1",
-      "n_tumors": 32,
-      "med_gt0": 37.5,
-      "med_gt05": 37.5,
-      "min_gt0": 0.1,
-      "PRJNA1054289": 45.0,
-      "PRJNA1088440": 69.4,
-      "GSE243347": 64.5,
-      "SCPCP000015": 26.7,
-      "GSE322640": 4.3
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "IL1RAP + CD44",
-      "n_tumors": 32,
-      "med_gt0": 37.7,
-      "med_gt05": 34.4,
-      "min_gt0": 0.5,
-      "PRJNA1054289": 87.1,
-      "PRJNA1088440": 80.0,
-      "GSE243347": 64.1,
-      "SCPCP000015": 21.6,
-      "GSE322640": 2.1
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "STEAP1 + FGFR1",
-      "n_tumors": 32,
-      "med_gt0": 37.8,
-      "med_gt05": 32.1,
-      "min_gt0": 4.2,
-      "PRJNA1054289": 12.2,
-      "PRJNA1088440": 75.8,
-      "GSE243347": 57.3,
-      "SCPCP000015": 22.1,
-      "GSE322640": 7.3
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "ENPP1 + FGFR1",
-      "n_tumors": 32,
-      "med_gt0": 33.0,
-      "med_gt05": 30.1,
-      "min_gt0": 0.8,
-      "PRJNA1054289": 16.6,
-      "PRJNA1088440": 64.7,
-      "GSE243347": 67.0,
-      "SCPCP000015": 19.2,
-      "GSE322640": 6.0
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "ENPP1 + IL1RAP",
-      "n_tumors": 32,
-      "med_gt0": 33.8,
-      "med_gt05": 28.1,
-      "min_gt0": 0.2,
-      "PRJNA1054289": 45.5,
-      "PRJNA1088440": 61.1,
-      "GSE243347": 64.5,
-      "SCPCP000015": 41.3,
-      "GSE322640": 1.8
-    },
-    {
-      "target_type": "Bivalent",
       "target_combo": "STEAP1 + CD44",
-      "n_tumors": 32,
-      "med_gt0": 26.8,
-      "med_gt05": 26.7,
+      "n_tumors": 38,
+      "med_gt0": 50.5,
+      "med_gt05": 42.5,
       "min_gt0": 2.3,
-      "PRJNA1054289": 80.0,
       "PRJNA1088440": 76.7,
+      "GSE277083": 69.6,
       "GSE243347": 71.1,
       "SCPCP000015": 15.0,
       "GSE322640": 6.8
@@ -363,116 +273,207 @@
     {
       "target_type": "Bivalent",
       "target_combo": "ENPP1 + STEAP1",
-      "n_tumors": 32,
-      "med_gt0": 32.9,
-      "med_gt05": 26.0,
+      "n_tumors": 38,
+      "med_gt0": 43.7,
+      "med_gt05": 41.3,
       "min_gt0": 2.2,
-      "PRJNA1054289": 12.8,
       "PRJNA1088440": 74.7,
+      "GSE277083": 86.4,
       "GSE243347": 57.1,
       "SCPCP000015": 26.0,
       "GSE322640": 7.3
     },
     {
       "target_type": "Bivalent",
-      "target_combo": "IL1RAP + CD276",
-      "n_tumors": 32,
-      "med_gt0": 28.6,
-      "med_gt05": 24.4,
-      "min_gt0": 2.0,
-      "PRJNA1054289": 41.0,
-      "PRJNA1088440": 53.9,
-      "GSE243347": 38.8,
-      "SCPCP000015": 19.3,
-      "GSE322640": 4.4
+      "target_combo": "LINGO1 + NT5E",
+      "n_tumors": 38,
+      "med_gt0": 41.6,
+      "med_gt05": 40.9,
+      "min_gt0": 0.0,
+      "PRJNA1088440": 74.2,
+      "GSE277083": 36.1,
+      "GSE243347": 66.9,
+      "SCPCP000015": 8.5,
+      "GSE322640": 25.6
+    },
+    {
+      "target_type": "Single",
+      "target_combo": "LINGO1",
+      "n_tumors": 38,
+      "med_gt0": 41.3,
+      "med_gt05": 40.7,
+      "min_gt0": 0.0,
+      "PRJNA1088440": 72.0,
+      "GSE277083": 36.1,
+      "GSE243347": 66.9,
+      "SCPCP000015": 8.5,
+      "GSE322640": 25.4
     },
     {
       "target_type": "Bivalent",
-      "target_combo": "CD276 + FGFR1",
-      "n_tumors": 32,
-      "med_gt0": 24.0,
-      "med_gt05": 23.3,
-      "min_gt0": 3.2,
-      "PRJNA1054289": 11.2,
-      "PRJNA1088440": 46.5,
-      "GSE243347": 42.9,
-      "SCPCP000015": 15.0,
-      "GSE322640": 7.5
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "FGFR1 + CD44",
-      "n_tumors": 32,
-      "med_gt0": 26.5,
-      "med_gt05": 22.9,
-      "min_gt0": 0.4,
-      "PRJNA1054289": 80.8,
-      "PRJNA1088440": 62.5,
-      "GSE243347": 54.9,
-      "SCPCP000015": 13.7,
+      "target_combo": "ENPP1 + FGFR1",
+      "n_tumors": 38,
+      "med_gt0": 42.7,
+      "med_gt05": 34.6,
+      "min_gt0": 0.8,
+      "PRJNA1088440": 64.7,
+      "GSE277083": 78.9,
+      "GSE243347": 67.0,
+      "SCPCP000015": 19.2,
       "GSE322640": 6.0
     },
     {
       "target_type": "Bivalent",
-      "target_combo": "IL1RAP + NT5E",
-      "n_tumors": 32,
-      "med_gt0": 24.0,
-      "med_gt05": 20.8,
-      "min_gt0": 0.0,
-      "PRJNA1054289": 44.2,
-      "PRJNA1088440": 63.7,
-      "GSE243347": 40.0,
-      "SCPCP000015": 16.6,
-      "GSE322640": 0.8
+      "target_combo": "IL1RAP + FGFR1",
+      "n_tumors": 38,
+      "med_gt0": 37.5,
+      "med_gt05": 33.7,
+      "min_gt0": 0.1,
+      "PRJNA1088440": 69.4,
+      "GSE277083": 33.1,
+      "GSE243347": 64.5,
+      "SCPCP000015": 26.7,
+      "GSE322640": 4.3
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "ENPP1 + IL1RAP",
+      "n_tumors": 38,
+      "med_gt0": 36.8,
+      "med_gt05": 33.3,
+      "min_gt0": 0.2,
+      "PRJNA1088440": 61.1,
+      "GSE277083": 63.6,
+      "GSE243347": 64.5,
+      "SCPCP000015": 41.3,
+      "GSE322640": 1.8
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "IL1RAP + CD44",
+      "n_tumors": 38,
+      "med_gt0": 37.7,
+      "med_gt05": 32.5,
+      "min_gt0": 0.5,
+      "PRJNA1088440": 80.0,
+      "GSE277083": 31.1,
+      "GSE243347": 64.1,
+      "SCPCP000015": 21.6,
+      "GSE322640": 2.1
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "CD276 + STEAP1",
+      "n_tumors": 38,
+      "med_gt0": 39.5,
+      "med_gt05": 31.0,
+      "min_gt0": 2.4,
+      "PRJNA1088440": 65.5,
+      "GSE277083": 64.3,
+      "GSE243347": 42.4,
+      "SCPCP000015": 14.2,
+      "GSE322640": 7.8
     },
     {
       "target_type": "Bivalent",
       "target_combo": "ENPP1 + CD44",
-      "n_tumors": 32,
-      "med_gt0": 23.3,
-      "med_gt05": 19.9,
+      "n_tumors": 38,
+      "med_gt0": 31.7,
+      "med_gt05": 26.4,
       "min_gt0": 1.2,
-      "PRJNA1054289": 80.9,
       "PRJNA1088440": 73.3,
+      "GSE277083": 61.2,
       "GSE243347": 76.3,
       "SCPCP000015": 3.1,
       "GSE322640": 3.1
     },
     {
       "target_type": "Bivalent",
-      "target_combo": "CD276 + STEAP1",
-      "n_tumors": 32,
-      "med_gt0": 25.1,
-      "med_gt05": 19.5,
-      "min_gt0": 2.4,
-      "PRJNA1054289": 6.8,
-      "PRJNA1088440": 65.5,
-      "GSE243347": 42.4,
-      "SCPCP000015": 14.2,
-      "GSE322640": 7.8
+      "target_combo": "FGFR1 + CD44",
+      "n_tumors": 38,
+      "med_gt0": 27.7,
+      "med_gt05": 24.7,
+      "min_gt0": 0.4,
+      "PRJNA1088440": 62.5,
+      "GSE277083": 37.4,
+      "GSE243347": 54.9,
+      "SCPCP000015": 13.7,
+      "GSE322640": 6.0
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "STEAP1 + NT5E",
+      "n_tumors": 38,
+      "med_gt0": 28.1,
+      "med_gt05": 24.4,
+      "min_gt0": 1.2,
+      "PRJNA1088440": 68.3,
+      "GSE277083": 63.1,
+      "GSE243347": 38.0,
+      "SCPCP000015": 11.4,
+      "GSE322640": 5.8
     },
     {
       "target_type": "Single",
-      "target_combo": "IL1RAP",
-      "n_tumors": 32,
-      "med_gt0": 22.1,
-      "med_gt05": 18.2,
+      "target_combo": "STEAP1",
+      "n_tumors": 38,
+      "med_gt0": 25.0,
+      "med_gt05": 24.4,
+      "min_gt0": 0.8,
+      "PRJNA1088440": 62.9,
+      "GSE277083": 62.1,
+      "GSE243347": 36.4,
+      "SCPCP000015": 11.2,
+      "GSE322640": 5.7
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "CD276 + FGFR1",
+      "n_tumors": 38,
+      "med_gt0": 24.0,
+      "med_gt05": 24.0,
+      "min_gt0": 3.2,
+      "PRJNA1088440": 46.5,
+      "GSE277083": 27.7,
+      "GSE243347": 42.9,
+      "SCPCP000015": 15.0,
+      "GSE322640": 7.5
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "IL1RAP + CD276",
+      "n_tumors": 38,
+      "med_gt0": 28.6,
+      "med_gt05": 21.6,
+      "min_gt0": 2.0,
+      "PRJNA1088440": 53.9,
+      "GSE277083": 19.2,
+      "GSE243347": 38.8,
+      "SCPCP000015": 19.3,
+      "GSE322640": 4.4
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "IL1RAP + NT5E",
+      "n_tumors": 38,
+      "med_gt0": 23.9,
+      "med_gt05": 18.7,
       "min_gt0": 0.0,
-      "PRJNA1054289": 40.2,
-      "PRJNA1088440": 51.5,
-      "GSE243347": 33.6,
-      "SCPCP000015": 16.4,
-      "GSE322640": 0.2
+      "PRJNA1088440": 63.7,
+      "GSE277083": 16.6,
+      "GSE243347": 40.0,
+      "SCPCP000015": 16.6,
+      "GSE322640": 0.8
     },
     {
       "target_type": "Bivalent",
       "target_combo": "FGFR1 + NT5E",
-      "n_tumors": 32,
+      "n_tumors": 38,
       "med_gt0": 20.7,
-      "med_gt05": 15.5,
+      "med_gt05": 18.5,
       "min_gt0": 0.0,
-      "PRJNA1054289": 15.5,
       "PRJNA1088440": 51.6,
+      "GSE277083": 25.2,
       "GSE243347": 38.8,
       "SCPCP000015": 12.0,
       "GSE322640": 4.2
@@ -480,116 +481,116 @@
     {
       "target_type": "Single",
       "target_combo": "FGFR1",
-      "n_tumors": 32,
-      "med_gt0": 19.9,
-      "med_gt05": 14.8,
+      "n_tumors": 38,
+      "med_gt0": 20.6,
+      "med_gt05": 18.3,
       "min_gt0": 0.0,
-      "PRJNA1054289": 8.8,
       "PRJNA1088440": 42.7,
+      "GSE277083": 25.2,
       "GSE243347": 32.9,
       "SCPCP000015": 12.0,
       "GSE322640": 4.0
     },
     {
-      "target_type": "Bivalent",
-      "target_combo": "STEAP1 + NT5E",
-      "n_tumors": 32,
-      "med_gt0": 20.6,
-      "med_gt05": 14.6,
-      "min_gt0": 1.2,
-      "PRJNA1054289": 10.3,
-      "PRJNA1088440": 68.3,
-      "GSE243347": 38.0,
-      "SCPCP000015": 11.4,
-      "GSE322640": 5.8
-    },
-    {
-      "target_type": "Bivalent",
-      "target_combo": "CD276 + CD44",
-      "n_tumors": 32,
-      "med_gt0": 18.7,
-      "med_gt05": 13.6,
-      "min_gt0": 1.2,
-      "PRJNA1054289": 79.5,
-      "PRJNA1088440": 42.3,
-      "GSE243347": 37.5,
-      "SCPCP000015": 6.5,
-      "GSE322640": 4.4
-    },
-    {
       "target_type": "Single",
-      "target_combo": "STEAP1",
-      "n_tumors": 32,
-      "med_gt0": 20.3,
-      "med_gt05": 13.4,
-      "min_gt0": 0.8,
-      "PRJNA1054289": 4.1,
-      "PRJNA1088440": 62.9,
-      "GSE243347": 36.4,
-      "SCPCP000015": 11.2,
-      "GSE322640": 5.7
+      "target_combo": "IL1RAP",
+      "n_tumors": 38,
+      "med_gt0": 22.1,
+      "med_gt05": 17.8,
+      "min_gt0": 0.0,
+      "PRJNA1088440": 51.5,
+      "GSE277083": 16.6,
+      "GSE243347": 33.6,
+      "SCPCP000015": 16.4,
+      "GSE322640": 0.2
     },
     {
       "target_type": "Bivalent",
       "target_combo": "ENPP1 + CD276",
-      "n_tumors": 32,
-      "med_gt0": 13.2,
-      "med_gt05": 10.6,
+      "n_tumors": 38,
+      "med_gt0": 17.9,
+      "med_gt05": 15.3,
       "min_gt0": 0.0,
-      "PRJNA1054289": 11.7,
       "PRJNA1088440": 46.3,
+      "GSE277083": 51.4,
       "GSE243347": 34.1,
       "SCPCP000015": 9.2,
       "GSE322640": 5.4
     },
     {
       "target_type": "Bivalent",
+      "target_combo": "CD276 + CD44",
+      "n_tumors": 38,
+      "med_gt0": 21.6,
+      "med_gt05": 14.1,
+      "min_gt0": 1.2,
+      "PRJNA1088440": 42.3,
+      "GSE277083": 16.8,
+      "GSE243347": 37.5,
+      "SCPCP000015": 6.5,
+      "GSE322640": 4.4
+    },
+    {
+      "target_type": "Bivalent",
       "target_combo": "ENPP1 + NT5E",
-      "n_tumors": 32,
-      "med_gt0": 9.3,
-      "med_gt05": 8.6,
+      "n_tumors": 38,
+      "med_gt0": 12.7,
+      "med_gt05": 12.2,
       "min_gt0": 0.0,
-      "PRJNA1054289": 15.4,
       "PRJNA1088440": 56.0,
+      "GSE277083": 49.6,
       "GSE243347": 19.1,
       "SCPCP000015": 2.9,
       "GSE322640": 2.0
     },
     {
       "target_type": "Single",
-      "target_combo": "CD44",
-      "n_tumors": 32,
-      "med_gt0": 7.4,
-      "med_gt05": 6.3,
+      "target_combo": "ENPP1",
+      "n_tumors": 38,
+      "med_gt0": 12.2,
+      "med_gt05": 12.0,
+      "min_gt0": 0.0,
+      "PRJNA1088440": 42.7,
+      "GSE277083": 49.6,
+      "GSE243347": 19.1,
+      "SCPCP000015": 2.9,
+      "GSE322640": 1.5
+    },
+    {
+      "target_type": "Bivalent",
+      "target_combo": "NT5E + CD44",
+      "n_tumors": 38,
+      "med_gt0": 13.0,
+      "med_gt05": 7.2,
       "min_gt0": 0.2,
-      "PRJNA1054289": 79.3,
+      "PRJNA1088440": 40.4,
+      "GSE277083": 13.8,
+      "GSE243347": 26.7,
+      "SCPCP000015": 0.5,
+      "GSE322640": 2.0
+    },
+    {
+      "target_type": "Single",
+      "target_combo": "CD44",
+      "n_tumors": 38,
+      "med_gt0": 13.0,
+      "med_gt05": 7.0,
+      "min_gt0": 0.2,
       "PRJNA1088440": 36.8,
+      "GSE277083": 13.8,
       "GSE243347": 26.7,
       "SCPCP000015": 0.5,
       "GSE322640": 1.5
     },
     {
       "target_type": "Bivalent",
-      "target_combo": "NT5E + CD44",
-      "n_tumors": 32,
-      "med_gt0": 7.7,
-      "med_gt05": 6.3,
-      "min_gt0": 0.2,
-      "PRJNA1054289": 80.4,
-      "PRJNA1088440": 40.4,
-      "GSE243347": 26.7,
-      "SCPCP000015": 0.5,
-      "GSE322640": 2.0
-    },
-    {
-      "target_type": "Bivalent",
       "target_combo": "CD276 + NT5E",
-      "n_tumors": 32,
-      "med_gt0": 6.5,
-      "med_gt05": 5.8,
+      "n_tumors": 38,
+      "med_gt0": 6.7,
+      "med_gt05": 5.6,
       "min_gt0": 0.0,
-      "PRJNA1054289": 8.7,
       "PRJNA1088440": 22.1,
+      "GSE277083": 4.1,
       "GSE243347": 15.6,
       "SCPCP000015": 3.6,
       "GSE322640": 3.1
@@ -597,38 +598,25 @@
     {
       "target_type": "Single",
       "target_combo": "CD276",
-      "n_tumors": 32,
-      "med_gt0": 5.9,
+      "n_tumors": 38,
+      "med_gt0": 6.1,
       "med_gt05": 4.8,
       "min_gt0": 0.0,
-      "PRJNA1054289": 2.8,
       "PRJNA1088440": 7.0,
+      "GSE277083": 4.1,
       "GSE243347": 12.9,
       "SCPCP000015": 3.6,
       "GSE322640": 2.9
     },
     {
       "target_type": "Single",
-      "target_combo": "ENPP1",
-      "n_tumors": 32,
-      "med_gt0": 5.0,
-      "med_gt05": 4.6,
-      "min_gt0": 0.0,
-      "PRJNA1054289": 9.2,
-      "PRJNA1088440": 42.7,
-      "GSE243347": 19.1,
-      "SCPCP000015": 2.9,
-      "GSE322640": 1.5
-    },
-    {
-      "target_type": "Single",
       "target_combo": "NT5E",
-      "n_tumors": 32,
+      "n_tumors": 38,
       "med_gt0": 0.0,
       "med_gt05": 0.0,
       "min_gt0": 0.0,
-      "PRJNA1054289": 7.0,
       "PRJNA1088440": 15.8,
+      "GSE277083": 0.0,
       "GSE243347": 0.0,
       "SCPCP000015": 0.0,
       "GSE322640": 0.1
@@ -638,257 +626,129 @@
     "ALL": [
       {
         "pathway": "Androgen",
-        "Ewing_sarcoma_High": 0.45,
-        "Tumor_CAF_like": 0.59,
-        "CAF_true": 0.73,
-        "Myeloid": -0.91,
-        "Endothelial": -0.33,
-        "T_cell": null
+        "Ewing_sarcoma_High": 0.57,
+        "Tumor_CAF_like": 0.56,
+        "CAF_true": 0.72,
+        "Myeloid": -1.13,
+        "Endothelial": -0.64,
+        "T_cell": -0.77
       },
       {
         "pathway": "EGFR",
-        "Ewing_sarcoma_High": -1.75,
-        "Tumor_CAF_like": -1.49,
-        "CAF_true": 0.15,
-        "Myeloid": 2.34,
-        "Endothelial": 1.28,
-        "T_cell": null
+        "Ewing_sarcoma_High": -1.96,
+        "Tumor_CAF_like": -1.95,
+        "CAF_true": 1.17,
+        "Myeloid": 2.62,
+        "Endothelial": 1.56,
+        "T_cell": 0.44
       },
       {
         "pathway": "Estrogen",
-        "Ewing_sarcoma_High": 1.19,
-        "Tumor_CAF_like": 0.68,
-        "CAF_true": -0.12,
-        "Myeloid": -0.83,
-        "Endothelial": -0.79,
-        "T_cell": null
+        "Ewing_sarcoma_High": 1.17,
+        "Tumor_CAF_like": 0.9,
+        "CAF_true": -0.36,
+        "Myeloid": -0.94,
+        "Endothelial": -1.14,
+        "T_cell": -1.32
       },
       {
         "pathway": "Hypoxia",
-        "Ewing_sarcoma_High": -1.4,
-        "Tumor_CAF_like": -0.31,
-        "CAF_true": 2.89,
-        "Myeloid": 1.21,
-        "Endothelial": 0.68,
-        "T_cell": null
+        "Ewing_sarcoma_High": -1.32,
+        "Tumor_CAF_like": 0.1,
+        "CAF_true": 3.35,
+        "Myeloid": 0.8,
+        "Endothelial": 0.29,
+        "T_cell": -0.37
       },
       {
         "pathway": "JAK-STAT",
-        "Ewing_sarcoma_High": -2.05,
-        "Tumor_CAF_like": -1.2,
-        "CAF_true": 0.03,
+        "Ewing_sarcoma_High": -2.01,
+        "Tumor_CAF_like": -1.26,
+        "CAF_true": 0.25,
+        "Myeloid": 2.99,
+        "Endothelial": 3.22,
+        "T_cell": 4.22
+      },
+      {
+        "pathway": "MAPK",
+        "Ewing_sarcoma_High": 0.74,
+        "Tumor_CAF_like": 0.36,
+        "CAF_true": -1.25,
+        "Myeloid": -1.2,
+        "Endothelial": 0.39,
+        "T_cell": 0.58
+      },
+      {
+        "pathway": "NFkB",
+        "Ewing_sarcoma_High": -2.54,
+        "Tumor_CAF_like": -1.93,
+        "CAF_true": 1.46,
+        "Myeloid": 5.37,
+        "Endothelial": 0.71,
+        "T_cell": 2.66
+      },
+      {
+        "pathway": "PI3K",
+        "Ewing_sarcoma_High": -2.85,
+        "Tumor_CAF_like": -3.33,
+        "CAF_true": 1.52,
         "Myeloid": 3.78,
-        "Endothelial": 4.28,
-        "T_cell": null
-      },
-      {
-        "pathway": "MAPK",
-        "Ewing_sarcoma_High": 0.62,
-        "Tumor_CAF_like": 0.29,
-        "CAF_true": -1.58,
-        "Myeloid": -0.92,
-        "Endothelial": 1.25,
-        "T_cell": null
-      },
-      {
-        "pathway": "NFkB",
-        "Ewing_sarcoma_High": -2.79,
-        "Tumor_CAF_like": -1.82,
-        "CAF_true": 0.67,
-        "Myeloid": 6.26,
-        "Endothelial": 1.17,
-        "T_cell": null
-      },
-      {
-        "pathway": "PI3K",
-        "Ewing_sarcoma_High": -3.08,
-        "Tumor_CAF_like": -3.59,
-        "CAF_true": 0.41,
-        "Myeloid": 3.25,
-        "Endothelial": 0.95,
-        "T_cell": null
+        "Endothelial": 1.95,
+        "T_cell": 0.68
       },
       {
         "pathway": "TGFb",
-        "Ewing_sarcoma_High": -1.3,
-        "Tumor_CAF_like": -0.44,
-        "CAF_true": 5.93,
-        "Myeloid": -2.94,
-        "Endothelial": 2.64,
-        "T_cell": null
+        "Ewing_sarcoma_High": -0.82,
+        "Tumor_CAF_like": -0.58,
+        "CAF_true": 6.18,
+        "Myeloid": -3.21,
+        "Endothelial": 2.45,
+        "T_cell": -2.82
       },
       {
         "pathway": "TNFa",
-        "Ewing_sarcoma_High": -2.74,
-        "Tumor_CAF_like": -1.69,
-        "CAF_true": 1.21,
-        "Myeloid": 5.09,
-        "Endothelial": 1.84,
-        "T_cell": null
+        "Ewing_sarcoma_High": -2.48,
+        "Tumor_CAF_like": -1.86,
+        "CAF_true": 1.89,
+        "Myeloid": 4.48,
+        "Endothelial": 1.43,
+        "T_cell": 2.18
       },
       {
         "pathway": "Trail",
-        "Ewing_sarcoma_High": -1.3,
-        "Tumor_CAF_like": -0.86,
-        "CAF_true": 0.31,
-        "Myeloid": 2.59,
+        "Ewing_sarcoma_High": -1.29,
+        "Tumor_CAF_like": -0.89,
+        "CAF_true": 0.8,
+        "Myeloid": 2.7,
         "Endothelial": -0.85,
-        "T_cell": null
+        "T_cell": 0.37
       },
       {
         "pathway": "VEGF",
-        "Ewing_sarcoma_High": -1.26,
-        "Tumor_CAF_like": -1.11,
-        "CAF_true": -0.33,
-        "Myeloid": 1.15,
-        "Endothelial": 2.0,
-        "T_cell": null
+        "Ewing_sarcoma_High": -0.87,
+        "Tumor_CAF_like": -0.74,
+        "CAF_true": -0.07,
+        "Myeloid": 0.84,
+        "Endothelial": 1.76,
+        "T_cell": 1.62
       },
       {
         "pathway": "WNT",
-        "Ewing_sarcoma_High": 0.87,
-        "Tumor_CAF_like": 0.86,
-        "CAF_true": -0.44,
-        "Myeloid": -0.32,
-        "Endothelial": -1.02,
-        "T_cell": null
+        "Ewing_sarcoma_High": 0.82,
+        "Tumor_CAF_like": 0.76,
+        "CAF_true": -0.58,
+        "Myeloid": -0.71,
+        "Endothelial": -1.16,
+        "T_cell": -0.13
       },
       {
         "pathway": "p53",
-        "Ewing_sarcoma_High": -0.07,
-        "Tumor_CAF_like": 0.65,
-        "CAF_true": 1.71,
-        "Myeloid": -0.04,
-        "Endothelial": 0.46,
-        "T_cell": null
-      }
-    ],
-    "PRJNA1054289": [
-      {
-        "pathway": "Androgen",
-        "Ewing_sarcoma_High": -0.19,
-        "Tumor_CAF_like": 0.86,
-        "CAF_true": 1.01,
-        "Myeloid": -0.3,
-        "Endothelial": -0.05,
-        "T_cell": null
-      },
-      {
-        "pathway": "EGFR",
-        "Ewing_sarcoma_High": 3.25,
-        "Tumor_CAF_like": 2.65,
-        "CAF_true": -2.75,
-        "Myeloid": 3.06,
-        "Endothelial": 1.9,
-        "T_cell": null
-      },
-      {
-        "pathway": "Estrogen",
-        "Ewing_sarcoma_High": -2.22,
-        "Tumor_CAF_like": -2.28,
-        "CAF_true": 0.79,
-        "Myeloid": -0.35,
-        "Endothelial": 0.13,
-        "T_cell": null
-      },
-      {
-        "pathway": "Hypoxia",
-        "Ewing_sarcoma_High": -0.35,
-        "Tumor_CAF_like": -0.16,
-        "CAF_true": 1.72,
-        "Myeloid": 3.59,
-        "Endothelial": 1.24,
-        "T_cell": null
-      },
-      {
-        "pathway": "JAK-STAT",
-        "Ewing_sarcoma_High": 1.23,
-        "Tumor_CAF_like": 0.91,
-        "CAF_true": 0.99,
-        "Myeloid": 5.87,
-        "Endothelial": 7.69,
-        "T_cell": null
-      },
-      {
-        "pathway": "MAPK",
-        "Ewing_sarcoma_High": 0.02,
-        "Tumor_CAF_like": 0.55,
-        "CAF_true": -2.87,
-        "Myeloid": 0.89,
-        "Endothelial": 4.01,
-        "T_cell": null
-      },
-      {
-        "pathway": "NFkB",
-        "Ewing_sarcoma_High": -1.81,
-        "Tumor_CAF_like": -0.32,
-        "CAF_true": 0.08,
-        "Myeloid": 12.87,
-        "Endothelial": 3.0,
-        "T_cell": null
-      },
-      {
-        "pathway": "PI3K",
-        "Ewing_sarcoma_High": -3.04,
-        "Tumor_CAF_like": -1.97,
-        "CAF_true": -3.36,
-        "Myeloid": 4.15,
-        "Endothelial": -1.52,
-        "T_cell": null
-      },
-      {
-        "pathway": "TGFb",
-        "Ewing_sarcoma_High": -1.1,
-        "Tumor_CAF_like": 2.04,
-        "CAF_true": 4.62,
-        "Myeloid": -2.49,
-        "Endothelial": 2.04,
-        "T_cell": null
-      },
-      {
-        "pathway": "TNFa",
-        "Ewing_sarcoma_High": -1.09,
-        "Tumor_CAF_like": 0.32,
-        "CAF_true": 0.75,
-        "Myeloid": 10.31,
-        "Endothelial": 3.39,
-        "T_cell": null
-      },
-      {
-        "pathway": "Trail",
-        "Ewing_sarcoma_High": 1.76,
-        "Tumor_CAF_like": 0.89,
-        "CAF_true": 0.62,
-        "Myeloid": 3.02,
-        "Endothelial": -0.38,
-        "T_cell": null
-      },
-      {
-        "pathway": "VEGF",
-        "Ewing_sarcoma_High": -2.44,
-        "Tumor_CAF_like": -1.94,
-        "CAF_true": -1.56,
-        "Myeloid": 1.73,
-        "Endothelial": 2.69,
-        "T_cell": null
-      },
-      {
-        "pathway": "WNT",
-        "Ewing_sarcoma_High": 1.29,
-        "Tumor_CAF_like": 1.97,
-        "CAF_true": 0.6,
-        "Myeloid": 0.19,
-        "Endothelial": -1.11,
-        "T_cell": null
-      },
-      {
-        "pathway": "p53",
-        "Ewing_sarcoma_High": 3.89,
-        "Tumor_CAF_like": 3.14,
-        "CAF_true": 1.14,
-        "Myeloid": -0.33,
-        "Endothelial": -0.23,
-        "T_cell": null
+        "Ewing_sarcoma_High": -0.31,
+        "Tumor_CAF_like": -0.0,
+        "CAF_true": 1.89,
+        "Myeloid": 0.4,
+        "Endothelial": 0.61,
+        "T_cell": -0.67
       }
     ],
     "PRJNA1088440": [
@@ -899,7 +759,7 @@
         "CAF_true": 0.7,
         "Myeloid": -0.01,
         "Endothelial": 0.88,
-        "T_cell": null
+        "T_cell": 0.2
       },
       {
         "pathway": "EGFR",
@@ -908,7 +768,7 @@
         "CAF_true": -0.57,
         "Myeloid": 3.39,
         "Endothelial": -0.85,
-        "T_cell": null
+        "T_cell": 0.21
       },
       {
         "pathway": "Estrogen",
@@ -917,7 +777,7 @@
         "CAF_true": -1.28,
         "Myeloid": -0.82,
         "Endothelial": -0.29,
-        "T_cell": null
+        "T_cell": -1.04
       },
       {
         "pathway": "Hypoxia",
@@ -926,7 +786,7 @@
         "CAF_true": 1.47,
         "Myeloid": 3.36,
         "Endothelial": 2.17,
-        "T_cell": null
+        "T_cell": 0.31
       },
       {
         "pathway": "JAK-STAT",
@@ -935,7 +795,7 @@
         "CAF_true": -1.61,
         "Myeloid": 4.8,
         "Endothelial": 4.95,
-        "T_cell": null
+        "T_cell": 3.93
       },
       {
         "pathway": "MAPK",
@@ -944,7 +804,7 @@
         "CAF_true": -2.52,
         "Myeloid": 0.29,
         "Endothelial": 1.83,
-        "T_cell": null
+        "T_cell": 1.75
       },
       {
         "pathway": "NFkB",
@@ -953,7 +813,7 @@
         "CAF_true": -1.76,
         "Myeloid": 8.7,
         "Endothelial": 1.21,
-        "T_cell": null
+        "T_cell": 1.72
       },
       {
         "pathway": "PI3K",
@@ -962,7 +822,7 @@
         "CAF_true": -0.53,
         "Myeloid": 2.62,
         "Endothelial": -0.8,
-        "T_cell": null
+        "T_cell": 0.88
       },
       {
         "pathway": "TGFb",
@@ -971,7 +831,7 @@
         "CAF_true": 8.93,
         "Myeloid": -1.38,
         "Endothelial": 4.57,
-        "T_cell": null
+        "T_cell": -2.2
       },
       {
         "pathway": "TNFa",
@@ -980,7 +840,7 @@
         "CAF_true": -0.62,
         "Myeloid": 7.19,
         "Endothelial": 2.32,
-        "T_cell": null
+        "T_cell": 1.04
       },
       {
         "pathway": "Trail",
@@ -989,7 +849,7 @@
         "CAF_true": -1.49,
         "Myeloid": 3.37,
         "Endothelial": -2.17,
-        "T_cell": null
+        "T_cell": 0.2
       },
       {
         "pathway": "VEGF",
@@ -998,7 +858,7 @@
         "CAF_true": -0.18,
         "Myeloid": 1.33,
         "Endothelial": 2.44,
-        "T_cell": null
+        "T_cell": 1.56
       },
       {
         "pathway": "WNT",
@@ -1007,7 +867,7 @@
         "CAF_true": -0.79,
         "Myeloid": 0.4,
         "Endothelial": -0.09,
-        "T_cell": null
+        "T_cell": -0.27
       },
       {
         "pathway": "p53",
@@ -1016,135 +876,135 @@
         "CAF_true": 1.62,
         "Myeloid": -1.13,
         "Endothelial": 1.11,
-        "T_cell": null
+        "T_cell": -1.88
       }
     ],
-    "integrated": [
+    "GSE277083": [
       {
         "pathway": "Androgen",
-        "Ewing_sarcoma_High": -0.86,
-        "Tumor_CAF_like": 0.67,
-        "CAF_true": 0.96,
-        "Myeloid": -0.66,
-        "Endothelial": 0.56,
-        "T_cell": null
+        "Ewing_sarcoma_High": 0.46,
+        "Tumor_CAF_like": 0.56,
+        "CAF_true": 2.17,
+        "Myeloid": -1.62,
+        "Endothelial": null,
+        "T_cell": 0.04
       },
       {
         "pathway": "EGFR",
-        "Ewing_sarcoma_High": -2.33,
-        "Tumor_CAF_like": -1.01,
-        "CAF_true": -2.32,
-        "Myeloid": 3.37,
-        "Endothelial": 0.06,
-        "T_cell": null
+        "Ewing_sarcoma_High": -2.1,
+        "Tumor_CAF_like": -2.3,
+        "CAF_true": -1.26,
+        "Myeloid": 6.44,
+        "Endothelial": null,
+        "T_cell": -3.34
       },
       {
         "pathway": "Estrogen",
-        "Ewing_sarcoma_High": 1.56,
-        "Tumor_CAF_like": 0.35,
-        "CAF_true": -0.27,
-        "Myeloid": -1.05,
-        "Endothelial": -0.1,
-        "T_cell": null
+        "Ewing_sarcoma_High": 0.7,
+        "Tumor_CAF_like": 0.8,
+        "CAF_true": -2.33,
+        "Myeloid": -1.65,
+        "Endothelial": null,
+        "T_cell": -2.38
       },
       {
         "pathway": "Hypoxia",
-        "Ewing_sarcoma_High": -3.13,
-        "Tumor_CAF_like": -0.47,
-        "CAF_true": 2.16,
-        "Myeloid": 2.14,
-        "Endothelial": 1.65,
-        "T_cell": null
+        "Ewing_sarcoma_High": -1.45,
+        "Tumor_CAF_like": 1.37,
+        "CAF_true": 4.06,
+        "Myeloid": 1.49,
+        "Endothelial": null,
+        "T_cell": -2.04
       },
       {
         "pathway": "JAK-STAT",
-        "Ewing_sarcoma_High": -0.28,
-        "Tumor_CAF_like": -0.43,
-        "CAF_true": -0.64,
-        "Myeloid": 5.02,
-        "Endothelial": 6.01,
-        "T_cell": null
+        "Ewing_sarcoma_High": -0.71,
+        "Tumor_CAF_like": -0.58,
+        "CAF_true": 2.33,
+        "Myeloid": 1.74,
+        "Endothelial": null,
+        "T_cell": 13.13
       },
       {
         "pathway": "MAPK",
-        "Ewing_sarcoma_High": -2.17,
-        "Tumor_CAF_like": -0.68,
-        "CAF_true": -3.59,
-        "Myeloid": 0.63,
-        "Endothelial": 2.63,
-        "T_cell": null
+        "Ewing_sarcoma_High": 0.16,
+        "Tumor_CAF_like": 0.05,
+        "CAF_true": -7.51,
+        "Myeloid": 0.92,
+        "Endothelial": null,
+        "T_cell": -0.0
       },
       {
         "pathway": "NFkB",
-        "Ewing_sarcoma_High": -5.27,
-        "Tumor_CAF_like": -2.69,
-        "CAF_true": -0.68,
-        "Myeloid": 9.29,
-        "Endothelial": 1.71,
-        "T_cell": null
+        "Ewing_sarcoma_High": -2.34,
+        "Tumor_CAF_like": -2.47,
+        "CAF_true": 5.1,
+        "Myeloid": 9.51,
+        "Endothelial": null,
+        "T_cell": 3.8
       },
       {
         "pathway": "PI3K",
-        "Ewing_sarcoma_High": -5.61,
-        "Tumor_CAF_like": -4.56,
-        "CAF_true": -1.52,
-        "Myeloid": 3.01,
-        "Endothelial": -1.1,
-        "T_cell": null
+        "Ewing_sarcoma_High": -2.9,
+        "Tumor_CAF_like": -2.71,
+        "CAF_true": 0.63,
+        "Myeloid": 7.21,
+        "Endothelial": null,
+        "T_cell": -0.26
       },
       {
         "pathway": "TGFb",
-        "Ewing_sarcoma_High": -3.04,
-        "Tumor_CAF_like": 0.6,
-        "CAF_true": 5.98,
-        "Myeloid": -2.23,
-        "Endothelial": 3.53,
-        "T_cell": null
+        "Ewing_sarcoma_High": 0.3,
+        "Tumor_CAF_like": 0.1,
+        "CAF_true": 7.14,
+        "Myeloid": -3.37,
+        "Endothelial": null,
+        "T_cell": -0.84
       },
       {
         "pathway": "TNFa",
-        "Ewing_sarcoma_High": -5.25,
-        "Tumor_CAF_like": -2.29,
-        "CAF_true": 0.14,
-        "Myeloid": 7.52,
-        "Endothelial": 2.42,
-        "T_cell": null
+        "Ewing_sarcoma_High": -2.17,
+        "Tumor_CAF_like": -2.37,
+        "CAF_true": 5.49,
+        "Myeloid": 8.33,
+        "Endothelial": null,
+        "T_cell": 3.57
       },
       {
         "pathway": "Trail",
-        "Ewing_sarcoma_High": -1.97,
-        "Tumor_CAF_like": -0.81,
-        "CAF_true": -0.93,
-        "Myeloid": 2.36,
-        "Endothelial": -1.1,
-        "T_cell": null
+        "Ewing_sarcoma_High": -0.98,
+        "Tumor_CAF_like": -0.58,
+        "CAF_true": 2.85,
+        "Myeloid": 3.25,
+        "Endothelial": null,
+        "T_cell": 2.79
       },
       {
         "pathway": "VEGF",
-        "Ewing_sarcoma_High": -3.27,
-        "Tumor_CAF_like": -2.05,
-        "CAF_true": -0.75,
-        "Myeloid": 1.65,
-        "Endothelial": 2.46,
-        "T_cell": null
+        "Ewing_sarcoma_High": -0.39,
+        "Tumor_CAF_like": -0.29,
+        "CAF_true": -0.84,
+        "Myeloid": 0.15,
+        "Endothelial": null,
+        "T_cell": 4.67
       },
       {
         "pathway": "WNT",
-        "Ewing_sarcoma_High": 0.29,
-        "Tumor_CAF_like": 0.91,
-        "CAF_true": -0.58,
-        "Myeloid": 0.23,
-        "Endothelial": -0.5,
-        "T_cell": null
+        "Ewing_sarcoma_High": 0.57,
+        "Tumor_CAF_like": 0.72,
+        "CAF_true": -0.83,
+        "Myeloid": -1.78,
+        "Endothelial": null,
+        "T_cell": 0.73
       },
       {
         "pathway": "p53",
-        "Ewing_sarcoma_High": 2.37,
-        "Tumor_CAF_like": 2.68,
-        "CAF_true": 2.14,
-        "Myeloid": -1.12,
-        "Endothelial": 0.33,
-        "T_cell": null
+        "Ewing_sarcoma_High": 0.29,
+        "Tumor_CAF_like": -0.38,
+        "CAF_true": 4.77,
+        "Myeloid": 1.02,
+        "Endothelial": null,
+        "T_cell": -0.44
       }
     ],
     "GSE243347": [
@@ -1153,126 +1013,126 @@
         "Ewing_sarcoma_High": 1.18,
         "Tumor_CAF_like": 1.89,
         "CAF_true": 1.32,
-        "Myeloid": -0.78,
+        "Myeloid": -0.77,
         "Endothelial": -0.86,
-        "T_cell": null
+        "T_cell": -1.23
       },
       {
         "pathway": "EGFR",
-        "Ewing_sarcoma_High": -2.36,
-        "Tumor_CAF_like": -3.23,
-        "CAF_true": 0.32,
+        "Ewing_sarcoma_High": -2.31,
+        "Tumor_CAF_like": -3.24,
+        "CAF_true": 0.31,
         "Myeloid": 3.35,
-        "Endothelial": 1.02,
-        "T_cell": null
+        "Endothelial": 1.01,
+        "T_cell": 1.0
       },
       {
         "pathway": "Estrogen",
-        "Ewing_sarcoma_High": 1.8,
+        "Ewing_sarcoma_High": 1.75,
         "Tumor_CAF_like": 1.48,
         "CAF_true": 1.38,
         "Myeloid": -1.17,
-        "Endothelial": -1.84,
-        "T_cell": null
+        "Endothelial": -1.83,
+        "T_cell": -1.3
       },
       {
         "pathway": "Hypoxia",
         "Ewing_sarcoma_High": -1.27,
-        "Tumor_CAF_like": 2.11,
-        "CAF_true": 2.76,
-        "Myeloid": 0.24,
-        "Endothelial": -0.05,
-        "T_cell": null
+        "Tumor_CAF_like": 2.1,
+        "CAF_true": 2.75,
+        "Myeloid": 0.23,
+        "Endothelial": -0.07,
+        "T_cell": -0.41
       },
       {
         "pathway": "JAK-STAT",
-        "Ewing_sarcoma_High": -4.79,
-        "Tumor_CAF_like": -2.66,
-        "CAF_true": 0.95,
+        "Ewing_sarcoma_High": -4.83,
+        "Tumor_CAF_like": -2.63,
+        "CAF_true": 0.96,
         "Myeloid": 5.17,
         "Endothelial": 4.3,
-        "T_cell": null
+        "T_cell": 3.21
       },
       {
         "pathway": "MAPK",
-        "Ewing_sarcoma_High": 1.54,
+        "Ewing_sarcoma_High": 1.5,
         "Tumor_CAF_like": -0.17,
-        "CAF_true": -3.71,
-        "Myeloid": -0.41,
+        "CAF_true": -3.72,
+        "Myeloid": -0.42,
         "Endothelial": -0.61,
-        "T_cell": null
+        "T_cell": 0.21
       },
       {
         "pathway": "NFkB",
-        "Ewing_sarcoma_High": -3.9,
-        "Tumor_CAF_like": -1.85,
-        "CAF_true": 0.37,
+        "Ewing_sarcoma_High": -3.88,
+        "Tumor_CAF_like": -1.86,
+        "CAF_true": 0.36,
         "Myeloid": 7.54,
         "Endothelial": 0.4,
-        "T_cell": null
+        "T_cell": 2.86
       },
       {
         "pathway": "PI3K",
         "Ewing_sarcoma_High": -2.68,
-        "Tumor_CAF_like": -5.66,
-        "CAF_true": 3.32,
-        "Myeloid": 0.53,
+        "Tumor_CAF_like": -5.68,
+        "CAF_true": 3.3,
+        "Myeloid": 0.52,
         "Endothelial": 1.55,
-        "T_cell": null
+        "T_cell": 0.72
       },
       {
         "pathway": "TGFb",
         "Ewing_sarcoma_High": -0.79,
-        "Tumor_CAF_like": 0.31,
-        "CAF_true": 7.93,
-        "Myeloid": -2.53,
+        "Tumor_CAF_like": 0.3,
+        "CAF_true": 7.92,
+        "Myeloid": -2.54,
         "Endothelial": 1.7,
-        "T_cell": null
+        "T_cell": -3.3
       },
       {
         "pathway": "TNFa",
-        "Ewing_sarcoma_High": -3.88,
-        "Tumor_CAF_like": -1.9,
-        "CAF_true": 0.94,
-        "Myeloid": 6.57,
-        "Endothelial": 1.3,
-        "T_cell": null
+        "Ewing_sarcoma_High": -3.87,
+        "Tumor_CAF_like": -1.91,
+        "CAF_true": 0.93,
+        "Myeloid": 6.56,
+        "Endothelial": 1.29,
+        "T_cell": 2.43
       },
       {
         "pathway": "Trail",
-        "Ewing_sarcoma_High": -2.12,
+        "Ewing_sarcoma_High": -2.11,
         "Tumor_CAF_like": -0.67,
         "CAF_true": 1.36,
         "Myeloid": 3.58,
         "Endothelial": -0.57,
-        "T_cell": null
+        "T_cell": 0.14
       },
       {
         "pathway": "VEGF",
         "Ewing_sarcoma_High": -1.33,
         "Tumor_CAF_like": -1.24,
-        "CAF_true": -1.63,
+        "CAF_true": -1.62,
         "Myeloid": 1.13,
         "Endothelial": 1.83,
-        "T_cell": null
+        "T_cell": 1.26
       },
       {
         "pathway": "WNT",
-        "Ewing_sarcoma_High": 1.2,
-        "Tumor_CAF_like": 0.84,
-        "CAF_true": -0.65,
-        "Myeloid": 0.32,
-        "Endothelial": -1.38,
-        "T_cell": null
+        "Ewing_sarcoma_High": 1.16,
+        "Tumor_CAF_like": 0.85,
+        "CAF_true": -0.64,
+        "Myeloid": 0.33,
+        "Endothelial": -1.37,
+        "T_cell": -0.18
       },
       {
         "pathway": "p53",
-        "Ewing_sarcoma_High": -1.02,
-        "Tumor_CAF_like": 1.31,
-        "CAF_true": 3.02,
-        "Myeloid": 0.66,
-        "Endothelial": 0.66,
-        "T_cell": null
+        "Ewing_sarcoma_High": -1.01,
+        "Tumor_CAF_like": 1.3,
+        "CAF_true": 3.01,
+        "Myeloid": 0.65,
+        "Endothelial": 0.65,
+        "T_cell": -0.24
       }
     ],
     "SCPCP000015": [
@@ -1535,75 +1395,75 @@
   "spatial_niches": [
     {
       "Niche_Label": "N5_Myeloid_TAM_Niche",
-      "n_pairs": "5",
-      "med_pct_Pre": "0.71",
-      "med_pct_Post": "3.31",
-      "med_delta_pct": "2.35",
-      "med_delta_clr": "1.3244",
-      "n_patients_up": "4",
-      "n_patients_dn": "1",
-      "paired_t_p_clr": "0.0841",
-      "per_patient": "P013:1.0->3.3% | P015:0.7->12.8% | P029:0.6->1.0% | P032:0.5->0.3% | P033:3.2->15.8%"
+      "n_pairs": 5,
+      "med_pct_Pre": 1.85,
+      "med_pct_Post": 12.93,
+      "med_delta_pct": 11.08,
+      "med_delta_clr": 2.6178,
+      "n_patients_up": 5,
+      "n_patients_dn": 0,
+      "paired_t_p_clr": 0.0606,
+      "per_patient": "P013:1.8->12.9% | P015:0.5->23.7% | P029:3.1->3.8% | P032:1.0->1.5% | P033:3.9->43.2%"
     },
     {
       "Niche_Label": "N2_CAF_Stroma_Rich",
-      "n_pairs": "5",
-      "med_pct_Pre": "5.32",
-      "med_pct_Post": "11.63",
-      "med_delta_pct": "5.88",
-      "med_delta_clr": "0.6316",
-      "n_patients_up": "4",
-      "n_patients_dn": "1",
-      "paired_t_p_clr": "0.262",
-      "per_patient": "P013:5.3->21.8% | P015:0.6->6.0% | P029:21.8->8.0% | P032:5.2->11.6% | P033:5.8->11.7%"
+      "n_pairs": 5,
+      "med_pct_Pre": 10.39,
+      "med_pct_Post": 19.62,
+      "med_delta_pct": 10.62,
+      "med_delta_clr": 0.5549,
+      "n_patients_up": 4,
+      "n_patients_dn": 1,
+      "paired_t_p_clr": 0.273,
+      "per_patient": "P013:10.4->31.8% | P015:3.6->14.2% | P029:37.2->19.6% | P032:9.7->20.3% | P033:12.4->10.7%"
     },
     {
-      "Niche_Label": "N3_Perivascular_Endo",
-      "n_pairs": "5",
-      "med_pct_Pre": "7.02",
-      "med_pct_Post": "21.97",
-      "med_delta_pct": "14.95",
-      "med_delta_clr": "0.5791",
-      "n_patients_up": "4",
-      "n_patients_dn": "1",
-      "paired_t_p_clr": "0.185",
-      "per_patient": "P013:7.0->22.0% | P015:4.0->29.2% | P029:13.7->8.9% | P032:5.1->6.7% | P033:11.2->26.3%"
+      "Niche_Label": "N4_Myeloid_TAM_Niche",
+      "n_pairs": 5,
+      "med_pct_Pre": 8.38,
+      "med_pct_Post": 13.59,
+      "med_delta_pct": 5.97,
+      "med_delta_clr": 0.2615,
+      "n_patients_up": 4,
+      "n_patients_dn": 1,
+      "paired_t_p_clr": 0.177,
+      "per_patient": "P013:11.2->17.2% | P015:5.5->17.0% | P029:5.1->13.6% | P032:8.4->7.2% | P033:13.5->8.2%"
+    },
+    {
+      "Niche_Label": "N6_Tumor_Core_Pure",
+      "n_pairs": 5,
+      "med_pct_Pre": 38.9,
+      "med_pct_Post": 34.64,
+      "med_delta_pct": -4.26,
+      "med_delta_clr": -0.0442,
+      "n_patients_up": 2,
+      "n_patients_dn": 3,
+      "paired_t_p_clr": 0.99,
+      "per_patient": "P013:41.7->37.2% | P015:41.6->25.2% | P029:6.6->7.4% | P032:38.9->34.6% | P033:23.1->35.1%"
+    },
+    {
+      "Niche_Label": "N3_Tumor_Interface",
+      "n_pairs": 5,
+      "med_pct_Pre": 5.16,
+      "med_pct_Post": 9.0,
+      "med_delta_pct": 3.84,
+      "med_delta_clr": -0.1403,
+      "n_patients_up": 1,
+      "n_patients_dn": 4,
+      "paired_t_p_clr": 0.257,
+      "per_patient": "P013:5.0->0.8% | P015:4.5->9.3% | P029:35.8->40.7% | P032:5.2->9.0% | P033:7.5->0.2%"
     },
     {
       "Niche_Label": "N1_Tumor_Interface",
-      "n_pairs": "5",
-      "med_pct_Pre": "11.71",
-      "med_pct_Post": "14.26",
-      "med_delta_pct": "2.6",
-      "med_delta_clr": "0.3152",
-      "n_patients_up": "4",
-      "n_patients_dn": "1",
-      "paired_t_p_clr": "0.962",
-      "per_patient": "P013:11.7->11.2% | P015:4.0->19.0% | P029:33.4->36.0% | P032:7.3->14.3% | P033:13.8->4.8%"
-    },
-    {
-      "Niche_Label": "N6_Tumor_Interface",
-      "n_pairs": "5",
-      "med_pct_Pre": "40.75",
-      "med_pct_Post": "36.66",
-      "med_delta_pct": "-3.61",
-      "med_delta_clr": "0.1792",
-      "n_patients_up": "3",
-      "n_patients_dn": "2",
-      "paired_t_p_clr": "0.639",
-      "per_patient": "P013:45.2->41.6% | P015:41.7->26.8% | P029:10.8->16.6% | P032:40.7->36.7% | P033:26.4->41.4%"
-    },
-    {
-      "Niche_Label": "N4_Tumor_Core_Pure",
-      "n_pairs": "5",
-      "med_pct_Pre": "39.59",
-      "med_pct_Post": "6.24",
-      "med_delta_pct": "-29.69",
-      "med_delta_clr": "-1.1922",
-      "n_patients_up": "1",
-      "n_patients_dn": "4",
-      "paired_t_p_clr": "0.133",
-      "per_patient": "P013:29.8->0.1% | P015:49.0->6.2% | P029:19.8->29.5% | P032:41.1->30.4% | P033:39.6->0.0%"
+      "n_pairs": 5,
+      "med_pct_Pre": 36.88,
+      "med_pct_Post": 10.52,
+      "med_delta_pct": -29.7,
+      "med_delta_clr": -1.9781,
+      "n_patients_up": 1,
+      "n_patients_dn": 4,
+      "paired_t_p_clr": 0.0888,
+      "per_patient": "P013:29.8->0.1% | P015:44.3->10.5% | P029:12.2->15.0% | P032:36.9->27.3% | P033:39.6->2.7%"
     }
   ],
   "spatial_50um": [
@@ -1611,478 +1471,510 @@
       "sample_id": "GSM9555995_013_pre",
       "patient_id": "P013",
       "timepoint": "Pre",
-      "n_tumor50": "10487",
-      "pct_tumor_within_50um_CAF": "2.27",
-      "pct_tumor_within_50um_Myeloid": "59.45",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.0678",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.0359",
-      "mean_MHC1_near50_Myeloid": "0.0646",
-      "mean_MHC1_far_Myeloid": "0.0841"
+      "n_tumor50": 47799,
+      "pct_tumor_within_50um_CAF": 5.11,
+      "pct_tumor_within_50um_Myeloid": 37.19,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.0328,
+      "mean_TAM_SPP1_C1QA_near50_CAF": 0.007,
+      "mean_MHC1_near50_Myeloid": 0.0689,
+      "mean_MHC1_far_Myeloid": 0.0673
     },
     {
       "sample_id": "GSM9555996_013_post",
       "patient_id": "P013",
       "timepoint": "Post",
-      "n_tumor50": "1425",
-      "pct_tumor_within_50um_CAF": "44.77",
-      "pct_tumor_within_50um_Myeloid": "62.39",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.2598",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.2402",
-      "mean_MHC1_near50_Myeloid": "0.1163",
-      "mean_MHC1_far_Myeloid": "0.0995"
+      "n_tumor50": 6536,
+      "pct_tumor_within_50um_CAF": 46.54,
+      "pct_tumor_within_50um_Myeloid": 52.34,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.2406,
+      "mean_TAM_SPP1_C1QA_near50_CAF": -0.1954,
+      "mean_MHC1_near50_Myeloid": 0.1163,
+      "mean_MHC1_far_Myeloid": 0.1108
     },
     {
       "sample_id": "GSM9555997_015_pre",
       "patient_id": "P015",
       "timepoint": "Pre",
-      "n_tumor50": "6461",
-      "pct_tumor_within_50um_CAF": "8.02",
-      "pct_tumor_within_50um_Myeloid": "36.76",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.004",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "0.0034",
-      "mean_MHC1_near50_Myeloid": "0.0703",
-      "mean_MHC1_far_Myeloid": "0.0878"
+      "n_tumor50": 13741,
+      "pct_tumor_within_50um_CAF": 6.08,
+      "pct_tumor_within_50um_Myeloid": 15.01,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.0018,
+      "mean_TAM_SPP1_C1QA_near50_CAF": 0.0017,
+      "mean_MHC1_near50_Myeloid": 0.0668,
+      "mean_MHC1_far_Myeloid": 0.0685
     },
     {
       "sample_id": "GSM9555998_015_post",
       "patient_id": "P015",
       "timepoint": "Post",
-      "n_tumor50": "1652",
-      "pct_tumor_within_50um_CAF": "77.18",
-      "pct_tumor_within_50um_Myeloid": "48.43",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.106",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.1059",
-      "mean_MHC1_near50_Myeloid": "0.1079",
-      "mean_MHC1_far_Myeloid": "0.0781"
+      "n_tumor50": 2796,
+      "pct_tumor_within_50um_CAF": 83.55,
+      "pct_tumor_within_50um_Myeloid": 26.93,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.105,
+      "mean_TAM_SPP1_C1QA_near50_CAF": -0.1059,
+      "mean_MHC1_near50_Myeloid": 0.0738,
+      "mean_MHC1_far_Myeloid": 0.0835
     },
     {
       "sample_id": "GSM9555999_029_pre",
       "patient_id": "P029",
       "timepoint": "Pre",
-      "n_tumor50": "2725",
-      "pct_tumor_within_50um_CAF": "48.62",
-      "pct_tumor_within_50um_Myeloid": "38.72",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.0472",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.0279",
-      "mean_MHC1_near50_Myeloid": "-0.0167",
-      "mean_MHC1_far_Myeloid": "-0.0404"
+      "n_tumor50": 11146,
+      "pct_tumor_within_50um_CAF": 48.83,
+      "pct_tumor_within_50um_Myeloid": 29.06,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.042,
+      "mean_TAM_SPP1_C1QA_near50_CAF": -0.0202,
+      "mean_MHC1_near50_Myeloid": -0.035,
+      "mean_MHC1_far_Myeloid": -0.0449
     },
     {
       "sample_id": "GSM9556000_029_post",
       "patient_id": "P029",
       "timepoint": "Post",
-      "n_tumor50": "6536",
-      "pct_tumor_within_50um_CAF": "51.84",
-      "pct_tumor_within_50um_Myeloid": "67.64",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.035",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.0209",
-      "mean_MHC1_near50_Myeloid": "-0.0078",
-      "mean_MHC1_far_Myeloid": "-0.0041"
+      "n_tumor50": 18655,
+      "pct_tumor_within_50um_CAF": 59.82,
+      "pct_tumor_within_50um_Myeloid": 63.19,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.0253,
+      "mean_TAM_SPP1_C1QA_near50_CAF": -0.0136,
+      "mean_MHC1_near50_Myeloid": -0.0111,
+      "mean_MHC1_far_Myeloid": -0.0182
     },
     {
       "sample_id": "GSM9556001_032_pre",
       "patient_id": "P032",
       "timepoint": "Pre",
-      "n_tumor50": "7428",
-      "pct_tumor_within_50um_CAF": "9.19",
-      "pct_tumor_within_50um_Myeloid": "58.75",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.0163",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.0024",
-      "mean_MHC1_near50_Myeloid": "0.1367",
-      "mean_MHC1_far_Myeloid": "0.1306"
+      "n_tumor50": 30099,
+      "pct_tumor_within_50um_CAF": 10.87,
+      "pct_tumor_within_50um_Myeloid": 40.54,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.0037,
+      "mean_TAM_SPP1_C1QA_near50_CAF": 0.0297,
+      "mean_MHC1_near50_Myeloid": 0.1019,
+      "mean_MHC1_far_Myeloid": 0.0979
     },
     {
       "sample_id": "GSM9556002_032_post",
       "patient_id": "P032",
       "timepoint": "Post",
-      "n_tumor50": "14756",
-      "pct_tumor_within_50um_CAF": "15.02",
-      "pct_tumor_within_50um_Myeloid": "36.73",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.0416",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.0065",
-      "mean_MHC1_near50_Myeloid": "0.127",
-      "mean_MHC1_far_Myeloid": "0.1462"
+      "n_tumor50": 62537,
+      "pct_tumor_within_50um_CAF": 33.2,
+      "pct_tumor_within_50um_Myeloid": 37.68,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.0148,
+      "mean_TAM_SPP1_C1QA_near50_CAF": 0.0389,
+      "mean_MHC1_near50_Myeloid": 0.0826,
+      "mean_MHC1_far_Myeloid": 0.1126
     },
     {
       "sample_id": "GSM9556003_033_pre",
       "patient_id": "P033",
       "timepoint": "Pre",
-      "n_tumor50": "3648",
-      "pct_tumor_within_50um_CAF": "48.57",
-      "pct_tumor_within_50um_Myeloid": "53.87",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.0282",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.0168",
-      "mean_MHC1_near50_Myeloid": "0.0717",
-      "mean_MHC1_far_Myeloid": "0.0534"
+      "n_tumor50": 6631,
+      "pct_tumor_within_50um_CAF": 26.62,
+      "pct_tumor_within_50um_Myeloid": 49.13,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.02,
+      "mean_TAM_SPP1_C1QA_near50_CAF": 0.015,
+      "mean_MHC1_near50_Myeloid": 0.0633,
+      "mean_MHC1_far_Myeloid": 0.0535
     },
     {
       "sample_id": "GSM9556004_033_post",
       "patient_id": "P033",
       "timepoint": "Post",
-      "n_tumor50": "1476",
-      "pct_tumor_within_50um_CAF": "47.09",
-      "pct_tumor_within_50um_Myeloid": "63.75",
-      "mean_TAM_SPP1_C1QA_in_tumor50": "-0.3064",
-      "mean_TAM_SPP1_C1QA_near50_CAF": "-0.2936",
-      "mean_MHC1_near50_Myeloid": "0.1394",
-      "mean_MHC1_far_Myeloid": "0.0762"
+      "n_tumor50": 2063,
+      "pct_tumor_within_50um_CAF": 58.41,
+      "pct_tumor_within_50um_Myeloid": 54.58,
+      "mean_TAM_SPP1_C1QA_in_tumor50": -0.2834,
+      "mean_TAM_SPP1_C1QA_near50_CAF": -0.2765,
+      "mean_MHC1_near50_Myeloid": 0.1329,
+      "mean_MHC1_far_Myeloid": 0.0601
     }
   ],
   "spatial_misty": [
     {
       "target": "EWS_Repressed_Mesenchymal",
-      "n_pairs": "5",
-      "med_gain_jux_Pre": "0.00402",
-      "med_gain_jux_Post": "0.0238",
-      "n_jux_up": "4",
-      "med_gain_par_Pre": "0.00025",
-      "med_gain_par_Post": "0.00011",
-      "n_par_up": "3",
-      "med_beta_juxCAF_Pre": "0.0499",
-      "med_beta_juxCAF_Post": "0.1191",
-      "med_beta_juxTAM_Pre": "0.0028",
-      "med_beta_juxTAM_Post": "-0.0035"
+      "n_pairs": 5,
+      "med_gain_jux_Pre": 0.01662,
+      "med_gain_jux_Post": 0.02873,
+      "n_jux_up": 4,
+      "med_gain_par_Pre": 0.00115,
+      "med_gain_par_Post": 0.00255,
+      "n_par_up": 4,
+      "med_beta_juxCAF_Pre": 0.1194,
+      "med_beta_juxCAF_Post": 0.2009,
+      "med_beta_juxTAM_Pre": 0.0161,
+      "med_beta_juxTAM_Post": -0.0095
     },
     {
       "target": "MHC1_FFPE_score",
-      "n_pairs": "5",
-      "med_gain_jux_Pre": "-0.00064",
-      "med_gain_jux_Post": "0.00167",
-      "n_jux_up": "3",
-      "med_gain_par_Pre": "-0.00097",
-      "med_gain_par_Post": "-0.00094",
-      "n_par_up": "3",
-      "med_beta_juxCAF_Pre": "0.0014",
-      "med_beta_juxCAF_Post": "0.0241",
-      "med_beta_juxTAM_Pre": "0.0208",
-      "med_beta_juxTAM_Post": "-0.0567"
+      "n_pairs": 5,
+      "med_gain_jux_Pre": 0.00089,
+      "med_gain_jux_Post": 0.00026,
+      "n_jux_up": 2,
+      "med_gain_par_Pre": -0.00024,
+      "med_gain_par_Post": -0.0002,
+      "n_par_up": 3,
+      "med_beta_juxCAF_Pre": 0.0048,
+      "med_beta_juxCAF_Post": 0.0013,
+      "med_beta_juxTAM_Pre": 0.0096,
+      "med_beta_juxTAM_Post": -0.034
     },
     {
       "target": "SetA_PD_Suppression",
-      "n_pairs": "5",
-      "med_gain_jux_Pre": "0.01316",
-      "med_gain_jux_Post": "0.0084",
-      "n_jux_up": "3",
-      "med_gain_par_Pre": "1e-04",
-      "med_gain_par_Post": "-0.00056",
-      "n_par_up": "4",
-      "med_beta_juxCAF_Pre": "-0.0259",
-      "med_beta_juxCAF_Post": "-0.0249",
-      "med_beta_juxTAM_Pre": "-0.1004",
-      "med_beta_juxTAM_Post": "-0.038"
+      "n_pairs": 5,
+      "med_gain_jux_Pre": 0.00855,
+      "med_gain_jux_Post": 0.00417,
+      "n_jux_up": 3,
+      "med_gain_par_Pre": -0.00024,
+      "med_gain_par_Post": 0.00076,
+      "n_par_up": 3,
+      "med_beta_juxCAF_Pre": -0.0207,
+      "med_beta_juxCAF_Post": -0.0144,
+      "med_beta_juxTAM_Pre": -0.0458,
+      "med_beta_juxTAM_Post": -0.0672
     },
     {
       "target": "SetB_Persister_Readout",
-      "n_pairs": "5",
-      "med_gain_jux_Pre": "0.00768",
-      "med_gain_jux_Post": "0.01245",
-      "n_jux_up": "4",
-      "med_gain_par_Pre": "0.00053",
-      "med_gain_par_Post": "-0.00016",
-      "n_par_up": "2",
-      "med_beta_juxCAF_Pre": "-0.0101",
-      "med_beta_juxCAF_Post": "-0.0521",
-      "med_beta_juxTAM_Pre": "-0.0381",
-      "med_beta_juxTAM_Post": "-0.0849"
+      "n_pairs": 5,
+      "med_gain_jux_Pre": 0.00437,
+      "med_gain_jux_Post": 0.00868,
+      "n_jux_up": 3,
+      "med_gain_par_Pre": 0.00069,
+      "med_gain_par_Post": 0.00098,
+      "n_par_up": 4,
+      "med_beta_juxCAF_Pre": -0.0151,
+      "med_beta_juxCAF_Post": -0.031,
+      "med_beta_juxTAM_Pre": -0.0229,
+      "med_beta_juxTAM_Post": -0.064
     },
     {
       "target": "expr_SLFN11",
-      "n_pairs": "5",
-      "med_gain_jux_Pre": "-0.00055",
-      "med_gain_jux_Post": "0.00247",
-      "n_jux_up": "5",
-      "med_gain_par_Pre": "-2e-04",
-      "med_gain_par_Post": "-8e-04",
-      "n_par_up": "2",
-      "med_beta_juxCAF_Pre": "-0.0144",
-      "med_beta_juxCAF_Post": "-0.0193",
-      "med_beta_juxTAM_Pre": "-0.0359",
-      "med_beta_juxTAM_Post": "-0.0642"
+      "n_pairs": 5,
+      "med_gain_jux_Pre": 0.00181,
+      "med_gain_jux_Post": 0.0018,
+      "n_jux_up": 3,
+      "med_gain_par_Pre": -4e-05,
+      "med_gain_par_Post": -0.00031,
+      "n_par_up": 1,
+      "med_beta_juxCAF_Pre": -0.0171,
+      "med_beta_juxCAF_Post": -0.0284,
+      "med_beta_juxTAM_Pre": -0.0127,
+      "med_beta_juxTAM_Post": -0.05
     }
   ],
   "tcells": [
     {
-      "cohort": "GSE243347",
-      "sample_id": "ES-016-biopsy",
-      "n_T_cells": "11",
-      "pct_CD8A_pos": "45.5",
-      "pct_PDCD1_pos": "0",
-      "pct_FOXP3_Treg": "0",
-      "mean_Cytotoxic": "0.253",
-      "mean_Exhaustion": "0",
-      "mean_Tpex": "0.6435",
-      "mean_Naive_CM": "1.0577",
-      "mean_TRM": "0",
-      "mean_IFN_T": "0.1003",
-      "pct_dom_Cytotoxic": "27.3",
-      "pct_dom_Exhausted": "0",
-      "pct_dom_Tpex": "0",
-      "pct_dom_Treg": "0",
-      "tumor_med_MHC1_FFPE": "0.054",
-      "tumor_mean_SLFN11": "0.752"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-024",
-      "n_T_cells": "209",
-      "pct_CD8A_pos": "26.3",
-      "pct_PDCD1_pos": "12.4",
-      "pct_FOXP3_Treg": "4.8",
-      "mean_Cytotoxic": "0.4364",
-      "mean_Exhaustion": "0.1257",
-      "mean_Tpex": "0.6829",
-      "mean_Naive_CM": "0.6691",
-      "mean_TRM": "0.5683",
-      "mean_IFN_T": "0.184",
-      "pct_dom_Cytotoxic": "18.7",
-      "pct_dom_Exhausted": "8.6",
-      "pct_dom_Tpex": "20.6",
-      "pct_dom_Treg": "6.2",
-      "tumor_med_MHC1_FFPE": "0.2109",
-      "tumor_mean_SLFN11": "0.1556"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-025",
-      "n_T_cells": "89",
-      "pct_CD8A_pos": "22.5",
-      "pct_PDCD1_pos": "4.5",
-      "pct_FOXP3_Treg": "14.6",
-      "mean_Cytotoxic": "0.3306",
-      "mean_Exhaustion": "0.1956",
-      "mean_Tpex": "0.5864",
-      "mean_Naive_CM": "0.5804",
-      "mean_TRM": "0.508",
-      "mean_IFN_T": "0.4391",
-      "pct_dom_Cytotoxic": "15.7",
-      "pct_dom_Exhausted": "13.5",
-      "pct_dom_Tpex": "14.6",
-      "pct_dom_Treg": "18",
-      "tumor_med_MHC1_FFPE": "0.1855",
-      "tumor_mean_SLFN11": "1.0184"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-026",
-      "n_T_cells": "32",
-      "pct_CD8A_pos": "25",
-      "pct_PDCD1_pos": "31.2",
-      "pct_FOXP3_Treg": "6.2",
-      "mean_Cytotoxic": "0.4177",
-      "mean_Exhaustion": "0.13",
-      "mean_Tpex": "0.7912",
-      "mean_Naive_CM": "0.6902",
-      "mean_TRM": "1.0237",
-      "mean_IFN_T": "0.1238",
-      "pct_dom_Cytotoxic": "6.2",
-      "pct_dom_Exhausted": "6.2",
-      "pct_dom_Tpex": "18.8",
-      "pct_dom_Treg": "6.2",
-      "tumor_med_MHC1_FFPE": "0.3995",
-      "tumor_mean_SLFN11": "0.7393"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-027",
-      "n_T_cells": "36",
-      "pct_CD8A_pos": "44.4",
-      "pct_PDCD1_pos": "16.7",
-      "pct_FOXP3_Treg": "0",
-      "mean_Cytotoxic": "0.7819",
-      "mean_Exhaustion": "0.0881",
-      "mean_Tpex": "0.7884",
-      "mean_Naive_CM": "1.0383",
-      "mean_TRM": "0.5251",
-      "mean_IFN_T": "0.325",
-      "pct_dom_Cytotoxic": "38.9",
-      "pct_dom_Exhausted": "2.8",
-      "pct_dom_Tpex": "5.6",
-      "pct_dom_Treg": "0",
-      "tumor_med_MHC1_FFPE": "0.1809",
-      "tumor_mean_SLFN11": "0.5146"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-030",
-      "n_T_cells": "67",
-      "pct_CD8A_pos": "23.9",
-      "pct_PDCD1_pos": "16.4",
-      "pct_FOXP3_Treg": "38.8",
-      "mean_Cytotoxic": "0.4005",
-      "mean_Exhaustion": "0.3854",
-      "mean_Tpex": "0.5397",
-      "mean_Naive_CM": "0.5953",
-      "mean_TRM": "0.5765",
-      "mean_IFN_T": "0.2157",
-      "pct_dom_Cytotoxic": "13.4",
-      "pct_dom_Exhausted": "16.4",
-      "pct_dom_Tpex": "14.9",
-      "pct_dom_Treg": "26.9",
-      "tumor_med_MHC1_FFPE": "0.0773",
-      "tumor_mean_SLFN11": "1.271"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-039",
-      "n_T_cells": "13",
-      "pct_CD8A_pos": "38.5",
-      "pct_PDCD1_pos": "0",
-      "pct_FOXP3_Treg": "0",
-      "mean_Cytotoxic": "0.2293",
-      "mean_Exhaustion": "0",
-      "mean_Tpex": "0.5338",
-      "mean_Naive_CM": "0.7986",
-      "mean_TRM": "0.1487",
-      "mean_IFN_T": "0.4628",
-      "pct_dom_Cytotoxic": "23.1",
-      "pct_dom_Exhausted": "0",
-      "pct_dom_Tpex": "7.7",
-      "pct_dom_Treg": "15.4",
-      "tumor_med_MHC1_FFPE": "0.0478",
-      "tumor_mean_SLFN11": "1.0881"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-042-L1",
-      "n_T_cells": "35",
-      "pct_CD8A_pos": "20",
-      "pct_PDCD1_pos": "8.6",
-      "pct_FOXP3_Treg": "2.9",
-      "mean_Cytotoxic": "0.48",
-      "mean_Exhaustion": "0.1179",
-      "mean_Tpex": "0.4658",
-      "mean_Naive_CM": "0.5176",
-      "mean_TRM": "0.4902",
-      "mean_IFN_T": "0.2671",
-      "pct_dom_Cytotoxic": "25.7",
-      "pct_dom_Exhausted": "2.9",
-      "pct_dom_Tpex": "8.6",
-      "pct_dom_Treg": "14.3",
-      "tumor_med_MHC1_FFPE": "0.2672",
-      "tumor_mean_SLFN11": "0.7991"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-042-L2",
-      "n_T_cells": "54",
-      "pct_CD8A_pos": "27.8",
-      "pct_PDCD1_pos": "7.4",
-      "pct_FOXP3_Treg": "3.7",
-      "mean_Cytotoxic": "0.4423",
-      "mean_Exhaustion": "0.1015",
-      "mean_Tpex": "0.5071",
-      "mean_Naive_CM": "0.6237",
-      "mean_TRM": "0.3405",
-      "mean_IFN_T": "0.2974",
-      "pct_dom_Cytotoxic": "27.8",
-      "pct_dom_Exhausted": "13",
-      "pct_dom_Tpex": "9.3",
-      "pct_dom_Treg": "13",
-      "tumor_med_MHC1_FFPE": "0.2339",
-      "tumor_mean_SLFN11": "1.0869"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-049",
-      "n_T_cells": "48",
-      "pct_CD8A_pos": "37.5",
-      "pct_PDCD1_pos": "0",
-      "pct_FOXP3_Treg": "4.2",
-      "mean_Cytotoxic": "0.5367",
-      "mean_Exhaustion": "0.1017",
-      "mean_Tpex": "0.6371",
-      "mean_Naive_CM": "0.6676",
-      "mean_TRM": "0.5965",
-      "mean_IFN_T": "0.2172",
-      "pct_dom_Cytotoxic": "27.1",
-      "pct_dom_Exhausted": "2.1",
-      "pct_dom_Tpex": "14.6",
-      "pct_dom_Treg": "12.5",
-      "tumor_med_MHC1_FFPE": "0.2716",
-      "tumor_mean_SLFN11": "0.6839"
-    },
-    {
-      "cohort": "GSE243347",
-      "sample_id": "ES-162",
-      "n_T_cells": "36",
-      "pct_CD8A_pos": "25",
-      "pct_PDCD1_pos": "11.1",
-      "pct_FOXP3_Treg": "13.9",
-      "mean_Cytotoxic": "0.3944",
-      "mean_Exhaustion": "0.1687",
-      "mean_Tpex": "0.5639",
-      "mean_Naive_CM": "0.645",
-      "mean_TRM": "0.4628",
-      "mean_IFN_T": "0.2062",
-      "pct_dom_Cytotoxic": "16.7",
-      "pct_dom_Exhausted": "22.2",
-      "pct_dom_Tpex": "19.4",
-      "pct_dom_Treg": "5.6",
-      "tumor_med_MHC1_FFPE": "0.0851",
-      "tumor_mean_SLFN11": "1.2822"
-    },
-    {
-      "cohort": "PRJNA1054289",
-      "sample_id": "GSM7980897",
-      "n_T_cells": "737",
-      "pct_CD8A_pos": "35.8",
-      "pct_PDCD1_pos": "9.6",
-      "pct_FOXP3_Treg": "10.2",
-      "mean_Cytotoxic": "0.4348",
-      "mean_Exhaustion": "0.3551",
-      "mean_Tpex": "0.5047",
-      "mean_Naive_CM": "0.4999",
-      "mean_TRM": "0.5463",
-      "mean_IFN_T": "0.2579",
-      "pct_dom_Cytotoxic": "17.6",
-      "pct_dom_Exhausted": "11.1",
-      "pct_dom_Tpex": "21",
-      "pct_dom_Treg": "11.9",
-      "tumor_med_MHC1_FFPE": "0.2025",
-      "tumor_mean_SLFN11": "0.033"
-    },
-    {
       "cohort": "PRJNA1088440",
       "sample_id": "GSM8148860",
-      "n_T_cells": "110",
-      "pct_CD8A_pos": "37.3",
-      "pct_PDCD1_pos": "9.1",
-      "pct_FOXP3_Treg": "9.1",
-      "mean_Cytotoxic": "0.9262",
-      "mean_Exhaustion": "0.1833",
-      "mean_Tpex": "0.3003",
-      "mean_Naive_CM": "0.2589",
-      "mean_TRM": "0.8015",
-      "mean_IFN_T": "0.5364",
-      "pct_dom_Cytotoxic": "40",
-      "pct_dom_Exhausted": "7.3",
-      "pct_dom_Tpex": "3.6",
-      "pct_dom_Treg": "13.6",
-      "tumor_med_MHC1_FFPE": "0.3034",
-      "tumor_mean_SLFN11": "0.1539"
+      "n_T_cells": 110,
+      "pct_CD8A_pos": 37.3,
+      "pct_PDCD1_pos": 9.1,
+      "pct_FOXP3_Treg": 9.1,
+      "mean_Cytotoxic": 0.9262,
+      "mean_Exhaustion": 0.1833,
+      "mean_Tpex": 0.3003,
+      "mean_Naive_CM": 0.2589,
+      "mean_TRM": 0.8015,
+      "mean_IFN_T": 0.5364,
+      "pct_dom_Cytotoxic": 40.0,
+      "pct_dom_Exhausted": 7.3,
+      "pct_dom_Tpex": 3.6,
+      "pct_dom_Treg": 13.6,
+      "tumor_med_MHC1_FFPE": 0.3034,
+      "tumor_mean_SLFN11": 0.1539
     },
     {
       "cohort": "PRJNA1088440",
       "sample_id": "GSM9079331",
-      "n_T_cells": "296",
-      "pct_CD8A_pos": "30.4",
-      "pct_PDCD1_pos": "13.2",
-      "pct_FOXP3_Treg": "6.4",
-      "mean_Cytotoxic": "0.4188",
-      "mean_Exhaustion": "0.2501",
-      "mean_Tpex": "0.5536",
-      "mean_Naive_CM": "0.5824",
-      "mean_TRM": "0.6586",
-      "mean_IFN_T": "0.3566",
-      "pct_dom_Cytotoxic": "7.8",
-      "pct_dom_Exhausted": "17.6",
-      "pct_dom_Tpex": "25",
-      "pct_dom_Treg": "13.5",
-      "tumor_med_MHC1_FFPE": "0.2269",
-      "tumor_mean_SLFN11": "1.5359"
+      "n_T_cells": 296,
+      "pct_CD8A_pos": 30.4,
+      "pct_PDCD1_pos": 13.2,
+      "pct_FOXP3_Treg": 6.4,
+      "mean_Cytotoxic": 0.4188,
+      "mean_Exhaustion": 0.2501,
+      "mean_Tpex": 0.5536,
+      "mean_Naive_CM": 0.5824,
+      "mean_TRM": 0.6586,
+      "mean_IFN_T": 0.3566,
+      "pct_dom_Cytotoxic": 7.8,
+      "pct_dom_Exhausted": 17.6,
+      "pct_dom_Tpex": 25.0,
+      "pct_dom_Treg": 13.5,
+      "tumor_med_MHC1_FFPE": 0.2269,
+      "tumor_mean_SLFN11": 1.5359
+    },
+    {
+      "cohort": "GSE277083",
+      "sample_id": "061_Primary",
+      "n_T_cells": 284,
+      "pct_CD8A_pos": 26.8,
+      "pct_PDCD1_pos": 7.7,
+      "pct_FOXP3_Treg": 7.7,
+      "mean_Cytotoxic": 0.3599,
+      "mean_Exhaustion": 0.0948,
+      "mean_Tpex": 0.448,
+      "mean_Naive_CM": 0.4797,
+      "mean_TRM": 0.5203,
+      "mean_IFN_T": 0.273,
+      "pct_dom_Cytotoxic": 18.0,
+      "pct_dom_Exhausted": 11.3,
+      "pct_dom_Tpex": 14.4,
+      "pct_dom_Treg": 13.4,
+      "tumor_med_MHC1_FFPE": 0.1896,
+      "tumor_mean_SLFN11": 0.9052
+    },
+    {
+      "cohort": "GSE277083",
+      "sample_id": "066_Primary",
+      "n_T_cells": 16,
+      "pct_CD8A_pos": 25.0,
+      "pct_PDCD1_pos": 6.2,
+      "pct_FOXP3_Treg": 0.0,
+      "mean_Cytotoxic": 0.3097,
+      "mean_Exhaustion": 0.0625,
+      "mean_Tpex": 0.3353,
+      "mean_Naive_CM": 0.3911,
+      "mean_TRM": 0.4724,
+      "mean_IFN_T": 0.2415,
+      "pct_dom_Cytotoxic": 25.0,
+      "pct_dom_Exhausted": 12.5,
+      "pct_dom_Tpex": 0.0,
+      "pct_dom_Treg": 18.8,
+      "tumor_med_MHC1_FFPE": 0.22,
+      "tumor_mean_SLFN11": 0.4859
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-016-biopsy",
+      "n_T_cells": 11,
+      "pct_CD8A_pos": 45.5,
+      "pct_PDCD1_pos": 0.0,
+      "pct_FOXP3_Treg": 0.0,
+      "mean_Cytotoxic": 0.253,
+      "mean_Exhaustion": 0.0,
+      "mean_Tpex": 0.6435,
+      "mean_Naive_CM": 1.0577,
+      "mean_TRM": 0.0,
+      "mean_IFN_T": 0.1003,
+      "pct_dom_Cytotoxic": 27.3,
+      "pct_dom_Exhausted": 0.0,
+      "pct_dom_Tpex": 0.0,
+      "pct_dom_Treg": 0.0,
+      "tumor_med_MHC1_FFPE": 0.0385,
+      "tumor_mean_SLFN11": 0.752
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-024",
+      "n_T_cells": 209,
+      "pct_CD8A_pos": 26.3,
+      "pct_PDCD1_pos": 12.4,
+      "pct_FOXP3_Treg": 4.8,
+      "mean_Cytotoxic": 0.4364,
+      "mean_Exhaustion": 0.1257,
+      "mean_Tpex": 0.6829,
+      "mean_Naive_CM": 0.6691,
+      "mean_TRM": 0.5683,
+      "mean_IFN_T": 0.184,
+      "pct_dom_Cytotoxic": 18.7,
+      "pct_dom_Exhausted": 8.6,
+      "pct_dom_Tpex": 20.6,
+      "pct_dom_Treg": 6.2,
+      "tumor_med_MHC1_FFPE": 0.1601,
+      "tumor_mean_SLFN11": 0.1556
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-025",
+      "n_T_cells": 89,
+      "pct_CD8A_pos": 22.5,
+      "pct_PDCD1_pos": 4.5,
+      "pct_FOXP3_Treg": 14.6,
+      "mean_Cytotoxic": 0.3306,
+      "mean_Exhaustion": 0.1956,
+      "mean_Tpex": 0.5864,
+      "mean_Naive_CM": 0.5804,
+      "mean_TRM": 0.508,
+      "mean_IFN_T": 0.4391,
+      "pct_dom_Cytotoxic": 15.7,
+      "pct_dom_Exhausted": 13.5,
+      "pct_dom_Tpex": 14.6,
+      "pct_dom_Treg": 18.0,
+      "tumor_med_MHC1_FFPE": 0.1832,
+      "tumor_mean_SLFN11": 1.0184
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-026",
+      "n_T_cells": 32,
+      "pct_CD8A_pos": 25.0,
+      "pct_PDCD1_pos": 31.2,
+      "pct_FOXP3_Treg": 6.2,
+      "mean_Cytotoxic": 0.4177,
+      "mean_Exhaustion": 0.13,
+      "mean_Tpex": 0.7912,
+      "mean_Naive_CM": 0.6902,
+      "mean_TRM": 1.0237,
+      "mean_IFN_T": 0.1238,
+      "pct_dom_Cytotoxic": 6.2,
+      "pct_dom_Exhausted": 6.2,
+      "pct_dom_Tpex": 18.8,
+      "pct_dom_Treg": 6.2,
+      "tumor_med_MHC1_FFPE": 0.4048,
+      "tumor_mean_SLFN11": 0.7393
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-027",
+      "n_T_cells": 36,
+      "pct_CD8A_pos": 44.4,
+      "pct_PDCD1_pos": 16.7,
+      "pct_FOXP3_Treg": 0.0,
+      "mean_Cytotoxic": 0.7819,
+      "mean_Exhaustion": 0.0881,
+      "mean_Tpex": 0.7884,
+      "mean_Naive_CM": 1.0383,
+      "mean_TRM": 0.5251,
+      "mean_IFN_T": 0.325,
+      "pct_dom_Cytotoxic": 38.9,
+      "pct_dom_Exhausted": 2.8,
+      "pct_dom_Tpex": 5.6,
+      "pct_dom_Treg": 0.0,
+      "tumor_med_MHC1_FFPE": 0.1897,
+      "tumor_mean_SLFN11": 0.5146
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-030",
+      "n_T_cells": 67,
+      "pct_CD8A_pos": 23.9,
+      "pct_PDCD1_pos": 16.4,
+      "pct_FOXP3_Treg": 38.8,
+      "mean_Cytotoxic": 0.4005,
+      "mean_Exhaustion": 0.3854,
+      "mean_Tpex": 0.5397,
+      "mean_Naive_CM": 0.5953,
+      "mean_TRM": 0.5765,
+      "mean_IFN_T": 0.2157,
+      "pct_dom_Cytotoxic": 13.4,
+      "pct_dom_Exhausted": 16.4,
+      "pct_dom_Tpex": 14.9,
+      "pct_dom_Treg": 26.9,
+      "tumor_med_MHC1_FFPE": 0.0846,
+      "tumor_mean_SLFN11": 1.271
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-039",
+      "n_T_cells": 13,
+      "pct_CD8A_pos": 38.5,
+      "pct_PDCD1_pos": 0.0,
+      "pct_FOXP3_Treg": 0.0,
+      "mean_Cytotoxic": 0.2293,
+      "mean_Exhaustion": 0.0,
+      "mean_Tpex": 0.5338,
+      "mean_Naive_CM": 0.7986,
+      "mean_TRM": 0.1487,
+      "mean_IFN_T": 0.4628,
+      "pct_dom_Cytotoxic": 23.1,
+      "pct_dom_Exhausted": 0.0,
+      "pct_dom_Tpex": 7.7,
+      "pct_dom_Treg": 15.4,
+      "tumor_med_MHC1_FFPE": 0.0604,
+      "tumor_mean_SLFN11": 1.0881
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-042-L1",
+      "n_T_cells": 35,
+      "pct_CD8A_pos": 20.0,
+      "pct_PDCD1_pos": 8.6,
+      "pct_FOXP3_Treg": 2.9,
+      "mean_Cytotoxic": 0.48,
+      "mean_Exhaustion": 0.1179,
+      "mean_Tpex": 0.4658,
+      "mean_Naive_CM": 0.5176,
+      "mean_TRM": 0.4902,
+      "mean_IFN_T": 0.2671,
+      "pct_dom_Cytotoxic": 25.7,
+      "pct_dom_Exhausted": 2.9,
+      "pct_dom_Tpex": 8.6,
+      "pct_dom_Treg": 14.3,
+      "tumor_med_MHC1_FFPE": 0.2746,
+      "tumor_mean_SLFN11": 0.7991
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-042-L2",
+      "n_T_cells": 54,
+      "pct_CD8A_pos": 27.8,
+      "pct_PDCD1_pos": 7.4,
+      "pct_FOXP3_Treg": 3.7,
+      "mean_Cytotoxic": 0.4423,
+      "mean_Exhaustion": 0.1015,
+      "mean_Tpex": 0.5071,
+      "mean_Naive_CM": 0.6237,
+      "mean_TRM": 0.3405,
+      "mean_IFN_T": 0.2974,
+      "pct_dom_Cytotoxic": 27.8,
+      "pct_dom_Exhausted": 13.0,
+      "pct_dom_Tpex": 9.3,
+      "pct_dom_Treg": 13.0,
+      "tumor_med_MHC1_FFPE": 0.2359,
+      "tumor_mean_SLFN11": 1.0869
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-049",
+      "n_T_cells": 48,
+      "pct_CD8A_pos": 37.5,
+      "pct_PDCD1_pos": 0.0,
+      "pct_FOXP3_Treg": 4.2,
+      "mean_Cytotoxic": 0.5367,
+      "mean_Exhaustion": 0.1017,
+      "mean_Tpex": 0.6371,
+      "mean_Naive_CM": 0.6676,
+      "mean_TRM": 0.5965,
+      "mean_IFN_T": 0.2172,
+      "pct_dom_Cytotoxic": 27.1,
+      "pct_dom_Exhausted": 2.1,
+      "pct_dom_Tpex": 14.6,
+      "pct_dom_Treg": 12.5,
+      "tumor_med_MHC1_FFPE": 0.2769,
+      "tumor_mean_SLFN11": 0.6839
+    },
+    {
+      "cohort": "GSE243347",
+      "sample_id": "ES-162",
+      "n_T_cells": 36,
+      "pct_CD8A_pos": 25.0,
+      "pct_PDCD1_pos": 11.1,
+      "pct_FOXP3_Treg": 13.9,
+      "mean_Cytotoxic": 0.3944,
+      "mean_Exhaustion": 0.1687,
+      "mean_Tpex": 0.5639,
+      "mean_Naive_CM": 0.645,
+      "mean_TRM": 0.4628,
+      "mean_IFN_T": 0.2062,
+      "pct_dom_Cytotoxic": 16.7,
+      "pct_dom_Exhausted": 22.2,
+      "pct_dom_Tpex": 19.4,
+      "pct_dom_Treg": 5.6,
+      "tumor_med_MHC1_FFPE": 0.1019,
+      "tumor_mean_SLFN11": 1.2822
     }
   ],
   "biotip_anchors": [
+    {
+      "gene": "DKK2",
+      "occurrences": 12,
+      "n_cohorts": 4,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440,SCPCP000015"
+    },
+    {
+      "gene": "FN1",
+      "occurrences": 12,
+      "n_cohorts": 4,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440,SCPCP000015"
+    },
     {
       "gene": "HMCN1",
       "occurrences": 17,
@@ -2096,16 +1988,76 @@
       "cohorts": "GSE243347,PRJNA1088440,SCPCP000015"
     },
     {
-      "gene": "DKK2",
-      "occurrences": 10,
+      "gene": "NEAT1",
+      "occurrences": 11,
       "n_cohorts": 3,
-      "cohorts": "GSE243347,PRJNA1088440,SCPCP000015"
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
     },
     {
-      "gene": "FN1",
+      "gene": "PRKCB",
+      "occurrences": 10,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,SCPCP000015"
+    },
+    {
+      "gene": "KDSR",
+      "occurrences": 8,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
+    },
+    {
+      "gene": "ATP1A1",
       "occurrences": 7,
       "n_cohorts": 3,
-      "cohorts": "GSE243347,PRJNA1088440,SCPCP000015"
+      "cohorts": "GSE243347,GSE277083,SCPCP000015"
+    },
+    {
+      "gene": "MEG3",
+      "occurrences": 7,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
+    },
+    {
+      "gene": "TIMP1",
+      "occurrences": 7,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
+    },
+    {
+      "gene": "ANXA2",
+      "occurrences": 5,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
+    },
+    {
+      "gene": "FCGRT",
+      "occurrences": 5,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
+    },
+    {
+      "gene": "FRZB",
+      "occurrences": 5,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
+    },
+    {
+      "gene": "HLA-A",
+      "occurrences": 5,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
+    },
+    {
+      "gene": "PPIA",
+      "occurrences": 5,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
+    },
+    {
+      "gene": "ALDH7A1",
+      "occurrences": 4,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
     },
     {
       "gene": "CPEB2",
@@ -2114,94 +2066,22 @@
       "cohorts": "GSE243347,PRJNA1088440,SCPCP000015"
     },
     {
-      "gene": "LSAMP",
-      "occurrences": 11,
-      "n_cohorts": 2,
-      "cohorts": "PRJNA1054289,SCPCP000015"
+      "gene": "GAPDH",
+      "occurrences": 4,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
     },
     {
-      "gene": "PAPPA",
-      "occurrences": 9,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,SCPCP000015"
+      "gene": "LGALS1",
+      "occurrences": 4,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
     },
     {
-      "gene": "PRKCB",
-      "occurrences": 9,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,SCPCP000015"
-    },
-    {
-      "gene": "LDB2",
-      "occurrences": 8,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,SCPCP000015"
-    },
-    {
-      "gene": "LRP1B",
-      "occurrences": 8,
-      "n_cohorts": 2,
-      "cohorts": "PRJNA1088440,SCPCP000015"
-    },
-    {
-      "gene": "ZSWIM6",
-      "occurrences": 8,
-      "n_cohorts": 2,
-      "cohorts": "PRJNA1054289,SCPCP000015"
-    },
-    {
-      "gene": "HOMER1",
-      "occurrences": 7,
-      "n_cohorts": 2,
-      "cohorts": "PRJNA1054289,PRJNA1088440"
-    },
-    {
-      "gene": "NEAT1",
-      "occurrences": 6,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,PRJNA1088440"
-    },
-    {
-      "gene": "ATP1A1",
-      "occurrences": 5,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,SCPCP000015"
-    },
-    {
-      "gene": "EEF1A1",
-      "occurrences": 5,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,PRJNA1088440"
-    },
-    {
-      "gene": "FTH1",
-      "occurrences": 5,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,PRJNA1088440"
-    },
-    {
-      "gene": "JAK1",
-      "occurrences": 5,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,SCPCP000015"
-    },
-    {
-      "gene": "LRRC23",
-      "occurrences": 5,
-      "n_cohorts": 2,
-      "cohorts": "PRJNA1054289,PRJNA1088440"
-    },
-    {
-      "gene": "TIMP1",
-      "occurrences": 5,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,PRJNA1088440"
-    },
-    {
-      "gene": "ZDHHC21",
-      "occurrences": 5,
-      "n_cohorts": 2,
-      "cohorts": "GSE243347,SCPCP000015"
+      "gene": "SCG2",
+      "occurrences": 4,
+      "n_cohorts": 3,
+      "cohorts": "GSE243347,GSE277083,PRJNA1088440"
     }
   ],
   "lr_top": [
@@ -2211,8 +2091,8 @@
       "sender": "Myeloid",
       "receiver": "CAF_true",
       "n_cohorts": 5,
-      "mean_prob": 0.637,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.729,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QA_LRP1",
@@ -2220,8 +2100,8 @@
       "sender": "Myeloid",
       "receiver": "CAF_true",
       "n_cohorts": 5,
-      "mean_prob": 0.593,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.687,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QC_LRP1",
@@ -2229,8 +2109,8 @@
       "sender": "Myeloid",
       "receiver": "CAF_true",
       "n_cohorts": 5,
-      "mean_prob": 0.583,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.699,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QB_LRP1",
@@ -2238,8 +2118,8 @@
       "sender": "Myeloid",
       "receiver": "Myeloid",
       "n_cohorts": 5,
-      "mean_prob": 0.536,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.644,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QA_LRP1",
@@ -2247,8 +2127,8 @@
       "sender": "Myeloid",
       "receiver": "Myeloid",
       "n_cohorts": 5,
-      "mean_prob": 0.497,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.606,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QB_LRP1",
@@ -2256,8 +2136,8 @@
       "sender": "Myeloid",
       "receiver": "Tumor_CAF_like",
       "n_cohorts": 5,
-      "mean_prob": 0.468,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.495,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QA_LRP1",
@@ -2265,8 +2145,8 @@
       "sender": "Myeloid",
       "receiver": "Tumor_CAF_like",
       "n_cohorts": 5,
-      "mean_prob": 0.442,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.47,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QB_LRP1",
@@ -2274,8 +2154,8 @@
       "sender": "Myeloid",
       "receiver": "Ewing_sarcoma_High",
       "n_cohorts": 5,
-      "mean_prob": 0.44,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.492,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QC_LRP1",
@@ -2283,8 +2163,8 @@
       "sender": "Myeloid",
       "receiver": "Tumor_CAF_like",
       "n_cohorts": 5,
-      "mean_prob": 0.436,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.478,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QB_LRP1",
@@ -2292,8 +2172,8 @@
       "sender": "Myeloid",
       "receiver": "Ewing_sarcoma_Low",
       "n_cohorts": 5,
-      "mean_prob": 0.426,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.435,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QA_LRP1",
@@ -2301,8 +2181,8 @@
       "sender": "Myeloid",
       "receiver": "Ewing_sarcoma_High",
       "n_cohorts": 5,
-      "mean_prob": 0.413,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.467,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QC_LRP1",
@@ -2310,8 +2190,8 @@
       "sender": "Myeloid",
       "receiver": "Ewing_sarcoma_High",
       "n_cohorts": 5,
-      "mean_prob": 0.411,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.473,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QA_LRP1",
@@ -2319,8 +2199,8 @@
       "sender": "Myeloid",
       "receiver": "Ewing_sarcoma_Low",
       "n_cohorts": 5,
-      "mean_prob": 0.399,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.409,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "C1QC_LRP1",
@@ -2328,8 +2208,8 @@
       "sender": "Myeloid",
       "receiver": "Ewing_sarcoma_Low",
       "n_cohorts": 5,
-      "mean_prob": 0.396,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.416,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "COL1A1_CD44",
@@ -2337,8 +2217,8 @@
       "sender": "CAF_true",
       "receiver": "Myeloid",
       "n_cohorts": 5,
-      "mean_prob": 0.898,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.923,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "FN1_CD44",
@@ -2346,8 +2226,8 @@
       "sender": "CAF_true",
       "receiver": "Myeloid",
       "n_cohorts": 5,
-      "mean_prob": 0.86,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.885,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "COL1A1_CD44",
@@ -2355,8 +2235,8 @@
       "sender": "CAF_true",
       "receiver": "Tumor_CAF_like",
       "n_cohorts": 5,
-      "mean_prob": 0.846,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.836,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "FN1_CD44",
@@ -2364,8 +2244,8 @@
       "sender": "CAF_true",
       "receiver": "Tumor_CAF_like",
       "n_cohorts": 5,
-      "mean_prob": 0.808,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.78,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "FN1_CD44",
@@ -2373,8 +2253,8 @@
       "sender": "Tumor_CAF_like",
       "receiver": "Tumor_CAF_like",
       "n_cohorts": 5,
-      "mean_prob": 0.701,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.685,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "THBS1_CD47",
@@ -2382,8 +2262,8 @@
       "sender": "CAF_true",
       "receiver": "Ewing_sarcoma_High",
       "n_cohorts": 5,
-      "mean_prob": 0.458,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.339,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "THBS1_CD47",
@@ -2391,44 +2271,44 @@
       "sender": "CAF_true",
       "receiver": "Tumor_CAF_like",
       "n_cohorts": 5,
-      "mean_prob": 0.416,
-      "cohorts": "GSE243347,GSE322640,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "mean_prob": 0.298,
+      "cohorts": "GSE243347,GSE277083,GSE322640,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "JAG1_NOTCH2",
       "pathway": "Notch_Vascular",
       "sender": "Pericyte_vSMC",
       "receiver": "CAF_true",
-      "n_cohorts": 4,
-      "mean_prob": 0.735,
-      "cohorts": "GSE243347,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "n_cohorts": 3,
+      "mean_prob": 0.757,
+      "cohorts": "GSE243347,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "VEGFB_FLT1",
       "pathway": "Angiogenesis",
       "sender": "CAF_true",
       "receiver": "Endothelial",
-      "n_cohorts": 4,
-      "mean_prob": 0.694,
-      "cohorts": "GSE243347,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "n_cohorts": 3,
+      "mean_prob": 0.675,
+      "cohorts": "GSE243347,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "VEGFA_FLT1",
       "pathway": "Angiogenesis",
       "sender": "Ewing_sarcoma_Low",
       "receiver": "Endothelial",
-      "n_cohorts": 4,
-      "mean_prob": 0.66,
-      "cohorts": "GSE243347,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "n_cohorts": 3,
+      "mean_prob": 0.594,
+      "cohorts": "GSE243347,PRJNA1088440,SCPCP000015"
     },
     {
       "axis": "VEGFB_FLT1",
       "pathway": "Angiogenesis",
       "sender": "Pericyte_vSMC",
       "receiver": "Endothelial",
-      "n_cohorts": 4,
-      "mean_prob": 0.66,
-      "cohorts": "GSE243347,PRJNA1054289,PRJNA1088440,SCPCP000015"
+      "n_cohorts": 3,
+      "mean_prob": 0.656,
+      "cohorts": "GSE243347,PRJNA1088440,SCPCP000015"
     }
   ]
 }

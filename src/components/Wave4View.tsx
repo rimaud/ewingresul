@@ -12,7 +12,7 @@ interface Wave4ViewProps {
   ) => void;
 }
 
-const MYELOID_COHORTS = ['PRJNA1054289', 'PRJNA1088440', 'integrated', 'GSE243347', 'SCPCP000015'];
+const MYELOID_COHORTS = ['PRJNA1088440', 'GSE277083', 'GSE243347', 'SCPCP000015'];
 const SUBTYPE_COLORS: Record<string, string> = {
   TAM_C1Q_High: 'var(--vermilion)',
   TAM_SPP1_Profibrotic: 'var(--magenta)',
@@ -34,7 +34,7 @@ const SIG_LABELS: Record<string, string> = {
   Gene_IL1RAP: 'IL1RAP (Alvo Superfície)',
   Gene_STEAP1: 'STEAP1 (Alvo Superfície)',
   Gene_TGFB2: 'TGFB2 (Eixo TGF-β)',
-  Gene_LINGO1: 'LINGO1 (Alvo #1 · 5,73×)',
+  Gene_LINGO1: 'LINGO1 (Alvo #1 · 6,06×)',
   Gene_SLFN11: 'SLFN11 (Quimiossensib.)',
   Sig_BioTIP_CTS_Anchors: 'BioTIP CTS Anchors (7g)',
 };
@@ -51,7 +51,7 @@ export const Wave4View: React.FC<Wave4ViewProps> = ({ wave4, onExportCsv }) => {
   }, [wave4.survival_meta, endpoint]);
 
   const hybridSummaryByCohort = useMemo(() => {
-    const cohorts = ['PRJNA1054289', 'PRJNA1088440', 'integrated', 'GSE243347', 'SCPCP000015', 'GSE322640'];
+    const cohorts = ['PRJNA1088440', 'GSE277083', 'GSE243347', 'SCPCP000015', 'GSE322640'];
     return cohorts.map((c) => {
       const hyb = wave4.hybrid_quadrants.find((r) => r.cohort === c && r.quadrant === 'Fusion_Hybrid');
       const hi = wave4.hybrid_quadrants.find((r) => r.cohort === c && r.quadrant === 'EWS_High');

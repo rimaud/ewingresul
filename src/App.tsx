@@ -70,7 +70,7 @@ const SPREADS: SpreadMeta[] = [
   {
     id: 's10',
     num: '10',
-    shortLabel: 'Plots (87)',
+    shortLabel: 'Plots (72)',
     runningTitle: '10 · Galeria Completa de Plots do Pipeline (Ondas 1–4)',
   },
 ];
@@ -398,8 +398,8 @@ export function App() {
                   Ewing Sarcoma Human Single-Cell &amp; Spatial Atlas
                 </h1>
                 <p className="lede mt-5">
-                  Inventário integrado de <strong>6 grupos humanos</strong> (5 coortes independentes
-                  e 1 objeto integrado scRNA) somando{' '}
+                  Inventário integrado de <strong>5 coortes humanas independentes</strong> (sem bexiga e sem
+                  objeto integrado desde a correção de 09–10/12/2026) somando{' '}
                   <strong className="num">{formatNumberPt(dataset.kpis.totalCellsBins)}</strong>{' '}
                   células e bins únicos, alvos de superfície single/bivalente em{' '}
                   <strong className="num">{dataset.kpis.evaluatedTumorsSurface}</strong> tumores,
@@ -450,7 +450,7 @@ export function App() {
               <div className="page-right">
                 <div className="flex items-baseline justify-between mb-2">
                   <div className="kicker mb-0">
-                    MATRIZ PROPORCIONAL · 1 QUADRADO ≈ 1% DOS 283.163 CÉLULAS/BINS ÚNICOS
+                    MATRIZ PROPORCIONAL · 1 QUADRADO ≈ 1% DOS 280.700 CÉLULAS/BINS ÚNICOS
                   </div>
                   <span className="mono-meta">5 coortes indep.</span>
                 </div>
@@ -475,7 +475,7 @@ export function App() {
                         viewBox="0 0 320 198"
                         className="w-full h-auto block"
                         role="img"
-                        aria-label="Matriz proporcional de 100 quadrados mostrando a participação de cada uma das 5 coortes humanas independentes nos 283.163 células e bins únicos"
+                        aria-label="Matriz proporcional de 100 quadrados mostrando a participação de cada uma das 5 coortes humanas independentes nos 280.700 células e bins únicos"
                       >
                         {matrixData.cells.map((cell, idx) => {
                           const col = idx % 10;
@@ -583,7 +583,7 @@ export function App() {
                         (extendedData?.meta.wave4_artifacts ?? 58)
                     )}
                   </span>
-                  <span className="kpi-cap">Artefatos Ondas 2–4 + {extendedData?.meta.total_plots ?? 87} plots HD</span>
+                  <span className="kpi-cap">Artefatos Ondas 2–4 + {extendedData?.meta.total_plots ?? 72} plots HD</span>
                   <span className="kpi-delta">Visium HD · BioTIP · Booleana · MSC · BULK OS · Híbridas</span>
                 </div>
               </div>
@@ -639,7 +639,7 @@ export function App() {
           <Wave4View wave4={extendedData.wave4} onExportCsv={exportRowsToCsv} />
         )}
 
-        {/* SPREAD 10 — Galeria Completa de Plots do Pipeline (87 figuras HD) */}
+        {/* SPREAD 10 — Galeria Completa de Plots do Pipeline (72 figuras HD) */}
         {extendedData && <PlotsGalleryView plots={extendedData.plots_catalog} />}
       </main>
 
@@ -654,7 +654,7 @@ export function App() {
             </div>
             <div className="mono-meta mt-1">
               Dados exclusivos do pipeline unificado <code>Singlecell</code> · Ondas 1, 2, 3 e 4
-              concluídas · {extendedData?.meta.total_plots ?? 87} figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
+              concluídas · {extendedData?.meta.total_plots ?? 72} figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
             </div>
           </div>
 

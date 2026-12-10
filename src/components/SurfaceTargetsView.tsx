@@ -18,9 +18,9 @@ interface SurfaceTargetsViewProps {
 }
 
 const COVERAGE_COHORT_OPTIONS = [
-  { id: 'medGt0', label: 'Mediana 32 tumores (>0)' },
-  { id: 'medGt05', label: 'Mediana 32 tumores (>0,5)' },
-  { id: 'PRJNA1054289', label: 'PRJNA1054289 (resgate IL1RAP)' },
+  { id: 'medGt0', label: 'Mediana 38 tumores (>0)' },
+  { id: 'medGt05', label: 'Mediana 38 tumores (>0,5)' },
+  { id: 'GSE277083', label: 'GSE277083 (Goodspeed 2025)' },
   { id: 'PRJNA1088440', label: 'PRJNA1088440' },
   { id: 'GSE243347', label: 'GSE243347' },
   { id: 'SCPCP000015', label: 'SCPCP000015' },
@@ -124,7 +124,7 @@ export const SurfaceTargetsView: React.FC<SurfaceTargetsViewProps> = ({
         'med_gt0',
         'med_gt05',
         'min_gt0',
-        'PRJNA1054289',
+        'GSE277083',
         'PRJNA1088440',
         'GSE243347',
         'SCPCP000015',
@@ -137,7 +137,7 @@ export const SurfaceTargetsView: React.FC<SurfaceTargetsViewProps> = ({
         r.medGt0,
         r.medGt05,
         r.minGt0,
-        r.byCohort.PRJNA1054289 ?? null,
+        r.byCohort.GSE277083 ?? null,
         r.byCohort.PRJNA1088440 ?? null,
         r.byCohort.GSE243347 ?? null,
         r.byCohort.SCPCP000015 ?? null,
@@ -377,7 +377,7 @@ export const SurfaceTargetsView: React.FC<SurfaceTargetsViewProps> = ({
             <div className="fig-caption">
               <div className="fig-meta">
                 <p className="fig-text">
-                  Verde: LINGO1 (5,73×) e STEAP1 (4,08×) · Âmbar: IL1RAP (1,91×) · Vermelho: ENPP1 (0,89×), NT5E (0,61×), CD44 (0,57×), FGFR1 (0,42×), CD276 (0,22×).
+                  Verde: LINGO1 (6,06×) · Âmbar: IL1RAP (2,60×), STEAP1 (1,95×) e ENPP1 (1,45×) · Vermelho: FGFR1 (0,54×), CD44 (0,34×), NT5E (0,29×), CD276 (0,22×). STEAP1 caiu de 4,08× porque os CAFs de matriz do GSE277083 expressam STEAP1 em 68% (a conferir: RNA ambiente).
                 </p>
               </div>
               <button type="button" onClick={handleExportWindow} className="fig-table-btn">
@@ -390,27 +390,22 @@ export const SurfaceTargetsView: React.FC<SurfaceTargetsViewProps> = ({
           {/* Right Page: Single vs Bivalent Coverage Comparator */}
           <div className="page-right space-y-5">
             <div>
-              <div className="mono-meta">FIGURA 3.2 · 32 TUMORES HUMANOS (36 COMBINAÇÕES)</div>
+              <div className="mono-meta">FIGURA 3.2 · 38 TUMORES HUMANOS (36 COMBINAÇÕES)</div>
               <h3 className="h3-sub mt-0.5">Comparador Single vs Bivalente por Coorte</h3>
             </div>
 
             {/* Verified Rescue Highlight Box */}
             <div className="folio-box--ink text-sm space-y-1">
               <div className="mono-meta" style={{ color: 'var(--sem-amber-ink)' }}>
-                RESGATE BIVALENTE EM PRJNA1054289
+                MELHOR PAR BIVALENTE NAS 5 COORTES
               </div>
               <p className="text-[var(--ink)]">
-                Em <span className="font-mono font-semibold">PRJNA1054289</span>, o alvo único{' '}
-                <span className="font-mono font-semibold" style={{ color: 'var(--sem-red-ink)' }}>
-                  LINGO1 = 0,0%
-                </span>{' '}
-                é resgatado por{' '}
-                <span className="font-mono font-semibold" style={{ color: 'var(--sem-amber-ink)' }}>
-                  IL1RAP = 40,2%
-                </span>
-                , tornando <span className="font-mono font-semibold">LINGO1 + IL1RAP</span> o par de
-                maior mediana global (<span className="font-mono">54,7%</span> em 32 tumores; mínimo{' '}
-                <span className="font-mono">8,0%</span>).
+                <span className="font-mono font-semibold">LINGO1 + STEAP1</span> é o par de maior mediana global 
+                (<span className="font-mono">53,8%</span> em 38 tumores, célula com &gt;0,5), com 
+                <span className="font-mono">84,1%</span> no GSE277083 e 
+                <span className="font-mono">87,2%</span> no PRJNA1088440; a cobertura cai no snRNA 
+                (<span className="font-mono">SCPCP000015 = 19,0%</span>) e no Visium 
+                (<span className="font-mono">GSE322640 = 28,4%</span>).
               </p>
             </div>
 
@@ -512,7 +507,7 @@ export const SurfaceTargetsView: React.FC<SurfaceTargetsViewProps> = ({
                             </span>
                           </span>
                         </td>
-                        <td className="is-num">{formatNumberPt(row.byCohort.PRJNA1054289, 1)}</td>
+                        <td className="is-num">{formatNumberPt(row.byCohort.GSE277083, 1)}</td>
                         <td className="is-num">{formatNumberPt(row.byCohort.PRJNA1088440, 1)}</td>
                         <td className="is-num">{formatNumberPt(row.byCohort.GSE243347, 1)}</td>
                       </tr>

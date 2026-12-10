@@ -9,9 +9,8 @@ interface PlotsGalleryViewProps {
 const COHORT_TABS = [
   'ALL',
   'Cross-Cohort',
-  'PRJNA1054289',
   'PRJNA1088440',
-  'integrated',
+  'GSE277083',
   'GSE243347',
   'SCPCP000015',
   'GSE322640',

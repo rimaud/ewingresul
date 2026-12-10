@@ -120,7 +120,7 @@ export const ProgenyView: React.FC<ProgenyViewProps> = ({
                 >
                   {cohortOptions.map((c) => (
                     <option key={c} value={c}>
-                      {c === 'ALL' ? 'ALL (Média 6 grupos)' : c}
+                      {c === 'ALL' ? 'ALL (Média 5 coortes)' : c}
                     </option>
                   ))}
                 </select>

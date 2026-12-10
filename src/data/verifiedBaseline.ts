@@ -3,7 +3,6 @@ import type { AtlasDataset, DatasetKey } from '../types/atlas';
 export const COHORT_MODALITIES = [
   'scRNA_10x_3p',
   'scRNA_10x_5p',
-  'scRNA_integrated',
   'scRNA_CELseq2',
   'snRNA_10x',
   'Visium_HD_8um',
@@ -25,12 +24,12 @@ export const EMPTY_LOADED_SECTIONS: Record<DatasetKey, boolean> = {
 export function createEmptyAtlasDataset(): AtlasDataset {
   return {
     kpis: {
-      humanGroups: 6,
+      humanGroups: 5,
       independentCohorts: 5,
-      totalCellsBins: 283163,
-      evaluatedTumorsSurface: 32,
-      wave2Artifacts: 58,
-      updated: '2026-12-07',
+      totalCellsBins: 280700,
+      evaluatedTumorsSurface: 38,
+      wave2Artifacts: 50,
+      updated: '2026-12-10',
     },
     cohorts: [],
     therapeutic_window: [],

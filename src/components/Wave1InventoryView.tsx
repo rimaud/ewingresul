@@ -90,8 +90,8 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
               </button>
             </div>
             <p className="body-single max-w-4xl">
-              Consolidação completa das auditorias anti-artefato da Onda 1, do papel exato da
-              integração <code>integrated</code> e da metodologia de construção dos eixos tumorais e
+              Consolidação completa das auditorias anti-artefato da Onda 1, da correção de
+              09–10/12/2026 (bexiga e <code>integrated</code> fora do pipeline) e da metodologia de construção dos eixos tumorais e
               espaciais (marcadores, fórmulas e métricas).
             </p>
 
@@ -101,17 +101,16 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
                 className="p-4 space-y-2"
                 style={{ background: 'var(--paper-raised)', border: '1px solid var(--rule)' }}
               >
-                <div className="kicker">PAPEL DA INTEGRAÇÃO (ÚNICA ATIVA: integrated)</div>
+                <div className="kicker">SEM INTEGRAÇÃO ATIVA (DESDE 09/12/2026)</div>
                 <p className="text-xs leading-relaxed" style={{ color: 'var(--ink)' }}>
                   Cada estudo humano roda <strong>separadamente</strong> em <code>result/seurat/&lt;G&gt;/</code>.
-                  A única integração ativa (<code>enabled: true</code>) é <strong><code>integrated</code> (Nível 1, mesma modalidade)</strong>:
-                  junta <strong>apenas</strong> <code>PRJNA1054289</code> (10x 3&prime;) + <code>PRJNA1088440</code> (10x 5&prime;) ={' '}
-                  <strong>16.163 células</strong> via <strong>RPCA por estudo</strong> (sem genes Ig/TCR nos HVGs).
+                  O <code>integrated</code> (<code>PRJNA1054289</code> + <code>PRJNA1088440</code>, RPCA) foi <strong>desligado em 09/12/2026</strong>
+                  porque incluía a lesão da bexiga, que não tem <code>EWSR1::FLI1</code>.
                 </p>
                 <ul className="text-xs space-y-1 list-disc pl-4" style={{ color: 'var(--ink-2)' }}>
-                  <li><strong>(a)</strong> Aumentar poder estatístico em 10x scRNA (L-R, PROGENy, células T).</li>
-                  <li><strong>(b)</strong> Fornecer a <strong>referência unificada de 14 tipos celulares</strong> (classe única <code>Tumor</code>, 0 células vazadas de <code>GSM7980899</code>) usada no <code>RCTD</code> espacial do <code>GSE322640</code>.</li>
-                  <li><code>GSE243347</code>, <code>SCPCP000015</code> e <code>GSE322640</code> <strong>não</strong> são integrados em matriz conjunta (separação validada pelo <code>edgeR</code> abaixo).</li>
+                  <li><strong>Referência do RCTD:</strong> <code>reference_10x_clean.rds</code> = <code>PRJNA1088440</code> + <code>GSE277083</code> juntados sem integração (10.048 células, 12 classes, sem bexiga e sem <code>Uncertain</code>).</li>
+                  <li><strong>Coorte nova:</strong> <code>GSE277083</code> (Goodspeed 2025, 7 tumores primários) entrou no lugar da bexiga; <code>GSM7980899</code> ficou só como controle negativo suplementar.</li>
+                  <li><code>GSE243347</code>, <code>SCPCP000015</code> e <code>GSE322640</code> seguem sem integração em matriz conjunta (separação validada pelo <code>edgeR</code> abaixo).</li>
                 </ul>
               </div>
 
@@ -154,11 +153,11 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
                     Validação Clonal Numbat (10d) — Probabilidade CNV (p_cnv)
                   </h3>
                   <p className="mono-meta">
-                    Dupla referência (TME intratumoral vs 4.455 células não malignas GSM7980899)
+                    Referência TME intratumoral (GSM7980897 saiu com a bexiga)
                   </p>
                 </div>
                 <div className="seg-group" role="group" aria-label="Amostra Numbat">
-                  {['GSM8148860', 'GSM9079331', 'GSM7980897'].map((s) => (
+                  {['GSM8148860', 'GSM9079331'].map((s) => (
                     <button
                       key={s}
                       type="button"
@@ -287,7 +286,7 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
                     className="folio-select"
                     aria-label="Coorte 08_ews_axis"
                   >
-                    {['GSE243347', 'SCPCP000015', 'PRJNA1054289', 'PRJNA1088440', 'integrated'].map(
+                    {['GSE243347', 'SCPCP000015', 'PRJNA1088440', 'GSE277083'].map(
                       (c) => (
                         <option key={c} value={c}>
                           {c}
@@ -493,7 +492,7 @@ export const Wave1InventoryView: React.FC<Wave1InventoryViewProps> = ({ wave1, o
                     className="folio-select"
                     aria-label="Coorte inferCNV"
                   >
-                    {['GSE243347', 'SCPCP000015', 'PRJNA1054289', 'PRJNA1088440', 'integrated'].map(
+                    {['GSE243347', 'SCPCP000015', 'PRJNA1088440', 'GSE277083'].map(
                       (c) => (
                         <option key={c} value={c}>
                           {c}

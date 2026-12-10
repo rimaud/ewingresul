@@ -35,7 +35,7 @@ export const ImmunoBioTipView: React.FC<ImmunoBioTipViewProps> = ({
 }) => {
   const [tCohort, setTCohort] = useState<string>('ALL');
   const [tMetric, setTMetric] = useState<(typeof TCELL_METRICS)[number]['key']>('Tpex');
-  const [lrSupport, setLrSupport] = useState<'ALL' | '5' | '4'>('ALL');
+  const [lrSupport, setLrSupport] = useState<'ALL' | '5' | '3'>('ALL');
   const [lrPathway, setLrPathway] = useState<string>('ALL');
   const [biotipCohortFilter, setBiotipCohortFilter] = useState<'ALL' | '3' | '2'>('ALL');
   const [search, setSearch] = useState('');
@@ -62,7 +62,7 @@ export const ImmunoBioTipView: React.FC<ImmunoBioTipViewProps> = ({
     const q = search.trim().toLowerCase();
     return lrAxes.filter((r) => {
       if (lrSupport === '5' && r.cohortsCount !== 5) return false;
-      if (lrSupport === '4' && r.cohortsCount !== 4) return false;
+      if (lrSupport === '3' && r.cohortsCount !== 3) return false;
       if (lrPathway !== 'ALL' && r.pathway !== lrPathway) return false;
       if (!q) return true;
       return (
@@ -319,12 +319,12 @@ export const ImmunoBioTipView: React.FC<ImmunoBioTipViewProps> = ({
             </div>
           </div>
 
-          {/* Bottom Left Page: Reproducible L-R Axes (5/5 & 4/5) */}
+          {/* Bottom Left Page: Reproducible L-R Axes (5/5 & 3/5) */}
           <div className="page-left space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <div className="mono-meta">FIGURA 6.2 · COMUNICAÇÃO LIGANTE–RECEPTOR</div>
-                <h3 className="h3-sub mt-0.5">Eixos Reproduzidos 5/5 e 4/5 ({filteredLr.length})</h3>
+                <h3 className="h3-sub mt-0.5">Eixos Reproduzidos 5/5 e 3/5 ({filteredLr.length})</h3>
               </div>
             </div>
 
@@ -334,7 +334,7 @@ export const ImmunoBioTipView: React.FC<ImmunoBioTipViewProps> = ({
                   [
                     { id: 'ALL', label: 'Todos' },
                     { id: '5', label: '5/5 Coortes' },
-                    { id: '4', label: '4/5 Coortes' },
+                    { id: '3', label: '3/5 Coortes' },
                   ] as const
                 ).map((b) => (
                   <button
@@ -415,7 +415,7 @@ export const ImmunoBioTipView: React.FC<ImmunoBioTipViewProps> = ({
             <div className="fig-caption">
               <div className="fig-meta">
                 <p className="fig-text">
-                  5/5 coortes: C1QA/B/C → LRP1, COL1A1/FN1 → CD44, THBS1 → CD47 · 4/5: JAG1 → NOTCH2, VEGFA/B → FLT1.
+                  5/5 coortes: C1QA/B/C → LRP1, COL1A1/FN1 → CD44, THBS1 → CD47 · 3/5: JAG1 → NOTCH2, VEGFA/B → FLT1 (sem endotélio/pericito anotados no GSE277083 e no GSE322640).
                 </p>
               </div>
               <button type="button" onClick={handleExportLr} className="fig-table-btn">

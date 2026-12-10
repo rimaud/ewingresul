@@ -59,7 +59,7 @@ export const Wave3View: React.FC<Wave3ViewProps> = ({ wave3, onExportCsv }) => {
   }, [wave3.markov_transitions, markovCohort]);
 
   const mscPivot = useMemo(() => {
-    const cohorts = ['PRJNA1054289', 'PRJNA1088440', 'integrated', 'GSE243347', 'SCPCP000015', 'GSE322640'];
+    const cohorts = ['PRJNA1088440', 'GSE277083', 'GSE243347', 'SCPCP000015', 'GSE322640'];
     return cohorts.map((c) => {
       const sub = wave3.msc_by_class.filter((r) => r.cohort === c);
       const getVal = (cls: string) => {
@@ -118,7 +118,7 @@ export const Wave3View: React.FC<Wave3ViewProps> = ({ wave3, onExportCsv }) => {
               <div>
                 <p className="kicker">08 · ONDA 3 — BOOLEANA CTMC (12a), POTÊNCIA/MARKOV (12b) &amp; MSC (12c)</p>
                 <h2 id="h-s08" className="headline-h2">
-                  Bloqueio duplo CAF+TAM reverte plasticidade; desdiferenciação MSC em 6/6 grupos
+                  Bloqueio duplo CAF+TAM reverte plasticidade; desdiferenciação MSC em 5/5 coortes
                 </h2>
               </div>
               <button type="button" className="fig-table-btn" onClick={handleExport}>
@@ -134,7 +134,7 @@ export const Wave3View: React.FC<Wave3ViewProps> = ({ wave3, onExportCsv }) => {
               e <code>SLFN11 = 0,978</code>. Em paralelo, <code>CytoTRACE</code> + Markov confirmam
               plasticidade reversível bidirecional, e a projeção mascarada na referência humana{' '}
               <code>GSE130020</code> (96 MSCs, sem 21 genes ECM ambiente) confirma aproximação de{' '}
-              <code>Tumor_CAF_like</code> às MSCs em <strong>6/6 grupos</strong>.
+              <code>Tumor_CAF_like</code> às MSCs em <strong>5/5 coortes</strong>.
             </p>
           </div>
 
@@ -309,7 +309,7 @@ export const Wave3View: React.FC<Wave3ViewProps> = ({ wave3, onExportCsv }) => {
             {/* Out-of-sample validation */}
             <div className="space-y-2">
               <h3 className="text-base font-bold" style={{ color: 'var(--ink)' }}>
-                12a · Validação Out-of-Sample vs GSE322640 Pré → Pós (4/5 Concordantes)
+                12a · Validação Out-of-Sample vs GSE322640 Pré → Pós (2/5 Concordantes, 2 Parciais, 1 Discordante; calculada dos dados)
               </h3>
               <div className="overflow-x-auto">
                 <table className="folio-table">
@@ -480,7 +480,7 @@ export const Wave3View: React.FC<Wave3ViewProps> = ({ wave3, onExportCsv }) => {
                     12c · Projeção MSC Humana Congelada (GSE130020, sem 21 genes ECM)
                   </h3>
                   <p className="mono-meta">
-                    Tumor_CAF_like &gt; Ewing_High em 6/6 grupos no Spearman mascarado (15/21 pacientes)
+                    Tumor_CAF_like &gt; Ewing_High em 5/5 coortes no Spearman mascarado (17/24 pacientes)
                   </p>
                 </div>
                 <div className="seg-group" role="group" aria-label="Métrica MSC">

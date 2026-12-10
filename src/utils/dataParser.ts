@@ -276,8 +276,8 @@ function normalizeTherapeuticWindow(rawList: unknown[]): TherapeuticWindowRecord
 }
 
 const KNOWN_COVERAGE_COHORTS = [
-  'PRJNA1054289',
   'PRJNA1088440',
+  'GSE277083',
   'GSE243347',
   'SCPCP000015',
   'GSE322640',

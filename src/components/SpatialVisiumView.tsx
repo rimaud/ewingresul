@@ -26,7 +26,7 @@ export const SpatialVisiumView: React.FC<SpatialVisiumViewProps> = ({
 }) => {
   const [nicheFilter, setNicheFilter] = useState<'ALL' | 'collapse' | 'expansion'>('ALL');
   const [colocComp, setColocComp] = useState<'CAF_true' | 'Myeloid'>('CAF_true');
-  const [selectedNiche, setSelectedNiche] = useState<string>('N4_Tumor_Core_Pure');
+  const [selectedNiche, setSelectedNiche] = useState<string>('N6_Tumor_Core_Pure');
 
   const filteredNiches = useMemo(() => {
     return [...niches]
@@ -395,7 +395,7 @@ export const SpatialVisiumView: React.FC<SpatialVisiumViewProps> = ({
           <div className="page-right space-y-4">
             <div>
               <div className="mono-meta">FIGURA 5.3 · MISTy MULTI-VIEW PAREADO (≤ 24 µm)</div>
-              <h3 className="h3-sub mt-0.5">Ganho Juxtácrino 6× em EWS_Repressed_Mesenchymal</h3>
+              <h3 className="h3-sub mt-0.5">Ganho Juxtácrino 1,7× em EWS_Repressed_Mesenchymal</h3>
             </div>
 
             <div className="table-scroll">
@@ -437,7 +437,7 @@ export const SpatialVisiumView: React.FC<SpatialVisiumViewProps> = ({
             <div className="fig-caption">
               <div className="fig-meta">
                 <p className="fig-text">
-                  EWS_Repressed_Mesenchymal salta de 0,00402 para 0,02380 (~6×) no ganho juxtácrino ≤24 µm em 4/5 pares, acompanhado por aumento de β juxCAF (0,0499 → 0,1191).
+                  EWS_Repressed_Mesenchymal sobe de 0,0166 para 0,0287 (~1,7×) no ganho juxtácrino ≤24 µm em 4/5 pares, com aumento de β juxCAF (0,119 → 0,201). Valores com a referência RCTD limpa de 09–10/12/2026.
                 </p>
               </div>
               <button type="button" onClick={handleExport} className="fig-table-btn">
