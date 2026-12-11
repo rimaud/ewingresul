@@ -16,7 +16,7 @@ const COHORT_TABS = [
   'GSE322640',
 ];
 
-const WAVE_TABS = ['ALL', 'Onda 1', 'Onda 2', 'Onda 3', 'Onda 4'] as const;
+const WAVE_TABS = ['ALL', 'Onda 1', 'Onda 2', 'Onda 3', 'Onda 4', 'Onda 5'] as const;
 
 export const PlotsGalleryView: React.FC<PlotsGalleryViewProps> = ({ plots }) => {
   const [cohortFilter, setCohortFilter] = useState<string>('ALL');
@@ -49,14 +49,14 @@ export const PlotsGalleryView: React.FC<PlotsGalleryViewProps> = ({ plots }) => 
   const activePlot = activeIdx !== null ? filtered[activeIdx] ?? null : null;
 
   return (
-    <section id="s10" className="spread" aria-labelledby="h-s10">
+    <section id="s11" className="spread" aria-labelledby="h-s11">
       <div className="spread-container space-y-6">
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-5 border-b border-[var(--rule)]">
           <div>
-            <p className="kicker">10 · GALERIA COMPLETA DE PLOTS DO PIPELINE (ONDAS 1, 2, 3 &amp; 4)</p>
-            <h2 id="h-s10" className="headline-h2">
-              {plots.length} figuras reais de alta resolução — todas as coortes e módulos
+            <p className="kicker">11 · GALERIA COMPLETA DE PLOTS DO PIPELINE (ONDAS 1, 2, 3, 4 &amp; 5)</p>
+            <h2 id="h-s11" className="headline-h2">
+              {plots.length} figuras reais de alta resolução — todas as 5 coortes limpas e módulos
             </h2>
             <p className="body-single mt-2 max-w-3xl">
               Espelho visual completo do inventário Excel/Sheets: UMAPs M4, <code>inferCNV</code>,
@@ -64,7 +64,7 @@ export const PlotsGalleryView: React.FC<PlotsGalleryViewProps> = ({ plots }) => 
               <code>Numbat</code>, painéis H&amp;E Visium HD <code>P013</code> Pré/Pós, eixos L-R, Nichos/MISTy,
               Alvos de Superfície, Células T/BioTIP, Rede Booleana <code>12a</code>, Potência/Markov{' '}
               <code>12b</code>, Projeção MSC <code>12c</code>, Sobrevida BULK <code>13c</code>, Híbridas{' '}
-              <code>13b</code>, Mieloides <code>13a</code> e Benchmark <code>13d</code>. Clique em qualquer figura para zoom.
+              <code>13b</code>, Mieloides <code>13a</code>, Benchmark <code>13d</code> e Onda 5 (<code>14a</code>–<code>14d</code>). Clique em qualquer figura para zoom.
             </p>
           </div>
           <div className="mono-meta">
@@ -165,7 +165,9 @@ export const PlotsGalleryView: React.FC<PlotsGalleryViewProps> = ({ plots }) => 
                       className="px-1.5 py-0.5 font-mono text-[10px] font-bold"
                       style={{
                         background:
-                          p.wave === 'Onda 4'
+                          p.wave === 'Onda 5'
+                            ? '#0F766E'
+                            : p.wave === 'Onda 4'
                             ? 'var(--magenta)'
                             : p.wave === 'Onda 3'
                             ? 'var(--vermilion)'

@@ -12,6 +12,7 @@ import { ImmunoBioTipView } from './components/ImmunoBioTipView';
 import { Wave1InventoryView } from './components/Wave1InventoryView';
 import { Wave3View } from './components/Wave3View';
 import { Wave4View } from './components/Wave4View';
+import { Wave5View } from './components/Wave5View';
 import { PlotsGalleryView } from './components/PlotsGalleryView';
 import { FOLIO_THEMES, FolioThemeDrawer } from './components/FolioThemeDrawer';
 import type { ExtendedAtlasPayload } from './types/extended';
@@ -70,8 +71,14 @@ const SPREADS: SpreadMeta[] = [
   {
     id: 's10',
     num: '10',
-    shortLabel: 'Plots (72)',
-    runningTitle: '10 · Galeria Completa de Plots do Pipeline (Ondas 1–4)',
+    shortLabel: 'Onda 5',
+    runningTitle: '10 · Onda 5 (Híbridas Espaciais, Multivariado/NNLS, Segurança HPA+GTEx & Velocity)',
+  },
+  {
+    id: 's11',
+    num: '11',
+    shortLabel: 'Plots (77)',
+    runningTitle: '11 · Galeria Completa de Plots do Pipeline (Ondas 1–5)',
   },
 ];
 
@@ -295,8 +302,8 @@ export function App() {
       <header className="band" role="banner">
         <div className="band-inner">
           <div className="band-left">
-            <span className="band-folio" aria-label={`Seção ${currentSpread.num} de 10`}>
-              {currentSpread.num} / 10
+            <span className="band-folio" aria-label={`Seção ${currentSpread.num} de 11`}>
+              {currentSpread.num} / 11
             </span>
             <span className="logotype logotype--band">
               <span className="logotype-brand">Ewing Atlas</span>
@@ -560,7 +567,7 @@ export function App() {
                   <span className="kpi-num">{formatNumberPt(dataset.kpis.humanGroups)}</span>
                   <span className="kpi-cap">Grupos humanos no inventário</span>
                   <span className="kpi-delta">
-                    {formatNumberPt(dataset.kpis.independentCohorts)} coortes independentes + 1 integrado
+                    {formatNumberPt(dataset.kpis.independentCohorts)} coortes independentes · 0 integração artificial
                   </span>
                 </div>
                 <div className="kpi-cell">
@@ -580,11 +587,12 @@ export function App() {
                     {formatNumberPt(
                       dataset.kpis.wave2Artifacts +
                         (extendedData?.meta.wave3_artifacts ?? 31) +
-                        (extendedData?.meta.wave4_artifacts ?? 58)
+                        (extendedData?.meta.wave4_artifacts ?? 58) +
+                        (extendedData?.meta.wave5_artifacts ?? 21)
                     )}
                   </span>
-                  <span className="kpi-cap">Artefatos Ondas 2–4 + {extendedData?.meta.total_plots ?? 72} plots HD</span>
-                  <span className="kpi-delta">Visium HD · BioTIP · Booleana · MSC · BULK OS · Híbridas</span>
+                  <span className="kpi-cap">Artefatos Ondas 2–5 + {extendedData?.meta.total_plots ?? 77} plots HD</span>
+                  <span className="kpi-delta">Visium HD · Booleana · BULK NNLS · HPA/GTEx · RNA Velocity</span>
                 </div>
               </div>
             </div>
@@ -639,7 +647,12 @@ export function App() {
           <Wave4View wave4={extendedData.wave4} onExportCsv={exportRowsToCsv} />
         )}
 
-        {/* SPREAD 10 — Galeria Completa de Plots do Pipeline (72 figuras HD) */}
+        {/* SPREAD 10 — Onda 5 (Híbridas Espaciais, Multivariado/NNLS, Segurança HPA+GTEx & Velocity) */}
+        {extendedData?.wave5 && (
+          <Wave5View wave5={extendedData.wave5} onExportCsv={exportRowsToCsv} />
+        )}
+
+        {/* SPREAD 11 — Galeria Completa de Plots do Pipeline (77 figuras HD) */}
         {extendedData && <PlotsGalleryView plots={extendedData.plots_catalog} />}
       </main>
 
@@ -653,8 +666,8 @@ export function App() {
               <span className="logotype-title">Human Single-Cell &amp; Spatial Atlas</span>
             </div>
             <div className="mono-meta mt-1">
-              Dados exclusivos do pipeline unificado <code>Singlecell</code> · Ondas 1, 2, 3 e 4
-              concluídas · {extendedData?.meta.total_plots ?? 72} figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
+              Dados exclusivos do pipeline unificado <code>Singlecell</code> · Ondas 1–5
+              concluídas (5 coortes Ewing limpas) · {extendedData?.meta.total_plots ?? 77} figuras HD · 100% tecidos humanos · 7 temas WCAG 2.2 AA
             </div>
           </div>
 

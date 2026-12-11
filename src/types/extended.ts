@@ -126,7 +126,7 @@ export interface PlotCatalogItem {
   id: string;
   title: string;
   cohort: string;
-  wave: 'Onda 1' | 'Onda 2' | 'Onda 3' | 'Onda 4';
+  wave: 'Onda 1' | 'Onda 2' | 'Onda 3' | 'Onda 4' | 'Onda 5';
   module: string;
   caption: string;
   path: string;
@@ -260,6 +260,119 @@ export interface SsgseaHallmarkRecord {
   delta_TumCAF_minus_High: number | null;
 }
 
+export interface Wave5HybridDistRecord {
+  sample_id: string;
+  patient_id: string;
+  timepoint: string;
+  n_tumor_w70: number | null;
+  n_Hybrid: number | null;
+  med_dist_CAF_Hybrid_um: number | null;
+  med_dist_CAF_High_um: number | null;
+  delta_CAF_um: number | null;
+  block_perm_p_CAF: number | null;
+  med_dist_TAM_Hybrid_um: number | null;
+  med_dist_TAM_High_um: number | null;
+  delta_TAM_um: number | null;
+  block_perm_p_TAM: number | null;
+  pct_Hybrid_near_CAF_50um: number | null;
+  pct_High_near_CAF_50um: number | null;
+  pct_Hybrid_near_TAM_50um: number | null;
+  pct_High_near_TAM_50um: number | null;
+}
+
+export interface Wave5HybridAxesRecord {
+  sample_id: string;
+  patient_id: string;
+  timepoint: string;
+  quadrant: string;
+  n_bins: number | null;
+  pct_in_interface_50um: number | null;
+  juxta_C1Q_x_LRP1_24um: number | null;
+  juxta_SPP1_x_CD44_24um: number | null;
+  juxta_TGFB2_x_TGFBR2_24um: number | null;
+  mean_LINGO1: number | null;
+  mean_SLFN11: number | null;
+}
+
+export interface Wave5BulkMultivarRecord {
+  endpoint: string;
+  model: string;
+  signature: string;
+  k_cohorts: number | null;
+  total_n: number | null;
+  total_events: number | null;
+  HR_RE: number | null;
+  CI95_lo: number | null;
+  CI95_hi: number | null;
+  p_RE: number | null;
+  I2_pct: number | null;
+  n_HR_gt1: number | null;
+}
+
+export interface Wave5BulkDeconvRecord {
+  endpoint: string;
+  model: string;
+  fraction: string;
+  k_cohorts: number | null;
+  total_n: number | null;
+  total_events: number | null;
+  HR_RE: number | null;
+  CI95_lo: number | null;
+  CI95_hi: number | null;
+  p_RE: number | null;
+  I2_pct: number | null;
+  n_HR_gt1: number | null;
+}
+
+export interface Wave5TargetSafetyRecord {
+  gene: string;
+  max_CNS_nTPM: number | null;
+  top_CNS_tissue: string;
+  max_VitalPeriph_nTPM: number | null;
+  top_VitalPeriph: string;
+  gtex_max_VitalPeriph_nTPM: number | null;
+  intratumor_ratio: number | null;
+  med_tumor_cov_gt05: number | null;
+  cns_warning: string;
+  peripheral_safety_tier: string;
+  safety_composite_score: number | null;
+}
+
+export interface Wave5BivalentSafetyRecord {
+  pair: string;
+  med_tumor_cov_gt0: number | null;
+  med_tumor_cov_gt05: number | null;
+  min_tumor_cov_gt0: number | null;
+  AND_max_CNS_nTPM: number | null;
+  AND_max_VitalPeriph_nTPM: number | null;
+  AND_top_VitalPeriph: string;
+  AND_max_AllNormal_nTPM: number | null;
+  OR_max_CNS_nTPM: number | null;
+  OR_max_VitalPeriph_nTPM: number | null;
+}
+
+export interface Wave5VelocityRecord {
+  cohort: string;
+  sample_id: string;
+  n_tumor_cells: number | null;
+  n_velocity_genes: number | null;
+  pct_unspliced_global: number | null;
+  p_High_to_TumCAF: number | null;
+  p_TumCAF_to_High: number | null;
+  p_Low_to_TumCAF: number | null;
+  p_TumCAF_to_Low: number | null;
+  bidirectionality_ratio: number | null;
+  spearman_vs_Markov12b_all: number | null;
+  spearman_vs_Markov12b_offdiag: number | null;
+}
+
+export interface RctdCleanRefRecord {
+  RCTD_Class: string;
+  GSE277083: number | null;
+  PRJNA1088440: number | null;
+  total: number | null;
+}
+
 export interface ExtendedAtlasPayload {
   meta: {
     updated: string;
@@ -267,8 +380,10 @@ export interface ExtendedAtlasPayload {
     total_plots: number;
     wave3_artifacts: number;
     wave4_artifacts?: number;
+    wave5_artifacts?: number;
     msc_reference: string;
     bulk_survival_cohorts?: string;
+    rctd_reference?: string;
   };
   wave1: {
     numbat_pcnv: NumbatPcnvRecord[];
@@ -297,6 +412,16 @@ export interface ExtendedAtlasPayload {
     survival_cox: BulkSurvivalCoxRecord[];
     benchmark_slingshot: BenchmarkSlingshotRecord[];
     ssgsea_hallmarks: SsgseaHallmarkRecord[];
+  };
+  wave5?: {
+    hybrid_spatial_dist: Wave5HybridDistRecord[];
+    hybrid_spatial_axes: Wave5HybridAxesRecord[];
+    bulk_multivar_meta: Wave5BulkMultivarRecord[];
+    bulk_deconv_meta: Wave5BulkDeconvRecord[];
+    target_safety_ranking: Wave5TargetSafetyRecord[];
+    bivalent_and_or: Wave5BivalentSafetyRecord[];
+    rna_velocity: Wave5VelocityRecord[];
+    rctd_clean_ref: RctdCleanRefRecord[];
   };
   plots_catalog: PlotCatalogItem[];
 }
